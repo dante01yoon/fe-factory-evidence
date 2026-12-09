@@ -1,0 +1,212 @@
+{
+ "id": "7d240376-b14e-47fd-b681-0012c594c20a",
+ "revision": 0,
+ "last_node_id": 3,
+ "last_link_id": 2,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "PrimitiveString",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    270,
+    58
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PrimitiveString"
+   },
+   "inputs": [
+    {
+     "localized_name": "値",
+     "name": "value",
+     "type": "STRING",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "文字列",
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      2
+     ]
+    }
+   ],
+   "widgets_values": [
+    "AAA"
+   ],
+   "widgets_values_named": {
+    "value": "AAA"
+   }
+  },
+  {
+   "id": 2,
+   "type": "StringFormat",
+   "pos": [
+    320,
+    0
+   ],
+   "size": [
+    400,
+    200
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 4,
+   "properties": {
+    "Node name for S&R": "StringFormat"
+   },
+   "inputs": [
+    {
+     "name": "values",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "localized_name": "a",
+     "name": "values.a",
+     "shape": 7,
+     "type": "*",
+     "link": 2
+    },
+    {
+     "localized_name": "b",
+     "name": "values.b",
+     "shape": 7,
+     "type": "*",
+     "link": null
+    },
+    {
+     "localized_name": "f_string",
+     "name": "f_string",
+     "type": "STRING",
+     "widget": {
+      "name": "f_string"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "文字列",
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "widgets_values": [
+    "{a}"
+   ],
+   "widgets_values_named": {
+    "f_string": "{a}"
+   }
+  },
+  {
+   "id": 3,
+   "type": "StringConcatenate",
+   "pos": [
+    640,
+    0
+   ],
+   "size": [
+    400,
+    200
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "StringConcatenate"
+   },
+   "inputs": [
+    {
+     "localized_name": "string_a",
+     "name": "string_a",
+     "type": "STRING",
+     "widget": {
+      "name": "string_a"
+     },
+     "link": 1
+    },
+    {
+     "localized_name": "string_b",
+     "name": "string_b",
+     "type": "STRING",
+     "widget": {
+      "name": "string_b"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "delimiter",
+     "name": "delimiter",
+     "type": "STRING",
+     "widget": {
+      "name": "delimiter"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "文字列",
+     "name": "STRING",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "widgets_values": [
+    "",
+    "",
+    ""
+   ],
+   "widgets_values_named": {
+    "string_a": "",
+    "string_b": "",
+    "delimiter": ""
+   }
+  }
+ ],
+ "links": [
+  [
+   1,
+   2,
+   0,
+   3,
+   0,
+   "STRING"
+  ],
+  [
+   2,
+   1,
+   0,
+   2,
+   1,
+   "STRING"
+  ]
+ ],
+ "groups": [],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 1,
+   "offset": [
+    0,
+    0
+   ]
+  }
+ },
+ "version": 0.4
+}

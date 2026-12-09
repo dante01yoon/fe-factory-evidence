@@ -1,0 +1,45 @@
+{
+  "string_a": "",
+  "inputs": [
+    {
+      "name": "values",
+      "type": "COMFY_AUTOGROW_V3"
+    },
+    {
+      "name": "values.a",
+      "type": "*"
+    },
+    {
+      "name": "values.b",
+      "type": "*"
+    },
+    {
+      "name": "f_string",
+      "type": "STRING"
+    }
+  ],
+  "prompt": {
+    "1": {
+      "inputs": {
+        "value": "AAA"
+      },
+      "class_type": "PrimitiveString",
+      "_meta": {
+        "title": "Text"
+      }
+    },
+    "3": {
+      "inputs": {
+        "string_a": "",
+        "string_b": "",
+        "delimiter": ""
+      },
+      "class_type": "StringConcatenate",
+      "_meta": {
+        "title": "Concatenate Text"
+      }
+    }
+  },
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+  "browser": "153.0.8010.12"
+}
