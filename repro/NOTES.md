@@ -9,7 +9,7 @@ Packs resolved through ComfyUI-Manager's public custom-node-list.json:
 - https://github.com/pythongosssss/ComfyUI-Custom-Scripts @ 609f3afaa74b2f88ef9ce8d939626065e3247469
 - https://github.com/rgthree/rgthree-comfy @ bc48c6aaeca87bedbc14245d89f9bc6be37a630e
 - ComfyUI_devtools from the frontend checkout.
-Both affected packs loaded successfully after fixing staging permissions in the workspace's install helper (chmod -R a+rwX on the staging copy before docker cp). No pack scripts or models were downloaded/executed. Initial failed imports and setup retry are in the report; final fresh /extensions includes both packs. An initial run with only rgthree successfully loaded also measured x=0,y=0 on main. The reporter's 18 other packs were not installed.
+Both affected packs loaded successfully after fixing staging permissions in the workspace's install helper (chmod -R a+rwX on the staging copy before docker cp). No install.py or standalone pack installation scripts were run, and no models were downloaded or executed. Initial failed imports and setup retry are in the report; final fresh /extensions includes both packs. An initial run with only rgthree successfully loaded also measured x=0,y=0 on main. The reporter's 18 other packs were not installed.
 
 Restore this directory to .repro/issue-25014 in the frontend repository. Serve the desired production frontend at localhost:8188 on a real backend, install the pinned packs with /workspace/.install-custom-node.sh, then run:
 
