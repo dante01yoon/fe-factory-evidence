@@ -1,0 +1,42 @@
+import { chromium } from '@playwright/test'
+import { writeFileSync } from 'node:fs'
+const browser = await chromium.launch({ headless: true })
+const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } })
+const users = await (await page.request.get('http://localhost:8188/api/users')).json()
+const userId = Object.entries(users.users).find(([, name]) => name === 'factory-triage')?.[0] ?? await (await page.request.post('http://localhost:8188/api/users', { data: { username: 'factory-triage' } })).json()
+await page.goto('http://localhost:8188/api/users')
+await page.evaluate(id => localStorage.setItem('Comfy.userId', id), userId)
+await page.goto('http://localhost:8188/')
+await page.waitForFunction(() => Boolean(window.app?.canvas), { timeout: 60000 })
+await page.evaluate(async () => {
+  await window.app.loadApiJson({
+    '1': { class_type: 'EmptyImage', inputs: { width: 64, height: 64, batch_size: 1, color: 0 } },
+    '2': { class_type: 'SaveImage', inputs: { images: ['1', 0], filename_prefix: 'factory_queue_probe' } }
+  }, 'factory-queue-probe.json')
+})
+await page.waitForFunction(() => window.app.rootGraph.nodes.length === 2)
+const posts: { durationMs: number, status: number }[] = []
+const started = new Map()
+page.on('request', request => {
+  if (request.method() === 'POST' && new URL(request.url()).pathname.endsWith('/prompt')) started.set(request, performance.now())
+})
+page.on('response', response => {
+  const start = started.get(response.request())
+  if (start !== undefined) posts.push({ durationMs: performance.now() - start, status: response.status() })
+})
+const runs = []
+for (let trial = 0; trial < 3; trial++) {
+  const result = await page.evaluate(async () => {
+    const start = performance.now()
+    const accepted = await window.app.queuePrompt(0, 20)
+    return { elapsedMs: performance.now() - start, accepted }
+  })
+  runs.push({ ...result, submissionsPerSecond: 20000 / result.elapsedMs })
+}
+const stats = await (await page.request.get('http://localhost:8188/system_stats')).json()
+const result = { frontendCommit: process.env.FRONTEND_COMMIT, browser: browser.version(), os: 'Debian 13 Linux', backend: stats.system.comfyui_version, workflow: 'EmptyImage 64x64 -> SaveImage; no models', batchCount: 20, runs, posts, extensions: await (await page.request.get('http://localhost:8188/extensions')).json() }
+const label = process.env.REPRO_LABEL ?? 'main'
+writeFileSync(`.repro/issue-24962/${label}.json`, JSON.stringify(result, null, 2))
+await page.screenshot({ path: `.repro/issue-24962/${label}.png` })
+console.log(JSON.stringify(result, null, 2))
+await browser.close()

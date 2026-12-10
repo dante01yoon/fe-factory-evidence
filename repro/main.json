@@ -1,0 +1,348 @@
+{
+  "frontendCommit": "a5c23f467196f89d5beb293234ede3d7f5ea637f",
+  "browser": "153.0.8010.12",
+  "os": "Debian 13 Linux",
+  "backend": "0.42.1",
+  "workflow": "EmptyImage 64x64 -> SaveImage; no models",
+  "batchCount": 20,
+  "runs": [
+    {
+      "elapsedMs": 1496.6999999999534,
+      "accepted": true,
+      "submissionsPerSecond": 13.362731342286779
+    },
+    {
+      "elapsedMs": 621.9000000000233,
+      "accepted": true,
+      "submissionsPerSecond": 32.15951117542893
+    },
+    {
+      "elapsedMs": 669,
+      "accepted": true,
+      "submissionsPerSecond": 29.895366218236173
+    }
+  ],
+  "posts": [
+    {
+      "durationMs": 19.02638499999921,
+      "status": 200
+    },
+    {
+      "durationMs": 330.5825529999993,
+      "status": 200
+    },
+    {
+      "durationMs": 95.5080880000005,
+      "status": 200
+    },
+    {
+      "durationMs": 277.9347950000001,
+      "status": 200
+    },
+    {
+      "durationMs": 13.678611000000274,
+      "status": 200
+    },
+    {
+      "durationMs": 15.055956000000151,
+      "status": 200
+    },
+    {
+      "durationMs": 12.855121999999938,
+      "status": 200
+    },
+    {
+      "durationMs": 9.28791099999944,
+      "status": 200
+    },
+    {
+      "durationMs": 12.496968000000379,
+      "status": 200
+    },
+    {
+      "durationMs": 1.933230999999978,
+      "status": 200
+    },
+    {
+      "durationMs": 24.52776999999969,
+      "status": 200
+    },
+    {
+      "durationMs": 17.932872999999745,
+      "status": 200
+    },
+    {
+      "durationMs": 15.01885399999992,
+      "status": 200
+    },
+    {
+      "durationMs": 14.413886999999704,
+      "status": 200
+    },
+    {
+      "durationMs": 13.058485000000474,
+      "status": 200
+    },
+    {
+      "durationMs": 10.898930000000291,
+      "status": 200
+    },
+    {
+      "durationMs": 24.226779000000533,
+      "status": 200
+    },
+    {
+      "durationMs": 16.1871799999999,
+      "status": 200
+    },
+    {
+      "durationMs": 10.422747000000527,
+      "status": 200
+    },
+    {
+      "durationMs": 17.1859170000007,
+      "status": 200
+    },
+    {
+      "durationMs": 12.52400100000068,
+      "status": 200
+    },
+    {
+      "durationMs": 13.367956999999478,
+      "status": 200
+    },
+    {
+      "durationMs": 13.0979899999993,
+      "status": 200
+    },
+    {
+      "durationMs": 12.177082000000155,
+      "status": 200
+    },
+    {
+      "durationMs": 12.022103999999672,
+      "status": 200
+    },
+    {
+      "durationMs": 11.460712999999487,
+      "status": 200
+    },
+    {
+      "durationMs": 12.20696399999997,
+      "status": 200
+    },
+    {
+      "durationMs": 11.060148000000481,
+      "status": 200
+    },
+    {
+      "durationMs": 12.441485999999713,
+      "status": 200
+    },
+    {
+      "durationMs": 10.206350999999813,
+      "status": 200
+    },
+    {
+      "durationMs": 11.228876999999557,
+      "status": 200
+    },
+    {
+      "durationMs": 9.708236999999826,
+      "status": 200
+    },
+    {
+      "durationMs": 11.487982999999986,
+      "status": 200
+    },
+    {
+      "durationMs": 14.743293999999878,
+      "status": 200
+    },
+    {
+      "durationMs": 13.413752999999815,
+      "status": 200
+    },
+    {
+      "durationMs": 8.711425000000418,
+      "status": 200
+    },
+    {
+      "durationMs": 12.981770000000324,
+      "status": 200
+    },
+    {
+      "durationMs": 9.727138999999625,
+      "status": 200
+    },
+    {
+      "durationMs": 8.72273899999982,
+      "status": 200
+    },
+    {
+      "durationMs": 13.310295999999653,
+      "status": 200
+    },
+    {
+      "durationMs": 5.976629000000685,
+      "status": 200
+    },
+    {
+      "durationMs": 9.58617200000026,
+      "status": 200
+    },
+    {
+      "durationMs": 15.363723000000391,
+      "status": 200
+    },
+    {
+      "durationMs": 11.948863000000529,
+      "status": 200
+    },
+    {
+      "durationMs": 9.485424000000421,
+      "status": 200
+    },
+    {
+      "durationMs": 18.27236400000038,
+      "status": 200
+    },
+    {
+      "durationMs": 23.63419000000067,
+      "status": 200
+    },
+    {
+      "durationMs": 19.61673299999984,
+      "status": 200
+    },
+    {
+      "durationMs": 7.7435050000003685,
+      "status": 200
+    },
+    {
+      "durationMs": 12.866140999999516,
+      "status": 200
+    },
+    {
+      "durationMs": 11.544103000000177,
+      "status": 200
+    },
+    {
+      "durationMs": 13.557521000000634,
+      "status": 200
+    },
+    {
+      "durationMs": 21.336582999999337,
+      "status": 200
+    },
+    {
+      "durationMs": 16.1680350000006,
+      "status": 200
+    },
+    {
+      "durationMs": 14.767408000000614,
+      "status": 200
+    },
+    {
+      "durationMs": 11.48052699999971,
+      "status": 200
+    },
+    {
+      "durationMs": 20.836175000000367,
+      "status": 200
+    },
+    {
+      "durationMs": 19.63591500000075,
+      "status": 200
+    },
+    {
+      "durationMs": 12.661549000000377,
+      "status": 200
+    },
+    {
+      "durationMs": 14.461452000000463,
+      "status": 200
+    }
+  ],
+  "extensions": [
+    "/extensions/core/simpleTouchSupport.js",
+    "/extensions/core/editAttention.js",
+    "/extensions/core/imageCompare.js",
+    "/extensions/core/agentPanel.js",
+    "/extensions/core/widgetInputs.js",
+    "/extensions/core/electronAdapter.js",
+    "/extensions/core/layerEditor.js",
+    "/extensions/core/uploadAudio.js",
+    "/extensions/core/noteNode.js",
+    "/extensions/core/touchCanvasAccess.js",
+    "/extensions/core/webcamCapture.js",
+    "/extensions/core/widgetValuePropagation.js",
+    "/extensions/core/contextMenuFilter.js",
+    "/extensions/core/touchPointerGuards.js",
+    "/extensions/core/uploadImage.js",
+    "/extensions/core/imageCompositor.js",
+    "/extensions/core/groupNode.js",
+    "/extensions/core/slotDefaults.js",
+    "/extensions/core/slotDefaultTypes.js",
+    "/extensions/core/saveText.js",
+    "/extensions/core/rerouteNode.js",
+    "/extensions/core/customWidgets.js",
+    "/extensions/core/imageCrop.js",
+    "/extensions/core/selectionBorder.js",
+    "/extensions/core/clipspace.js",
+    "/extensions/core/textPreviewWidgets.js",
+    "/extensions/core/nodeTemplates.js",
+    "/extensions/core/groupNodeLifecycle.js",
+    "/extensions/core/index.js",
+    "/extensions/core/groupOptions.js",
+    "/extensions/core/cloudFeedbackTopbarButton.js",
+    "/extensions/core/previewAny.js",
+    "/extensions/core/legacyVhsUnbatchWarning.js",
+    "/extensions/core/createBoundingBoxes.js",
+    "/extensions/core/saveImageExtraOutput.js",
+    "/extensions/core/dynamicPrompts.js",
+    "/extensions/core/painter.js",
+    "/extensions/core/load3d/load3dWidgets.js",
+    "/extensions/core/load3d/lightInfo.js",
+    "/extensions/core/load3d/load3dLazy.js",
+    "/extensions/core/load3d/cameraInfo.js",
+    "/extensions/core/load3d/nodeTypes.js",
+    "/extensions/core/load3d/exportMenuHelper.js",
+    "/extensions/core/load3d/model3dOutput.js",
+    "/extensions/core/load3d/load3dSettings.js",
+    "/extensions/core/load3d/load3dSerialize.js",
+    "/extensions/core/load3d/load3dAdvanced.js",
+    "/extensions/core/load3d/cameraAngle.js",
+    "/extensions/core/load3d/load3dHost.js",
+    "/extensions/core/load3d/reportLoadModelOutcome.js",
+    "/extensions/core/load3d/recordModelChange.js",
+    "/extensions/core/load3d/load3d.js",
+    "/extensions/core/load3d/load3dInstances.js",
+    "/extensions/core/load3d/saveMesh.js",
+    "/extensions/core/load3d/findNumericWidget.js",
+    "/extensions/core/load3d/load3dPreviewExtensions.js",
+    "/extensions/core/load3d/supportedModelFile.js",
+    "/extensions/core/load3d/cameraInfo/subjectModelFile.js",
+    "/extensions/core/load3d/cameraInfo/widgetBridge.js",
+    "/extensions/core/load3d/components/formatAnimationTime.js",
+    "/extensions/core/load3d/components/load3dViewerDialog.js",
+    "/extensions/core/load3d/components/modelThumbnail.js",
+    "/extensions/core/load3d/components/menubar/usePopoverExclusivity.js",
+    "/extensions/core/load3d/components/menubar/menuBarStyles.js",
+    "/extensions/core/load3d/services/load3dService.js",
+    "/extensions/core/load3d/cameraAngle/widgetBridge.js",
+    "/extensions/core/load3d/composables/useLoad3dDrag.js",
+    "/extensions/core/load3d/composables/useLightInfo.js",
+    "/extensions/core/load3d/composables/useLoad3dViewer.js",
+    "/extensions/core/load3d/composables/useLoad3d.js",
+    "/extensions/core/load3d/composables/useCameraAngle.js",
+    "/extensions/core/load3d/composables/useViewportNodeWiring.js",
+    "/extensions/core/load3d/composables/useCameraInfo.js",
+    "/extensions/ComfyUI_devtools/hiddenAriaDialog.js",
+    "/extensions/ComfyUI_devtools/ecosystemSimulacra.js",
+    "/extensions/ComfyUI_devtools/preAttachLegacyWidgets.js",
+    "/extensions/ComfyUI_devtools/comparerWidget.js",
+    "/extensions/ComfyUI_devtools/legacyCompatibility.js",
+    "/extensions/ComfyUI_devtools/unresolvedDuplicateWidgets.js"
+  ]
+}
