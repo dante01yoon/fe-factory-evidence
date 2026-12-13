@@ -1,0 +1,254 @@
+[
+  {
+    "stage": "opened",
+    "vueNodes": true,
+    "nodes": 5,
+    "links": 4,
+    "inputs": [
+      {
+        "name": "clip",
+        "link": null
+      },
+      {
+        "name": "prompt",
+        "link": null
+      },
+      {
+        "name": "width",
+        "link": null
+      },
+      {
+        "name": "height",
+        "link": null
+      },
+      {
+        "name": "length",
+        "link": null
+      },
+      {
+        "name": "ref_image_size",
+        "link": null
+      },
+      {
+        "name": "vae",
+        "link": null
+      },
+      {
+        "name": "audio_vae",
+        "link": null
+      },
+      {
+        "name": "ref_images",
+        "link": null
+      },
+      {
+        "name": "ref_images.ref_image_0",
+        "link": 1
+      },
+      {
+        "name": "ref_images.ref_image_1",
+        "link": 2
+      },
+      {
+        "name": "ref_images.ref_image_2",
+        "link": 3
+      },
+      {
+        "name": "ref_images.ref_image_3",
+        "link": 4
+      },
+      {
+        "name": "ref_images.ref_image_4",
+        "link": null
+      },
+      {
+        "name": "ref_videos",
+        "link": null
+      },
+      {
+        "name": "ref_videos.ref_video_0",
+        "link": null
+      },
+      {
+        "name": "ref_video_audios",
+        "link": null
+      },
+      {
+        "name": "ref_video_audios.ref_video_audio_0",
+        "link": null
+      },
+      {
+        "name": "ref_audios",
+        "link": null
+      },
+      {
+        "name": "ref_audios.ref_audio_0",
+        "link": null
+      }
+    ]
+  },
+  {
+    "stage": "sidebar-click",
+    "vueNodes": true,
+    "nodes": 5,
+    "links": 4,
+    "inputs": [
+      {
+        "name": "clip",
+        "link": null
+      },
+      {
+        "name": "prompt",
+        "link": null
+      },
+      {
+        "name": "width",
+        "link": null
+      },
+      {
+        "name": "height",
+        "link": null
+      },
+      {
+        "name": "length",
+        "link": null
+      },
+      {
+        "name": "ref_image_size",
+        "link": null
+      },
+      {
+        "name": "vae",
+        "link": null
+      },
+      {
+        "name": "audio_vae",
+        "link": null
+      },
+      {
+        "name": "ref_images",
+        "link": null
+      },
+      {
+        "name": "ref_images.ref_image_0",
+        "link": 1
+      },
+      {
+        "name": "ref_images.ref_image_1",
+        "link": 2
+      },
+      {
+        "name": "ref_images.ref_image_2",
+        "link": 3
+      },
+      {
+        "name": "ref_images.ref_image_3",
+        "link": 4
+      },
+      {
+        "name": "ref_images.ref_image_4",
+        "link": null
+      },
+      {
+        "name": "ref_videos",
+        "link": null
+      },
+      {
+        "name": "ref_videos.ref_video_0",
+        "link": null
+      },
+      {
+        "name": "ref_video_audios",
+        "link": null
+      },
+      {
+        "name": "ref_video_audios.ref_video_audio_0",
+        "link": null
+      },
+      {
+        "name": "ref_audios",
+        "link": null
+      },
+      {
+        "name": "ref_audios.ref_audio_0",
+        "link": null
+      }
+    ]
+  },
+  {
+    "stage": "sidebar-drag",
+    "vueNodes": true,
+    "nodes": 5,
+    "links": 1,
+    "inputs": [
+      {
+        "name": "clip",
+        "link": null
+      },
+      {
+        "name": "prompt",
+        "link": null
+      },
+      {
+        "name": "width",
+        "link": null
+      },
+      {
+        "name": "height",
+        "link": null
+      },
+      {
+        "name": "length",
+        "link": null
+      },
+      {
+        "name": "ref_image_size",
+        "link": null
+      },
+      {
+        "name": "vae",
+        "link": null
+      },
+      {
+        "name": "audio_vae",
+        "link": null
+      },
+      {
+        "name": "ref_images",
+        "link": null
+      },
+      {
+        "name": "ref_images.ref_image_0",
+        "link": 1
+      },
+      {
+        "name": "ref_images.ref_image_1",
+        "link": null
+      },
+      {
+        "name": "ref_videos",
+        "link": null
+      },
+      {
+        "name": "ref_videos.ref_video_0",
+        "link": null
+      },
+      {
+        "name": "ref_video_audios",
+        "link": null
+      },
+      {
+        "name": "ref_video_audios.ref_video_audio_0",
+        "link": null
+      },
+      {
+        "name": "ref_audios",
+        "link": null
+      },
+      {
+        "name": "ref_audios.ref_audio_0",
+        "link": null
+      }
+    ]
+  }
+]
