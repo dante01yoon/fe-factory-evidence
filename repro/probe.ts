@@ -15,26 +15,28 @@ await page.evaluate(async () => {
   }, 'factory-queue-probe.json')
 })
 await page.waitForFunction(() => window.app.rootGraph.nodes.length === 2)
-const posts: { durationMs: number, status: number }[] = []
+await page.evaluate(async enabled => window.app.extensionManager.setting.set('Comfy.VueNodes.Enabled', enabled), process.env.VUE_NODES === 'true')
+const posts: { startMs: number, durationMs: number, status: number }[] = []
 const started = new Map()
 page.on('request', request => {
   if (request.method() === 'POST' && new URL(request.url()).pathname.endsWith('/prompt')) started.set(request, performance.now())
 })
 page.on('response', response => {
   const start = started.get(response.request())
-  if (start !== undefined) posts.push({ durationMs: performance.now() - start, status: response.status() })
+  if (start !== undefined) posts.push({ startMs: start, durationMs: performance.now() - start, status: response.status() })
 })
 const runs = []
 for (let trial = 0; trial < 3; trial++) {
   const result = await page.evaluate(async () => {
     const start = performance.now()
-    const accepted = await window.app.queuePrompt(0, 20)
+    const accepted = await window.app.queuePrompt(0, 300)
     return { elapsedMs: performance.now() - start, accepted }
   })
-  runs.push({ ...result, submissionsPerSecond: 20000 / result.elapsedMs })
+  runs.push({ ...result, submissionsPerSecond: 300000 / result.elapsedMs })
+  console.log(JSON.stringify({ trial, ...runs.at(-1) }))
 }
 const stats = await (await page.request.get('http://localhost:8188/system_stats')).json()
-const result = { frontendCommit: process.env.FRONTEND_COMMIT, browser: browser.version(), os: 'Debian 13 Linux', backend: stats.system.comfyui_version, workflow: 'EmptyImage 64x64 -> SaveImage; no models', batchCount: 20, runs, posts, extensions: await (await page.request.get('http://localhost:8188/extensions')).json() }
+const result = { frontendCommit: process.env.FRONTEND_COMMIT, browser: browser.version(), os: 'Debian 13 Linux', backend: stats.system.comfyui_version, workflow: 'EmptyImage 64x64 -> SaveImage; no models', batchCount: 300, vueNodesEnabled: await page.evaluate(() => window.app.extensionManager.setting.get('Comfy.VueNodes.Enabled')), runs, posts, extensions: await (await page.request.get('http://localhost:8188/extensions')).json() }
 const label = process.env.REPRO_LABEL ?? 'main'
 writeFileSync(`.repro/issue-24962/${label}.json`, JSON.stringify(result, null, 2))
 await page.screenshot({ path: `.repro/issue-24962/${label}.png` })
