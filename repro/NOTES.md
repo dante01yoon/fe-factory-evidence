@@ -1,31 +1,25 @@
-# Issue 25014 extension dialog layout
+# Issue 25014: author screenshot follow-up, 2026-12-13
 
-Frontend main: a5c23f467196f89d5beb293234ede3d7f5ea637f (1.62.1).
-Frontend before: v1.60.3, 725f5df04c4ae65c08dcb419f658577e6baccce6.
-Fixed: main plus the reviewed patch in the frontend factory branch / report diff; fixed.json records the base commit, because the patch was built before committing.
-Backend: ComfyUI 0.42.1, CPU, multi-user Docker. Browser: Chromium 153.0.8010.12 on Debian 13 Linux, viewport 1440x1000.
+Verdict candidate: review-existing, limited to rgthree centering; remaining settings/toolbar styling persists and smZ workflow data is missing.
 
-Packs resolved through ComfyUI-Manager's public custom-node-list.json:
-- https://github.com/pythongosssss/ComfyUI-Custom-Scripts @ 609f3afaa74b2f88ef9ce8d939626065e3247469
-- https://github.com/rgthree/rgthree-comfy @ bc48c6aaeca87bedbc14245d89f9bc6be37a630e
-- ComfyUI_devtools from the frontend checkout.
-Both affected packs loaded successfully after fixing staging permissions in the workspace's install helper (chmod -R a+rwX on the staging copy before docker cp). No install.py or standalone pack installation scripts were run, and no models were downloaded or executed. Initial failed imports and setup retry are in the report; final fresh /extensions includes both packs. An initial run with only rgthree successfully loaded also measured x=0,y=0 on main. The reporter's 18 other packs were not installed.
+Main ee815f24ec63a1d1d597bf3c50d0815e54bf39a1, package1.62.1; open PR25315 head559ae9337479d464481684031490541a7765609d. Real ComfyUI0.48.0 CPU/multi-user, Debian13, headless Chromium153.0.8010.12,1440x1000. main-current.json / pr25315.json and their feed JSONs are current measurements. main.json/fixed.json/v1.60.3.json are retained historical evidence, not fresh release reruns. PR and return-to-main builds installed with pnpm install --frozen-lockfile because the lockfile differed.
 
-Restore this directory to .repro/issue-25014 in the frontend repository. Serve the desired production frontend at localhost:8188 on a real backend, install the pinned packs with /workspace/.install-custom-node.sh, then run:
+Packs verified against ComfyUI-Manager's public custom-node-list.json and installed only in the backend container via /workspace/.install-custom-node.sh:
+- https://github.com/rgthree/rgthree-comfy @bc48c6aaeca87bedbc14245d89f9bc6be37a630e
+- https://github.com/pythongosssss/ComfyUI-Custom-Scripts @609f3afaa74b2f88ef9ce8d939626065e3247469
+- https://github.com/shiimizu/ComfyUI_smZNodes @fa16c4dca9068706966728376e5d3ecad92f7a91 (default branch; author did not supply their smZ version)
+- ComfyUI_devtools from frontend checkout. Other17 packs not installed. Both affected UI packs reproduced the centering/settings state before smZ was added; final main/PR runs include all three packs. Final fresh startup had no IMPORT FAILED; object_info includes smZ CLIPTextEncode and smZ Settings, extensions lists pysssss/rgthree scripts. No install.py, standalone pack script, or model downloads. Installer staging permissions and replacement of existing target needed repair; stale --since2m logs included previous failed imports.
+
+Author comments7610635006/7611007670 show crowded TextAutocompleteEnabled, custom-words dialog and toolbar text; comment7612258601 adds smZ screenshot without workflow. No private Image Feed screenshot requested. Synthetic solid-color64x64 core EmptyImage->SaveImage used instead.
+
+Measured main ->PR: rgthree800x924 at0,0 ->320,38; words1068x800 at186,100 unchanged; custom setting table-row width379 unchanged. Feed displayed one64x64 image in1440x126 bottom panel in each. Toolbar Show Image Feed text remained. PR fixes native-dialog centering only; it does not resolve the reported settings layout. No focused second fix or merged regression culprit established in this run. Original centering root cause: Tailwind Preflight resets native dialog margins to0; PR restores auto margins in packages/design-system/src/css/theme.css. No source changes or new PR made in this run.
+
+Rerun from frontend with the three packs installed and the chosen build served at localhost8188:
 
 ```sh
 . /workspace/.swarmhost-env
-FRONTEND_COMMIT=$(git rev-parse HEAD) REPRO_LABEL=main node_modules/.bin/tsx .repro/issue-25014/probe.ts
+FRONTEND_COMMIT=$(git rev-parse HEAD) REPRO_LABEL=main-current node_modules/.bin/tsx .repro/issue-25014/probe.ts
+FRONTEND_COMMIT=$(git rev-parse HEAD) REPRO_LABEL=main-current node_modules/.bin/tsx .repro/issue-25014/feed.ts
 ```
 
-The script opens the real RgthreeConfigDialog exported by the pack, measures its geometry and footer, opens Settings > pysssss, measures the real extension-created setting row, and clicks Manage Custom Words to measure its real ComfyDialog. It accepts the local rgthree discard confirmation when closing, and does not save extension settings or load the dialog's suggested remote word list.
-
-Results:
-- v1.60.3: rgthree x=320,y=38,800x924; margin=38px 320px.
-- main: rgthree x=0,y=0,800x924; margin=0px.
-- fixed: rgthree x=320,y=38,800x924; margin=38px 320px.
-- pysssss custom words: x=186,y=100,1068x800 on all three builds. Settings row display=table-row on all three (width 383 on 1.60.3, 379 on main/fixed). No claim that these measurements cover every layout issue.
-
-Root cause: packages/design-system/src/css/theme.css imports Tailwind Preflight in layer(base). Its universal margin:0 removes the browser's native dialog auto margins; the existing centering compatibility rule in _legacy-ui.css applies only to .comfy-dialog.comfyui-dialog.comfy-modal. rgthree's own .rgthree-dialog relies on native margins. Restore dialog auto margins in the base layer so explicit utility/component styles can override them. The browser contract test extends the existing native-dialog centering test with a dialog that has no ComfyUI compatibility classes.
-
-No saved-format changes. No claim that pysssss feed/settings symptoms are fixed: the reported screenshots are named but not attached to the issue; Firefox, backend 0.47.0, GPU and the other packs differ. The image feed's populated-image behavior was not exercised.
+probe.ts opens the real pack dialogs and Settings>pysssss. feed.ts runs safe core image generation and measures real feed images/panel and toolbar. Browser/OS, backend0.47.0, GPU, other packs and the actual smZ workflow differ from author. No not-frontend or not-reproducible verdict is inferred from those differences. Main restored and rebuilt before posting.
