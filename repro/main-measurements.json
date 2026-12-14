@@ -1,0 +1,126 @@
+{
+  "commit": "3ac358c0af02f85339e05bf967725519362482c3",
+  "frontendVersion": "1.62.2",
+  "backend": {
+    "system": {
+      "os": "linux",
+      "ram_total": 16779538432,
+      "ram_free": 13906911232,
+      "comfyui_version": "0.48.0",
+      "required_frontend_version": "1.61.13",
+      "installed_templates_version": "0.11.130",
+      "required_templates_version": "0.11.130",
+      "comfy_package_versions": [
+        {
+          "name": "comfyui-frontend-package",
+          "installed": "1.61.13",
+          "required": "1.61.13"
+        },
+        {
+          "name": "comfyui-workflow-templates",
+          "installed": "0.11.130",
+          "required": "0.11.130"
+        },
+        {
+          "name": "comfyui-embedded-docs",
+          "installed": "0.5.19",
+          "required": "0.5.19"
+        },
+        {
+          "name": "comfy-aimdo",
+          "installed": "0.6.2",
+          "required": "0.6.2"
+        },
+        {
+          "name": "comfy-kitchen",
+          "installed": "0.2.43",
+          "required": "0.2.43"
+        }
+      ],
+      "python_version": "3.12.3 (main, Jul 15 2026, 23:46:41) [GCC 13.3.0]",
+      "pytorch_version": "2.14.1+cpu",
+      "embedded_python": false,
+      "deploy_environment": "local-git",
+      "argv": [
+        "main.py",
+        "--cpu",
+        "--multi-user",
+        "--listen",
+        "0.0.0.0",
+        "--front-end-root",
+        "/frontend"
+      ]
+    },
+    "devices": [
+      {
+        "name": "cpu",
+        "type": "cpu",
+        "index": null,
+        "vram_total": 16779538432,
+        "vram_free": 13906653184,
+        "torch_vram_total": 16779538432,
+        "torch_vram_free": 13906653184
+      }
+    ]
+  },
+  "browser": "153.0.8010.12",
+  "platform": "linux",
+  "requests": [
+    {
+      "status": 200,
+      "promptId": "513bb6f7-ccbb-41c3-b0d7-cdd896b34d77"
+    }
+  ],
+  "preview": [],
+  "jobs": [
+    {
+      "status": {
+        "status_str": "success",
+        "completed": true,
+        "messages": [
+          [
+            "execution_start",
+            {
+              "prompt_id": "513bb6f7-ccbb-41c3-b0d7-cdd896b34d77",
+              "timestamp": 1797283678672
+            }
+          ],
+          [
+            "execution_cached",
+            {
+              "nodes": [],
+              "prompt_id": "513bb6f7-ccbb-41c3-b0d7-cdd896b34d77",
+              "timestamp": 1797283678673
+            }
+          ],
+          [
+            "execution_success",
+            {
+              "prompt_id": "513bb6f7-ccbb-41c3-b0d7-cdd896b34d77",
+              "timestamp": 1797283678683
+            }
+          ]
+        ]
+      },
+      "promptId": "513bb6f7-ccbb-41c3-b0d7-cdd896b34d77",
+      "outputs": {
+        "2": {
+          "images": [
+            {
+              "filename": "factory_24938_00003_.png",
+              "subfolder": "",
+              "type": "output",
+              "metadata": {
+                "kind": "image",
+                "width": 64,
+                "height": 64
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "screenshot": "/workspace/frontend/.repro/issue-24938/main-local-core.png",
+  "limitation": "Browser/local CPU smoke test only. Desktop installation switching, author video workflow and paid services are unavailable."
+}
