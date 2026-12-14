@@ -1,0 +1,897 @@
+{
+  "browser": "153.0.8010.12",
+  "measurements": [
+    {
+      "stage": "refresh",
+      "scale": 0.6940244165782402,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "## Size\nQwen Image 2.1 has nat",
+          "width": 277.6097412109375,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 277.6097717285156,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "## Prompt Enhancer\n\nThe prompt",
+          "width": 277.6097412109375,
+          "height": 317.8631591796875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Replace costumes for the chara",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "stage": "flux-zoom-switch-0",
+      "scale": 0.6940244165782402,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "## Size\nQwen Image 2.1 has nat",
+          "width": 277.6097412109375,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 277.6097717285156,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "## Prompt Enhancer\n\nThe prompt",
+          "width": 277.6097412109375,
+          "height": 317.8631591796875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Replace costumes for the chara",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "stage": "zoom-switch-0",
+      "scale": 0.6940244165782402,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "# Edit Prompt Enhancer — Gener",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Replace costumes for the chara",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "## Size\nQwen Image 2.1 has nat",
+          "width": 277.6097412109375,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 277.6097717285156,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "## Prompt Enhancer\n\nThe prompt",
+          "width": 277.6097412109375,
+          "height": 317.8631591796875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "stage": "flux-zoom-switch-1",
+      "scale": 0.6940244165782402,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "# Edit Prompt Enhancer — Gener",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Replace costumes for the chara",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "## Size\nQwen Image 2.1 has nat",
+          "width": 277.6097412109375,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 277.6097717285156,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "## Prompt Enhancer\n\nThe prompt",
+          "width": 277.6097412109375,
+          "height": 317.8631591796875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "stage": "zoom-switch-1",
+      "scale": 0.6940244165782402,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "# Edit Prompt Enhancer — Gener",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Replace costumes for the chara",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "## Size\nQwen Image 2.1 has nat",
+          "width": 277.6097412109375,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 277.6097717285156,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "## Prompt Enhancer\n\nThe prompt",
+          "width": 277.6097412109375,
+          "height": 317.8631591796875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "stage": "flux-zoom-switch-2",
+      "scale": 0.6940244165782402,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "# Edit Prompt Enhancer — Gener",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Replace costumes for the chara",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "## Size\nQwen Image 2.1 has nat",
+          "width": 277.6097412109375,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 277.6097717285156,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "## Prompt Enhancer\n\nThe prompt",
+          "width": 277.6097412109375,
+          "height": 317.8631591796875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "stage": "zoom-switch-2",
+      "scale": 0.6940244165782402,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "# Edit Prompt Enhancer — Gener",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Replace costumes for the chara",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "## Size\nQwen Image 2.1 has nat",
+          "width": 277.6097412109375,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 277.6097717285156,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "## Prompt Enhancer\n\nThe prompt",
+          "width": 277.6097412109375,
+          "height": 317.8631591796875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "stage": "flux-zoom-switch-3",
+      "scale": 0.6940244165782402,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "# Edit Prompt Enhancer — Gener",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Replace costumes for the chara",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "## Size\nQwen Image 2.1 has nat",
+          "width": 277.6097412109375,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 277.6097717285156,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "## Prompt Enhancer\n\nThe prompt",
+          "width": 277.6097412109375,
+          "height": 317.8631591796875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "stage": "zoom-switch-3",
+      "scale": 0.6940244165782402,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "# Edit Prompt Enhancer — Gener",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Replace costumes for the chara",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "",
+          "width": 277.6097412109375,
+          "height": 28.45501708984375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "## Size\nQwen Image 2.1 has nat",
+          "width": 277.6097412109375,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 277.6097717285156,
+          "height": 415.026611328125,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "## Prompt Enhancer\n\nThe prompt",
+          "width": 277.6097412109375,
+          "height": 317.8631591796875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        }
+      ]
+    }
+  ]
+}

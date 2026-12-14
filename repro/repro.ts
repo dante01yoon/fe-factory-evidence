@@ -1,10 +1,14 @@
 import { chromium } from '@playwright/test'
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
 const sourceRoot = '/workspace/frontend/.repro/issue-25495'
+const qwen = process.env.QWEN === 'true'
+const first = qwen ? 'qwen-first' : 'flux'
+const second = qwen ? 'qwen-second' : 'ltx'
+const prefix = qwen ? 'Replace costumes' : 'Use the provided'
 const root =
   sourceRoot +
   '/' +
-  (process.env.BUILD_LABEL ?? 'main') +
+  (process.env.BUILD_LABEL ?? 'main') + (qwen ? '-qwen' : '') +
   '-' +
   (process.env.VUE_NODES === 'true' ? 'vue' : 'classic')
 await mkdir(root, { recursive: true })
@@ -34,9 +38,9 @@ await page.evaluate(
     window.app.extensionManager.setting.set('Comfy.VueNodes.Enabled', enabled),
   process.env.VUE_NODES === 'true'
 )
-for (const name of ['flux', 'ltx']) {
+for (const name of [first, second]) {
   const workflow = JSON.parse(
-    await readFile(sourceRoot + '/' + name + '.json', 'utf8')
+    await readFile(sourceRoot + '/' + (qwen ? 'qwen' : name) + '.json', 'utf8')
   )
   console.log(
     name,
@@ -82,23 +86,26 @@ const measure = async (stage: string) =>
     }),
     stage
   )
+const cdp = await page.context().newCDPSession(page)
 const measurements = []
 await page.reload()
 await page.waitForFunction(() => window.app?.canvas?.graph?.nodes.length > 0)
-await page.waitForFunction(() =>
+await page.waitForFunction((prefix) =>
   Array.from(document.querySelectorAll('textarea')).some((el) =>
-    el.value.startsWith('Use the provided')
-  )
+    el.value.startsWith(prefix)
+  ), prefix
 )
 await page.screenshot({ path: root + '/before.png' })
 measurements.push(await measure('refresh'))
-for (let i = 0; i < 3; i++) {
+for (let i = 0; i < 4; i++) {
   await page.mouse.move(700, 500)
   await page.mouse.wheel(0, -120)
-  await page.getByText('flux', { exact: true }).first().click()
+  await page.getByText(first, { exact: true }).first().click()
+  await cdp.send('HeapProfiler.collectGarbage')
   await page.evaluate(() => new Promise(requestAnimationFrame))
   measurements.push(await measure('flux-zoom-switch-' + i))
-  await page.getByText('ltx', { exact: true }).first().click()
+  await page.getByText(second, { exact: true }).first().click()
+  await cdp.send('HeapProfiler.collectGarbage')
   await page.evaluate(() => new Promise(requestAnimationFrame))
   measurements.push(await measure('zoom-switch-' + i))
 }

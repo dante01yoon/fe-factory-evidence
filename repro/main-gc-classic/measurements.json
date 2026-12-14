@@ -1,0 +1,837 @@
+{
+  "browser": "153.0.8010.12",
+  "measurements": [
+    {
+      "stage": "refresh",
+      "scale": 0.8790853008957354,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Use the provided start image a",
+          "width": 421.9609375,
+          "height": 295.3726806640625,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "stage": "flux-zoom-switch-0",
+      "scale": 0.7306509934013631,
+      "nodes": 7,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 336.0880432128906,
+          "height": 604.9676513671875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "stylize the handbag in image1 ",
+          "width": 277.635986328125,
+          "height": 290.7877197265625,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "Change the bag color to blue.",
+          "width": 314.16851806640625,
+          "height": 290.7876892089844,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "stage": "zoom-switch-0",
+      "scale": 0.9669938309853091,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Egyptian royal in blue-and-gol",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "pc game, console game, video g",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a/2",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a/2",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a * b + 1",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Use the provided start image a",
+          "width": 464.15704345703125,
+          "height": 324.909912109375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "# LTX-2.5\n\nLTX-2.5 is Lightric",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "| megapixels | Aspect | Output",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Before you download all the mo",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "stage": "flux-zoom-switch-1",
+      "scale": 0.7306509934013631,
+      "nodes": 7,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 336.0880432128906,
+          "height": 604.9676513671875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "stylize the handbag in image1 ",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "stylize the handbag in image1 ",
+          "width": 277.635986328125,
+          "height": 290.7877197265625,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "Change the bag color to blue.",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Change the bag color to blue.",
+          "width": 314.16851806640625,
+          "height": 290.7876892089844,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "stage": "zoom-switch-1",
+      "scale": 1.0636932140838402,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Egyptian royal in blue-and-gol",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "pc game, console game, video g",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a/2",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a/2",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a * b + 1",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Use the provided start image a",
+          "width": 510.57275390625,
+          "height": 357.40087890625,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "# LTX-2.5\n\nLTX-2.5 is Lightric",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "| megapixels | Aspect | Output",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Before you download all the mo",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "stage": "flux-zoom-switch-2",
+      "scale": 0.7306509934013631,
+      "nodes": 7,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 336.0880432128906,
+          "height": 604.9676513671875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "stylize the handbag in image1 ",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "stylize the handbag in image1 ",
+          "width": 277.635986328125,
+          "height": 290.7877197265625,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "Change the bag color to blue.",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Change the bag color to blue.",
+          "width": 314.16851806640625,
+          "height": 290.7876892089844,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "stage": "zoom-switch-2",
+      "scale": 1.1700625354922243,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Egyptian royal in blue-and-gol",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "pc game, console game, video g",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a/2",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a/2",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a * b + 1",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Use the provided start image a",
+          "width": 561.6300048828125,
+          "height": 393.1409912109375,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "# LTX-2.5\n\nLTX-2.5 is Lightric",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "| megapixels | Aspect | Output",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Before you download all the mo",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "stage": "flux-zoom-switch-3",
+      "scale": 0.7306509934013631,
+      "nodes": 7,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 336.0880432128906,
+          "height": 604.9676513671875,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "stylize the handbag in image1 ",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "stylize the handbag in image1 ",
+          "width": 277.635986328125,
+          "height": 290.7877197265625,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "Change the bag color to blue.",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Change the bag color to blue.",
+          "width": 314.16851806640625,
+          "height": 290.7876892089844,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "stage": "zoom-switch-3",
+      "scale": 1.2870687890414467,
+      "nodes": 8,
+      "vueNodes": false,
+      "textareas": [
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Egyptian royal in blue-and-gol",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "",
+          "width": 0,
+          "height": 0,
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "pc game, console game, video g",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a/2",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a/2",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "a * b + 1",
+          "width": 0,
+          "height": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Use the provided start image a",
+          "width": 617.7930297851562,
+          "height": 432.45513916015625,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "contentVisibility": "visible",
+          "visible": true
+        },
+        {
+          "text": "# LTX-2.5\n\nLTX-2.5 is Lightric",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Guide: [Subgraph](https://docs",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "| megapixels | Aspect | Output",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        },
+        {
+          "text": "Before you download all the mo",
+          "width": 0,
+          "height": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0",
+          "contentVisibility": "visible",
+          "visible": false
+        }
+      ]
+    }
+  ]
+}

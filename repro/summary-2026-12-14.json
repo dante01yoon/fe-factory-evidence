@@ -1,0 +1,375 @@
+[
+  {
+    "build": "main-gc-classic",
+    "stage": "refresh",
+    "scale": 0.8790853008957354,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        421.96,
+        295.37
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-classic",
+    "stage": "flux-zoom-switch-0",
+    "scale": 0.7306509934013631,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "main-gc-classic",
+    "stage": "zoom-switch-0",
+    "scale": 0.9669938309853091,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        464.16,
+        324.91
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-classic",
+    "stage": "flux-zoom-switch-1",
+    "scale": 0.7306509934013631,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "main-gc-classic",
+    "stage": "zoom-switch-1",
+    "scale": 1.0636932140838402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        510.57,
+        357.4
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-classic",
+    "stage": "flux-zoom-switch-2",
+    "scale": 0.7306509934013631,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "main-gc-classic",
+    "stage": "zoom-switch-2",
+    "scale": 1.1700625354922243,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        561.63,
+        393.14
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-classic",
+    "stage": "flux-zoom-switch-3",
+    "scale": 0.7306509934013631,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "main-gc-classic",
+    "stage": "zoom-switch-3",
+    "scale": 1.2870687890414467,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        617.79,
+        432.46
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-qwen-classic",
+    "stage": "refresh",
+    "scale": 0.6940244165782402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        277.61,
+        28.46
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-qwen-classic",
+    "stage": "flux-zoom-switch-0",
+    "scale": 0.6940244165782402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        277.61,
+        28.46
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-qwen-classic",
+    "stage": "zoom-switch-0",
+    "scale": 0.6940244165782402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        277.61,
+        28.46
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-qwen-classic",
+    "stage": "flux-zoom-switch-1",
+    "scale": 0.6940244165782402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        277.61,
+        28.46
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-qwen-classic",
+    "stage": "zoom-switch-1",
+    "scale": 0.6940244165782402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        277.61,
+        28.46
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-qwen-classic",
+    "stage": "flux-zoom-switch-2",
+    "scale": 0.6940244165782402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        277.61,
+        28.46
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-qwen-classic",
+    "stage": "zoom-switch-2",
+    "scale": 0.6940244165782402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        277.61,
+        28.46
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-qwen-classic",
+    "stage": "flux-zoom-switch-3",
+    "scale": 0.6940244165782402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        277.61,
+        28.46
+      ]
+    ]
+  },
+  {
+    "build": "main-gc-qwen-classic",
+    "stage": "zoom-switch-3",
+    "scale": 0.6940244165782402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        277.61,
+        28.46
+      ]
+    ]
+  },
+  {
+    "build": "v1.61.13-gc-classic",
+    "stage": "refresh",
+    "scale": 0.8790853008957354,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        421.96,
+        295.37
+      ]
+    ]
+  },
+  {
+    "build": "v1.61.13-gc-classic",
+    "stage": "flux-zoom-switch-0",
+    "scale": 0.7306509934013631,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-classic",
+    "stage": "zoom-switch-0",
+    "scale": 0.9669938309853091,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-classic",
+    "stage": "flux-zoom-switch-1",
+    "scale": 0.7306509934013631,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-classic",
+    "stage": "zoom-switch-1",
+    "scale": 1.0636932140838402,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-classic",
+    "stage": "flux-zoom-switch-2",
+    "scale": 0.7306509934013631,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-classic",
+    "stage": "zoom-switch-2",
+    "scale": 1.1700625354922243,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-classic",
+    "stage": "flux-zoom-switch-3",
+    "scale": 0.7306509934013631,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-classic",
+    "stage": "zoom-switch-3",
+    "scale": 1.2870687890414467,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-qwen-classic",
+    "stage": "refresh",
+    "scale": 0.6940244165782402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        277.61,
+        28.46
+      ]
+    ]
+  },
+  {
+    "build": "v1.61.13-gc-qwen-classic",
+    "stage": "flux-zoom-switch-0",
+    "scale": 0.6940244165782402,
+    "matching": 1,
+    "visible": 1,
+    "sizes": [
+      [
+        277.61,
+        28.46
+      ]
+    ]
+  },
+  {
+    "build": "v1.61.13-gc-qwen-classic",
+    "stage": "zoom-switch-0",
+    "scale": 0.6940244165782402,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-qwen-classic",
+    "stage": "flux-zoom-switch-1",
+    "scale": 0.6940244165782402,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-qwen-classic",
+    "stage": "zoom-switch-1",
+    "scale": 0.6940244165782402,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-qwen-classic",
+    "stage": "flux-zoom-switch-2",
+    "scale": 0.6940244165782402,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-qwen-classic",
+    "stage": "zoom-switch-2",
+    "scale": 0.6940244165782402,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-qwen-classic",
+    "stage": "flux-zoom-switch-3",
+    "scale": 0.6940244165782402,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  },
+  {
+    "build": "v1.61.13-gc-qwen-classic",
+    "stage": "zoom-switch-3",
+    "scale": 0.6940244165782402,
+    "matching": 0,
+    "visible": 0,
+    "sizes": []
+  }
+]
