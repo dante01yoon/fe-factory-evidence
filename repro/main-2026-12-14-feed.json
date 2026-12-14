@@ -1,0 +1,51 @@
+{
+  "frontendCommit": "04b39c753984b4a5a6180eec68d6036f2199e929",
+  "browser": "153.0.8010.12",
+  "feed": [
+    {
+      "rect": {
+        "x": 0,
+        "y": 874,
+        "width": 1440,
+        "height": 126,
+        "top": 874,
+        "right": 1440,
+        "bottom": 1000,
+        "left": 0
+      },
+      "display": "flex",
+      "imageCount": 1
+    }
+  ],
+  "images": [
+    {
+      "naturalWidth": 64,
+      "naturalHeight": 64,
+      "rect": {
+        "x": 25,
+        "y": 884,
+        "width": 64,
+        "height": 64,
+        "top": 884,
+        "right": 89,
+        "bottom": 948,
+        "left": 25
+      }
+    }
+  ],
+  "toolbarButton": [
+    {
+      "rect": {
+        "x": 838.390625,
+        "y": 66,
+        "width": 192,
+        "height": 36,
+        "top": 66,
+        "right": 1030.390625,
+        "bottom": 102,
+        "left": 838.390625
+      },
+      "text": "Show Image Feed 🐍"
+    }
+  ]
+}

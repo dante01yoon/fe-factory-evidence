@@ -27,10 +27,10 @@ await page.screenshot({ path: `.repro/issue-25014/${label}-rgthree.png` })
 await page.locator('dialog.rgthree-dialog[open]').getByRole('button', { name: 'Close', exact: true }).click()
 await page.locator('dialog.rgthree-dialog[open]').waitFor({ state: 'detached' })
 await page.evaluate(() => window.app.extensionManager.command.execute('Comfy.ShowSettingsDialog'))
-console.log('SETTINGS', await page.getByText('pysssss', { exact: true }).evaluateAll(elements => elements.map(e => e.outerHTML)))
+
 await page.screenshot({ path: `.repro/issue-25014/${label}-before-settings.png` })
 await page.getByText('pysssss', { exact: true }).click()
-console.log('AFTER CLICK', await page.locator('body').innerText())
+
 await page.getByRole('button', { name: 'Manage Custom Words', exact: true }).waitFor()
 await page.screenshot({ path: `.repro/issue-25014/${label}-pysssss-settings.png` })
 const setting = await page.getByRole('button', { name: 'Manage Custom Words', exact: true }).evaluate(button => {

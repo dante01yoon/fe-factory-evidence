@@ -1,25 +1,23 @@
-# Issue 25014: author screenshot follow-up, 2026-12-13
+# Issue 25014 — 2026-12-14 follow-up
 
-Verdict candidate: review-existing, limited to rgthree centering; settings-label crowding reproduced; toolbar wrapping did not reproduce, and smZ workflow data is missing.
+Verdict: needs-info for the newly clarified smZNodes disconnected/wrongly connected wires. No workflow JSON or smZ version supplied; no assertion that this symptom failed to reproduce or is outside the frontend. No code changes.
 
-Main ee815f24ec63a1d1d597bf3c50d0815e54bf39a1, package1.62.1; open PR25315 head559ae9337479d464481684031490541a7765609d. Real ComfyUI0.48.0 CPU/multi-user, Debian13, headless Chromium153.0.8010.12,1440x1000. main-current.json / pr25315.json and their feed JSONs are current measurements. main.json/fixed.json/v1.60.3.json are retained historical evidence, not fresh release reruns. PR and return-to-main builds installed with pnpm install --frozen-lockfile because the lockfile differed.
+Tested origin/main 04b39c753984b4a5a6180eec68d6036f2199e929, frontend 1.62.2, real ComfyUI 0.48.0 CPU/multi-user, Debian 13, Chromium 153.0.8010.12, viewport 1440x1000. Author uses frontend 1.61.13 / 1.60.3, core 0.47.0, Linux Mint 22.3, Firefox, ROCm. Other 17 packs, author workflow/models, Firefox and GPU not tested.
 
-Packs verified against ComfyUI-Manager's public custom-node-list.json and installed only in the backend container via /workspace/.install-custom-node.sh:
-- https://github.com/rgthree/rgthree-comfy @bc48c6aaeca87bedbc14245d89f9bc6be37a630e
-- https://github.com/pythongosssss/ComfyUI-Custom-Scripts @609f3afaa74b2f88ef9ce8d939626065e3247469
-- https://github.com/shiimizu/ComfyUI_smZNodes @fa16c4dca9068706966728376e5d3ecad92f7a91 (default branch; author did not supply their smZ version)
-- ComfyUI_devtools from frontend checkout. Other17 packs not installed. Both affected UI packs reproduced the centering/settings state before smZ was added; final main/PR runs include all three packs. Final fresh startup had no IMPORT FAILED; object_info includes smZ CLIPTextEncode and smZ Settings, extensions lists pysssss/rgthree scripts. No install.py, standalone pack script, or model downloads. Installer staging permissions and replacement of existing target needed repair; stale --since2m logs included previous failed imports.
+Registry eligibility checked against ComfyUI-Manager custom-node-list.json. Installed only via /workspace/.install-custom-node.sh:
+- https://github.com/rgthree/rgthree-comfy bc48c6aaeca87bedbc14245d89f9bc6be37a630e
+- https://github.com/pythongosssss/ComfyUI-Custom-Scripts 609f3afaa74b2f88ef9ce8d939626065e3247469
+- https://github.com/shiimizu/ComfyUI_smZNodes fa16c4dca9068706966728376e5d3ecad92f7a91 (same as preceding triage; author's version unknown)
+- setup's ComfyUI_devtools also present.
+All three imported on final startup, smZ CLIPTextEncode and smZ Settings in object_info; custom scripts and rgthree in extensions. No model downloads or install.py executed. Initial custom-scripts directory permissions failed; removed using helper and reinstalled with umask 000; fresh startup imported it. Stale installer log tails still show prior import failures.
 
-Author comments7610635006/7611007670 show crowded TextAutocompleteEnabled, custom-words dialog and toolbar text; comment7612258601 adds smZ screenshot without workflow. No private Image Feed screenshot requested. Synthetic solid-color64x64 core EmptyImage->SaveImage used instead.
-
-Measured main ->PR: rgthree800x924 at0,0 ->320,38; words1068x800 at186,100 unchanged; custom setting table-row width379 unchanged. Feed displayed one64x64 image in1440x126 bottom panel in each. Toolbar Show Image Feed stayed one line at192x36; the author screenshot wraps its label and also includes Manager, not installed locally. Toolbar wrapping was not reproduced. PR fixes native-dialog centering only; it does not resolve the reported settings layout. No focused second fix or merged regression culprit established in this run. Original centering root cause: Tailwind Preflight resets native dialog margins to0; PR restores auto margins in packages/design-system/src/css/theme.css. No source changes or new PR made in this run.
-
-Rerun from frontend with the three packs installed and the chosen build served at localhost8188:
-
-```sh
+Rerun from /workspace/frontend:
 . /workspace/.swarmhost-env
-FRONTEND_COMMIT=$(git rev-parse HEAD) REPRO_LABEL=main-current node_modules/.bin/tsx .repro/issue-25014/probe.ts
-FRONTEND_COMMIT=$(git rev-parse HEAD) REPRO_LABEL=main-current node_modules/.bin/tsx .repro/issue-25014/feed.ts
-```
+FRONTEND_COMMIT=$(git rev-parse HEAD) REPRO_LABEL=main-2026-12-14 node_modules/.bin/tsx .repro/issue-25014/probe.ts
+FRONTEND_COMMIT=$(git rev-parse HEAD) REPRO_LABEL=main-2026-12-14 node_modules/.bin/tsx .repro/issue-25014/feed.ts
 
-probe.ts opens the real pack dialogs and Settings>pysssss. feed.ts runs safe core image generation and measures real feed images/panel and toolbar. Browser/OS, backend0.47.0, GPU, other packs and the actual smZ workflow differ from author. No not-frontend or not-reproducible verdict is inferred from those differences. Main restored and rebuilt before posting.
+probe.ts opens actual pack dialogs/settings. Measurements: rgthree 800x924 at (320,38), footer inside 1440x1000 viewport; pysssss words 1068x800 at (186,100); crowded settings row width 379. PR25315 merged as a2eeb50df6a168ad9c051231a08c321ebccb2afb and is included in main; centering fixed, not every issue symptom. Historical root cause: Tailwind Preflight margin reset; packages/design-system/src/css/theme.css native dialog auto margin restored. No root cause established for the smZ connection symptom because saved graph data is missing. Settings crowding persists; not diagnosed in this reply-focused run. feed.ts queues a synthetic solid-color 64x64 image only.
+
+Author conversation: Dec14 08:32:37Z clarifies disconnected/wrongly connected wires; 08:32:57Z repeats earlier zoomed-out screenshot. No JSON, commit or specific affected connection supplied. Body API prompt is core-only and cannot establish smZ saved link state. Earlier screenshots retained in GitHub; private feed images not requested.
+
+Feed measurement: one loaded 64x64 image in a 1440x126 panel. Toolbar 192x36. Screenshot shows an unrelated “3 issues found” toast from core-only API prompt loading; no conclusion about smZ connections is inferred from this synthetic graph.
