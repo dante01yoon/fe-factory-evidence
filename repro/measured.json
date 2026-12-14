@@ -1,0 +1,17 @@
+{
+  "browser": "153.0.8010.12",
+  "output": {
+    "x": 561,
+    "y": 314
+  },
+  "during": {
+    "connecting": true
+  },
+  "afterSyntheticBlur": {
+    "connecting": true
+  },
+  "afterEscape": {
+    "connecting": false
+  },
+  "limitation": "Synthetic blur on Linux Chromium; not Windows Alt+Tab or Cloud 1.57"
+}
