@@ -1,0 +1,4216 @@
+{
+  "commit": "e1e4a9387f09b8f4a4d3b4420bd54b349d87bd49",
+  "frontendVersion": "1.62.2",
+  "mode": "offline",
+  "browser": "153.0.8010.12",
+  "backend": "0.48.0",
+  "sampleCount": 12,
+  "samples": [
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_ideogram_4_6_text_to_image",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/14e76fe3-4f7b-4d3f-a5e4-fea580843b7c",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-image_ideogram_4_6_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d914406e-977a-4ed0-b30d-69b491cbd268",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/ca961bec-22b9-495c-8965-082df3d77aa7",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-video_fastpan2",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/bc34abaf-a828-4abc-90be-8d9b535b6616",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/12be388c-88ff-487c-840d-a3cf90ddce0d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e29e5ef2-847d-45a6-8002-b6d05d7a05c4",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro_3_layer_split",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b6b8391c-f2f2-4585-9a73-2bdb79db2f35",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_extend",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/b365334a-e40e-43f8-ac59-52fc1df4406d",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_i2v",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/636ca3bc-772a-46be-9fda-c4a985b6ebd4",
+            "loaded": true,
+            "width": 350
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 323.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_t2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_r2v",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_happywan_video_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-utility_birefnet_v2_remove_background",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ]
+  ],
+  "failures": [
+    {
+      "url": "https://testcloud.comfy.org/api/features",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "https://testcloud.comfy.org/api/features",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "https://stagingapi.comfy.org/releases",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "http://localhost:8188/api/userdata/comfy.templates.json",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://testcloud.comfy.org/api/features",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/text_encoders/qwen_3_4b.safetensors",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "https://stagingapi.comfy.org/releases",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    }
+  ],
+  "requests": [
+    {
+      "url": "http://localhost:8188/api/users",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/user.css",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/userdata/user.css",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/materialdesignicons.min.css",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/index-PzsaYRZ7.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/preload-helper-DoZtAiAe.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/rolldown-runtime-BRpiWFbD.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/main-DrnX-KXI.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-sentry-CWdnZE7U.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/assert-DvgcKY-c.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/isEqual-7EiYd8jm.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/noop-CWUDMooX.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/isPlainObject-CdSPyrbw.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/globalThis-DFbHzJPE.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/isEqualsSameValueZero-DLLDQsYR.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/cloneDeep-CMKFoWak.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/reportError-CjhpETbr.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/graphTraversalUtil-Dr1O1aX8.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-yjs-Bh2hYDwU.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/errorUtil-BGbSgWl-.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/uuid-CjXrn2sn.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-markdown-Bfw8vXB3.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/litegraph-Byv2i0D1.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/toString-C_t_qRR4.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/omit-LTwel6GD.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/isArrayLike-CYjZQ44x.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-zod-D92eNrQO.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/i18n-CGAJEsF_.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/commands-l0nX9Olr.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-i18n-n2l7ieho.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/formatUtil-CVVfOH6u.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/main-CTOznHWq.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/settings-D9WEF52f.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/isObject-D5BYTiTQ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/colorUtil-D-D-whVk.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/src-lQcnQeYD.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/DeploymentStatusIcon-mkgkxaQx.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/nodeDefs-CWbNuSRR.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-reka-ui-CU8kIJG8.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-axios-P5YX29hy.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/safeStorage-BBAnGJwN.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/get-BuKyhOX3.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/toastStore-D1y-CUhQ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/devFeatureFlagOverride-BdUcDOk3.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/firebase-bQsBejhJ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/remoteConfigStore-ynUv1j-h.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useSafeStorage-paGIpaif.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-firebase-Dv9HcjEk.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/downloadUtil-CnuGCxWn.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/api-CUDlNd-Y.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/workflowStore-Nwo34oa1.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/treeUtil-CvZUKZzY.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/isArguments-C5y-5OMs.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/dialogService-Dz3-4H8M.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/workflowService-CaqJ8LGv.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Button-R43T9jsU.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/src-BVoFnOlM.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/settingStore-CKAP140S.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/dialogStore-Ddforclw.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/DialogTitle-EGQbQVXT.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useCopyToClipboard-BoUlsMzZ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/pendingServerFact-CnUdumSQ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/appInstance-CyK1Dp_y.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/delay-B4tJnmgk.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/systemStatsStore-CTIQAG3Z.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Input-D7kAYU0d.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/comfyApi-D7fV-Xey.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useFeatureFlags-CCpT7Ufs.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/desktopHostSession-CnllDGOS.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useErrorHandling-D9VY2gZc.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/iteratee-mbu4VF3U.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/authStoreAccess-CTebjyQG.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/teamWorkspaceStore-CBsWl2Be.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/telemetry-9npY_Iva.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/main-FFc3Xi_7.css",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ssoRequiredDialogKey-DdXjbZmC.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/errors-DUzXSAQw.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/projectsTelemetry-DMS8sYVD.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/groupBy-BROZt9Mq.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/executionErrorStore-CSYnngoh.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/canvasStore-SgMXfyqi.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/litegraphUtil-MCWxOgYM.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/inputSpecInterpreter-NLmxEXAY.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/graphLoadState-CZisyaoi.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/confirmDialog-Bn5GemG0.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/commandStore-a3782RHu.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/shuffle-CzTHa306.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ComfyNodeDefImpl-Dtza-6hd.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/debounce-D7FMHHPj.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/debounce-DL1bmSwE.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/resultItemUrl-DLbwIxKM.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/nodeOutputStore-B2VynmoW.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/hdrFormatUtil-zwHzjtz1.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/utils-7Bry1iD4.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/cloudPreviewUtil-aUD6Vduw.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/createAnnotatedPath-D5CVF9Gx.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/utils-B4_8RL17.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/camelCase-VjJdFBsZ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/deburr-DctV1SLm.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/layerEditorDialogKey-DsguPwOs.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/comboWidgetInventory-DdlVeZs0.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/executionStore-BUyn789E.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/workspaceStore-BOf2QYcE.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/nodeDefStore-4xviPdAp.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/applyTheme-BN9QFoRQ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-vueuse-GY6XGBhO.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/markdownRendererUtil-D1fLfYcE.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/authStore-BgUXRizW.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/cloudWebSessionStore-C-fLuaBt.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/workspaceSignInHandoff-CiOEUYwv.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/oauthPkce-DqkasLxh.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/types-qcWAupLx.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/refreshRemoteConfig-sCatl29C.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/subgraphNavigationStore-BdcArUf7.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/quick-lru-YztcFUna.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/modalUtil-BmwnWPZV.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/sidebarTabStore-ro6fj777.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useCurrentUser-YYYx8kI8.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/extensionStore-RnV-EQZZ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/appModeStore-Iimry66a.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/hostTelemetryEnabled-DIYN3oOg.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Badge-QCGj40Q2.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useChainCallback-C6Dt8atY.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/controlWidget-v5Q_8jkS.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/usePopoverSizing-BtHra4fw.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useAttrsClass-CU6kGRkH.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/assetsStore-Ca3gMSV1.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/metadata-BkJBk0Gn.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/signedOutPreview-CeAULqHp.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/taskItem-CN_qNiFy.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/widgetValue-DWQ2smZK.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/deploymentPickStore-BeEH2Zdm.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/lightsValue-DVcqXd9R.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/domWidget-BhSZqHgc.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/clamp-D6K3QEp8.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/AppDialogPanel-DsFX3Yq6.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Card-B-TqG9j7.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/linkedConcatSlots-CmoFRBz4.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/nodeReplacementStore-DEfKqW5H.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/pngEncodeUtil-D828jgzy.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/v4-CwhPP3vG.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/graphRenderTransform-38QF6_lg.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useUnreadyDeploymentRun-Ct9RqUuG.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useBillingCapabilities-Bmv6lv_1.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useDeploymentLabels-DwLWlCBP.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/serverFact-CiuQvdoZ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/workspaceIdentity-M9Bxu2zn.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/creditsUtil-j6J0cDdw.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/billingDialogsAccess-cmOViD-c.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/types-DJTjkeNN.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/projectChange-ykxSe5cC.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/workspaceBillingStateStore-BTtEyutN.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useSubscriptionDialog-BLJRexKr.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useBillingDialogs-DsSlfs2L.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/desktopBrowser-CPms7R3W.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/billingTab-BEsAMhSy.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/checkoutJourney-BQeMjq9a.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/tierPricing-7KpC_r8n.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/productLink-CktLr1mG.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useBillingUI-Bc9dgAg1.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/openPlatformPlans-BmUq2_EW.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/platformLink-CSHPK4KV.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/subscriptionDialogAccess-W81-RkYh.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useBillingContext-BcEC12JC.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/pendingSubscriptionCheckout-q0L_28Br.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/billingPlanTelemetry-CoxLssgo.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Checkbox-B8oENQTe.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/checkoutJourneyTelemetry-BNctR8cT.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Switch-DCi80ITn.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useAuthDialogs-LG6MIa0p.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/FormNumberField-B-kEhqC5.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/billingActionNames-DGXsWsp3.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/envUtil-DW0OJ5py.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/NumberFieldInput-CpoGMQOv.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useExternalLink-yNlBr0tX.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/resolveWidgetValueAsset-BJdw_cc6.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/usePaymentRecoveryDialog-BV1wFnG5.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/missingMediaScan-oa6ko7aM.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/previousFullPath-C4YEDdZl.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/redirect-CRQK8UhF.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/platformFrameStore-CwCvMq7h.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/queueStore-uFVxibr8.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/stripUnsafeNodeNameCharacters-BEDZz_y8.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/modelReplacements-5dU2KlbH.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/agentHandoff-BQXtv6r9.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/missingModelScan-BVG1Ki55.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/platformWorkflowHandoff-Be8jBHds.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/customDeploymentPitch-DQY1F8wd.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/cloudIdentityBoot--WN46Q1S.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/packUtils-DsyqQuWC.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/userStore-D8IkaRwL.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/comfyRegistryStore-D4OyvOx0.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/nodeTitleUtil-DPNpq8Yd.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/templateTypes-Nyh96jmZ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/litegraphService-BZRxLRs2.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/nodeAddSource-DTm8jbFv.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/LayoutDefault-DFzf4Q_u.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ssoEntryQuery-CkRFkewd.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useWorkspaceSwitch-uM3WkLvs.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useCreateWorkspaceRefusal-DxOyrU12.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/WorkspaceProfilePic-CCE1cWJr.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/paymentLinkWorkspace-DdkMmbzR.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/oauthState-Tewq1tk5.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useAuthActions-CnJBqBEC.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useRunButtonTelemetry-DRQSURi2.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/getExecutionContext-pMtDnKJM.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ui-C6okIdmo.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/categoryUtil-L_TyEnAE.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/formats-Dfe85Q2Q.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/desktopLoginRedemption-Dm0E9-Kb.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/workflowTemplatesStore-B2knK_Y6.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/desktopWorkflowRelay-BiiIJJme.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/graphLoadFailure-k9eF-fGT.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/localAgentPanelPort-CJNTN4Ag.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useOpenAgentPanel-6qnHoEeE.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useAgentConsent-jBpMaNfk.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/agentPanelStore-DCFTyveF.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/agentConversationStore-Dqz1uGms.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/agentApiSchema-CobAteh4.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/DialogClose-Bc8t75UF.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/DialogPortal-DgVd5VFc.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/agentConsentStore-DJWPdTx-.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useWorkspaceDialogs-r7PvfIxk.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/DialogHeader-CFWuIUrk.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/TooltipProvider-DH0NSDxO.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/usePartnerNodesRunGate-DAxvpesY.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/askAgentPort-CoZTSJwS.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/desktopRunImageOutput-YsZCMiX8.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useAccountPreconditionDialog-VDOa9JqL.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/embeddedChatNode-ApgaPpyL.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/app-Mqk-UAmB.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/missingNodeScan-CmrO4sVX.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/defaults-C0DLVp3r.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/escapeOverride-DwS0yvye.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vintageClipboard-f2bEVvtM.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/constants-6Ctkc_XQ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/keybindingService-BamTagMd.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/parser-Bkc0Jy7y.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Load3dUtils-ByoUrKSz.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/uploadTempFile-CoL4PR76.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useComfyHubPublishDialog-1FpKhRzg.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/SelectValue-Bu0-8TEh.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/SelectTrigger-CniHcLqt.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/refreshRemoteConfig-C6wP2g3p.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/api-BMm_qScJ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/features",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/localWebSession-y2r5YG47.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/users",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/localBillingWebFlagStore-BrGt5QON.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/i18n-DXRCEVFQ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/authStore-DFJXJ50a.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/system_stats",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/object_info",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/settings",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/userdata",
+      "status": 404
+    },
+    {
+      "url": "http://localhost:8188/assets/WidgetTextPreview-D8lGbkty.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useStartScreenSidePanel-BavAFPwl.css",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/async-D0hgmW2E.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/AppSpinner-DzwTc70B.css",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useAssetFilterOptions-De7AEWd1.css",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/GraphView-fIlGst4b.css",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Textarea-DGSuRaRT.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/MarkdownView-B4eLmsTc.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/SanitizedHtml-BE9bUrki.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/widgetEntity-BcLpnknK.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/layout-CU3tQTqW.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Menu--UDtmLke.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Skeleton-k1CFyvn_.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/AppSpinner-BRAmbZmL.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/menuStyles-CY1HWrHK.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/_plugin-vue_export-helper-CYvlT22i.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useNewUserService-DJccddNH.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useStartScreenSidePanel-BRWN2QmK.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/AppSingleSelect-Cclh5CKn.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Message-ChwWNRQI.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useSurveyFeatureTracking-BY1xdxzf.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/SingleSelect-BNPQWNg-.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/modelStore-CxCRfZhI.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useFeatureUsageTracker-BfMBa6i-.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useModalLayoutLabels-DqWDuUXs.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Tag-Cf5L7Gmk.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/missingModelDownload-C-g2pcNX.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/TagRemoveButton-CHxu3rpx.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/AsyncSearchInput-RrXBUmGx.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ContextMenu-DJYWItAG.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/numberUtil-B6f4yQQN.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useSubscriptionPaywall-BDHz6jgO.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/MenuItem-Axg6x9Sq.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/deploymentSwitcherStyles-CXo7wBeW.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/platformFrameWaysIn-BThR62iY.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/watchBuildOfferShown-DC5jFavc.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/onboardingTourStore-Ch4haP0V.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/dateTimeUtil-DTQOY64c.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/PopoverContent-HjYNBJCi.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useRetryableMediaSrc-DEXZkPXc.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/SearchInput-B-xNWElb.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/VideoPlayOverlay-b0jRXKrS.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ZoomPane-CHsb7VM2.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/WaveAudioPlayer-CIqWaxDv.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Slider-CXW1l9qH.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/mediaReloadUtil-CGq4Jz5B.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/load3dViewerDialog-Dyplr7m6.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useImageQuiet-BlwPUXQM.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useTextFileContent-B99rhcpA.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/missingModelMetadata-Dsl7AQkm.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/UserAvatar-BCVl3Sfv.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/GraphView-D3p-K6jc.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useWorkspaceTierLabel-D8_xXK1Z.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/DialogDescription-T6eGBOxY.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/AddCreditsRefusalReason-Bmkt96TH.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/addCreditsAvailability-1elDhClm.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useWorkspaceUI-aSqmT1yF.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/modelFileUploadApi-B0WrUq73.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useCreditsCardCopy-CzvS1VEQ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useScheduledPlanChange-ChrK9UYl.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/localModelUploadStore-Bh09lVEz.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useAssetFilterOptions-Dh8OTN87.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/sum-4srlAedP.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ButtonGroup-C3YqYReD.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useMoreOptionsMenu-CB46nVxj.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/Loader-EuW2twnD.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/RadioGroupItem-CW1t9_WG.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useAssetDownload-D_leu529.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/nodeFilterUtil-y-PhjAeC.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/browserTabTitleStore-xs-IaEts.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/firstRunEntry-bfppvCfN.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useWidgetHostNode-CjIB8E_O.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useLiveGraphNode-Bzu9MhIR.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/AudioPreviewPlayer-DjO2RqtC.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/textareaFloor-CerpLzU9.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/TabsTrigger-U6heujpY.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useCompositedTransform-CGYJ7ezr.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/widgetPropFilter-DqlyulLU.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ToggleGroupItem-CTEzcjQh.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/agentPanelRenderStore-SLs8WIOO.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/onboardingOverlayStore-DxpTwYag.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/CreditBadge-DrpCH-B-.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/releaseStore-BdBsy6bk.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useTypeformEmbed-D6XmUpf9.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/pushedMessageGate-BYbz3eab.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/SubscribeToRun-CAyCX2qD.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/feedbackDialog-CiaNJ2dh.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/TypeformEmbed-BsxHjuV9.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/workflowTabActivityStore-DvLOXaOg.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/extensionPath-B6Lya-0O.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/workflowShareService-BX5NVMt-.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/curveUtils-CqmNn9uO.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/usePragmaticDragAndDrop-BpHHnJt1.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/AppToaster-BNl1iYcb.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/LoadingOverlay-DFaZkHmt.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/usePricingTableUrlLoader-D8pF_Q9r.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/assetPreviewUtil-BlGOAir6.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useDismissableOverlay-BnjDS5qc.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/nodeWidgetValues-BorECy3i.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/AppColorPicker-DLVnhOVH.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ColorPicker-RA4o5C_K.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/maskEditorStore-Bro6aSrQ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/withTimeout-DyMc24nR.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/TagEditor-ClbMsNtx.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/partnerNodeGovernanceStore-jDBoEdG2.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/serverConfigStore-C577maZj.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/i18n",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/InputGroupInput-CQ0XIV-m.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ScrubableNumberInput-BBdRlD6k.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-xterm-BKlWQB97.css",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/internal/files/input",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/jobs",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/extensions",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useTerminalTabs-CPpUkS81.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-xterm-D7dW41J2.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ChatWidget-x1aljXGs.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/nodeTypes-Dc-cVgq6.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/core-DXfk59uJ.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/widgetBridge-BjpdNozh.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/orbitDragMath-CxYWTkMI.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/recordModelChange-cvKAroGt.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useCompositorLayers-BAWntNuR.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/reportLoadModelOutcome-CRirlGXj.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/supportedModelFile-DVtVCqC8.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useCanvasTransform-REjIjXRU.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/brushDrawingUtils-CxnBoX2W.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/audioService-D14LT8TW.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/nodeTemplates-DJNhx20D.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/agentPanel-DCXn2W-c.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/agentTabTitlePrefix-vUhNaM-8.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/extensions/ComfyUI_devtools/preAttachLegacyWidgets.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/extensions/ComfyUI_devtools/hiddenAriaDialog.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/extensions/ComfyUI_devtools/legacyCompatibility.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/extensions/ComfyUI_devtools/unresolvedDuplicateWidgets.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/extensions/ComfyUI_devtools/comparerWidget.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/extensions/ComfyUI_devtools/ecosystemSimulacra.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/scripts/app.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/userdata",
+      "status": 404
+    },
+    {
+      "url": "http://localhost:8188/api/default_workflow",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/fonts/inter-latin-normal.woff2",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/jobs",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/jobs",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/node_replacements",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/jobs",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/userdata/comfy.templates.json",
+      "status": 404
+    },
+    {
+      "url": "http://localhost:8188/assets/LocalRunButtonWrapper-CL0tjVUg.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/regionProbe-BAiI7NPV.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/ComfyQueueButton-D7r5lpRk.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/agentRunModeStore-CUT8MoIj.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/agentClientSession-PSCwprJG.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/NewTabStartScreen-BNuYkLKa.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/useAgentWorkflowSelection-CHEr6hQg.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/vendor-tiptap-DztkLui9.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/missingModelMetadata-9WZ6mp5j.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/releaseStore-CNl8FjbU.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/internal/folder_paths",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/workflow_templates",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/workflow_templates",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/index_logo.json",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/index_logo.json",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/index.json",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/index.json",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/logo/fish-audio.png",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/image_ideogram_4_6_image_edit-1.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/video_fastpan2-1.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/api_happywan_video_extend-1.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/api_happywan_i2v-1.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/image_ideogram_4_6_image_edit-2.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/api_nano_banana_pro_3_layer_split-1.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/api_nano_banana_pro_3_t2i-1.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/image_ideogram_4_6_text_to_image-1.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/templates/api_nano_banana_pro_3_image_edit-1.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/userdata",
+      "status": 404
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/7ed5ddffb1fef33a3972931883715872bb7393dcf409930b44f47cb46ddc825e",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/c92c0ce9cbe032a9ec9c4ba46f2a99ad5f957213d747b2b8f1f67d5e9707f85f",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/c8e112a08f89b78e0edc97534ff537e847bc22605609033105ef7e569a995592",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/25617a4b93bf55875d02c174b4cd4055ec4743209fc7d20b7c9c0c6bbde516f2",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/df1b9a114a8b6e9d54b06faf496f1f775e91e89902778a138159576fc8208aba",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/864dbb294ed22edbe1ed9bd94f7895e1adaf3b69c671153435222e4f4a49edd6",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/076cd47cb2734efd70b4231f0c460df03e239ac9cccf33c43fc2285919bd40a7",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/a17b1b1ddb718cd86c4870d383f482673d5060772f93ca881577b6e5cbcfcb44",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/6a62fc0c8034d7b18959efb06f2126cb966bcc17a186bf3304771d29a1dfec66",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/dec2232faf054869e1bfb7ad94988b7d719a76f4f5e40688ed0b85c91051290b",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/2bffafb9fe7937a1f2951f9146c69e1fcce16345b1b80e1e52007fa5a7561fac",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/7fa24e84ad512639416f6eba97ab0c0d56fa28a4a68e67e54c658c3d44a8931f",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/19b233b94fdb5e161f92d45d4434e6bae1f05136f188cb74fe44868fdecbc43f",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/01387b1ec82739c52a9748a604e21f3f2bc58bebcea7889437e33e5406f01ca8",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/03b516fc2ca5792b4da174362b4d3006c001c6f118be0935c4736905fca56b2a",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/492492102e8e924f6c0e3ff8bd8386a29a5c0d23a216ef8bac1866ae9bfde066",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/93d2c36ee01b9b23ea9d702258042b55ab9f47aded4f41650c13fbbde7e28636",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/512598dd98ee17297b98f4d0a69e69e1422f82f2ec2ac551add609ab93f81ae0",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/ec745e9f214e0671d2a03747c62c4771745fe3d4f2ba681410442e0cb00357f1",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/5a7bb76991e012e811c1ef55bf95d83cd24f54f2f5bb4f272437a823012da59c",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/695383ffdcb9a6fa56718e48822901f8cc38b2bd5a73069b3ce79cc80b7f79b1",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/8b8d4c3097e72211365b99e3ea87a90ccb2240dc643a862946bf8b904570b49a",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/2ff7e798a775906cfafcf01a74c9f2f8a9acffb6a95536b3fcfff7fe7935b3dd",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/d528442ba1276590fec21ed2e4ac49ef578fbfdd740e2765d9f50713fdfc78c2",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/16e2557fbfcd08f18edcdc61d1837e7069ad6f1ca62669f6b10e41c069190a86",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/d22e2926dbcab6c110a4ad39e3eaf4f43a40dab3a20531cfa228e325f7eb6f67",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/688c203d7b3f8630f7a8060211fe41e233073799ad7287a8e07774d341d2392f",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/4cbd8e8eccf135f6b7a9bd5c0091cb42b8fa792e8f35ab1fd7ef5fcd573847c3",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/a924a6ad66038ccce5f6c252a87aa0c91d8d8144689951a46c36ee245b3ba077",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/ccb0aa1d43df0bee95cbd27e22ffe7914935055d33066da7c429ac63e9bea8e6",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/2cbd7fce066826620c31190c97df0b992918943d781563053bd65e557a907df7",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/223f0022f1537094114c190eb2c29f59f95146e268fb243f5ad06649e8fc07c5",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/bcb7a4bff27a0b3685be3e49f1138053e491e101f2e7d9067db538ca3b988361",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/ebd4b5c53d935307c6e07a5b21dbb17ef75c2bb7bd94555e19e1a9c9b5692f7a",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/67fda65cfe322a64f9d45199576404d6639436593c0a7a8be617860e296cda20",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/2293450dff17b071a4be0a895471b01025ea0abc2a05e6ae93f4034009486846",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/7ec36ecb73b798e0b714e8c1dde75ad0b455f1bccf0a04f2408d8f97176e96d7",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/0a511c545ac9e8d62ea3256b4745d0f522f12ca6ec2207729c7d373be66926fd",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/2e49869418777d1c5475c204dc93c80ecd25d13f7b32f8c1d88998763c22c88a",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/01138ef57e788ca4b4a744d02d3aa75ea09521f22c0d1a597a6b560ac1ce0a4c",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/bdb85932a57469c1ea081e4000414f9b0076ca5784fc67f33d201046883821e4",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/acc926f7073d81bbf05ca6e215f2ef48ee4226ac422d5f7eaacd2de9df6d5bca",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/d4c0a08a864b9e17a7994748b497b668d9d8010ce4f0a774d846e48632a6f52e",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/6210a0344a1926b2959d2fcd2a4a164a18395aafbc48bc04d29bedb6dd6ac55d",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/41c2ef414000564accec589e0b3c6647a98dbd1354108265e504adecb6b4b30a",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/14230f7312dfae0ceab2d7df9edd27b150bae595d8e5b4f7d01c13fe01272de7",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/b4356a32eb3a8db38f4ac8b374c94d8eafb5de0a70c77ca6da0862da50dbb7cf",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/c8b6c1bbff7075421baec24a75471a607f5af53a50edc3fc259c436eac2f9425",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/2e1ee3d7e4bbbf56a93ab7b8a4bb7b20f358824a9d233516b0724afef596579b",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/5323e6096c970c40d4e450ba04252c7e69dc485bf7a97587706b94f0601c7938",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/eeec2a0d5eb261c97e7a766400a45e5f038fb8198ed90df3096dc0713e3a6483",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/7d622fbd70b58fdf6816b28e17e08dd038cbdbc606c832dcdcfefb4ed6f40fe9",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/f5a1a0c303e32e75b1f8416cafc25107f9446f2d5a6beb9dda25867faac5e03c",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/350d46cc6d082f83434d061c39d23fded78066fdfdc85a09941e2e0199096cbd",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/c8e2ad0faf0485477dcd9dc30a7ea89c994573da8486a3904505d542e53b6bf4",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/8a599fbe0ccc059c910d2e95a6e9380f1385a4c5b1fdc6c64ad9d1ade5e7a21a",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/9df3ac1a8296a3af5b54ac96aee5f3058d898be99b9b95c09aa79ce08b0ddf9b",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/experiment/models",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/ff650ae013beb22efc272c9073c79d1fd373d713c9a9a65377b06630eb2b5354",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/cc7bb76337b1370e7f06b23d05438dcfb744b6bc283e5841b3a331c74dd934c4",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/assets/sorted-custom-node-map.json",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/288be136c5958562992e687ff27bfebbc11e6742f6713fccad994650a540fa67",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/559f5ac6f8aed79bd087a94c34a9870d44d475c2995c05868cf18adb974c50cf",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/d59c59391bbb1a05ce8a0545bda552a5968375ff6d96cd5b7b37ca092701676b",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/b67aeb94602e546272720b15d40446276df8617aceb10678dc1ad78f83b83223",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/03d34b8fc85b54cab2105aae6b49649c77e0168413d884957b3b833f4bcbbd31",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/442a2b7151f926dea53a195feaae08cecb2abe5643eb8cef025430d273db7d73",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/206240d136c3707c3ce13d0252395c9f243d67c83716ef27b61b34aea2a552ca",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/5b04367d7578c48fbbf250bf27547b9a8c1a5d6ec000cd32aa8d1f8ad7fc8dec",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/acbecf12fdae9b27bb037724c9e6de0f36372e8e0979652b731711f10fc278e4",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/c4309df519ef1209ab719ba689aee204a4f553442bd33f1acceee37b2e3c71a1",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/9019bb61c0d76390f268450291c8c728b4e9b24716849859220917c039782444",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/0daab82cc7ae3e7a2ae2f75d29fc8398a587722ce18b82fc7e2176c2ed7e5b7f",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/d62182065d8e802a392ad37f27a28f044c1411d577bc04d940f061c77bd80df8",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/def6bf230bb714c269b11a95dd830ff71ff274972e614d15d247e644f0fa737a",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/b49eba6b26adf3dadf6cb403430dcf96bee29cc4aa3cc7e28997e9616712b9fe",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/3fc41383053e6c9bf1a5aa365fe543efb07da8f1ccf7bbe43204d7a3379ba2d9",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/19ea85f228e35b1dbe279b20128fcafdc53f99ae9b7bcbf0f99cefa0593fadaf",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/ed3085c3eaeda71d7ef65da8f870898826f55d801a4229cdb556257bf567ab17",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/e916a4b7ea1aff2ecb5fb5a3991c017469182627959cc177a275e9779dd80947",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/da30aa62116dfd8b3e926711fcff6c29b0e77fab4e73ee8d52a08255123e8e73",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/1e387a646f4d675469a7c010d652b5226f3d2c0454e3376d2335e6cc2d67b3d4",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/61543f26e901cdbacb17940fe4561007c3384a3f5c3db9793cf728871ee0ccd5",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/674692050255cad8b8100972028ce50d98d66cb07117e552fd9901935ed4affc",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/237fbec1e2549380d797d1fbaa15b49ec742a22d4f3dbe4ba5f03e0b803d381e",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/cb88b6f55dd8b404d5c7011f3e14fef81a5cb11fa77960e032e1eb89255c5a96",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/49ed14139c2ff7fd2ee9d071e311f0f8b0ef7fbac31c7db742de219bca36e2b2",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/9a7ff003ff5c6658eaff8c88dbec3f2dc58ef99e6fd94144646eb775fbb917a2",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/4ac3b17d74bac3bb9dc884d2c6375b5383f3a323429b1d0120c5089dd6df3112",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/e2308ac442c2a15ceb8f6ca62db7ccc759ca181a8e0595b3d67904d16e45daf7",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/109e09b7d47d37623f1d94def64c61065f805e7dce5143d5ff8681cb454410ca",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/f763077da94eaf50cb7aad7d6028ce13ed849ea155e6ae49bc32d37c1b30cf87",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/4e06b213939c5b94dfffbea08df0d15a8975aae9c64b09dbe888458dec2be936",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/3f5a1d717202de4aa595cd7ec4f01e2d55552cffd95dae0fae5a743f9a3dbdc5",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/f2b44122935118cb08770fe7f9b19987673b4be90e7085df507c2350317684b3",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/9aa1a8e7050d0b8dfc4c6db7636d3b7eb20717c0c478be87577cb83db3fc042a",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/01e76fd6de2d278b093025252fce456ff3972942e88c11bbd990f5d8b15dad28",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/ad374f05c00782cb2e4ea59bf33405a8e366d14e0801e7f9789ae7d6d522c341",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/d5a8bf7c382b80dd1ed24cf943c1712633fcfa5a1f6eb5ebdbcec85123468d3d",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/17f2480b30238231d3a8998d5d8b7b6c529d976390f922c56dc295be373d75c8",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/1f8b36078233790f0183b5a56c623b573fb51aaf9a29a5fa85adcfdf38309887",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/bca068aa101e31f474cf9d7eab018be5da889529aefecf48cd2ad060a1caf4ff",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/d31c845231f824ffa6ee09b7e4659cead73f81c5c9e1f57cd03a49de1c865184",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/7424a29ebdf4e36f63f1675f7b98d826312eeb0a57410f88e9dc33721494c242",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/4f416d4c35c62d89b3dc478e13882bbac2acfb0d60d9478b83b4acdba589e8a2",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/42ca629d8382846c5f42266976648ccd15ad72b91044365a272a1d4fe90cb2af",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/3e41ec4edffac4c608848528588ff568d8ce479c2a0308c599a8e73a4c730d46",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/1fb3f2f39bb43a9d544bf14460d05f382f682d139d73b0ab24e589528fde0642",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/9c1b2403ced6952f7b41d8e0e95f0f4e582d05ff134ba9862d052cf27ccfd58d",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/c4f5b4dcd66387d34462a61611ace7e4a9390e9347b2e90ed71b1823e2cfb99a",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/6f54d6fb46ca3fbbe54d993bbee93cb284d4928b896af97bcd718d20ba600ea4",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/26303d4ed66b928a69c3ed75a053d57601b0b1675635a476118fe32773789443",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/6a018da698531d3b5a8fef21025ed88ee7cb51874bc901edfd431012d0cfcd15",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/0854035df8d4fc5b8fc53a6ec831908c48f402871c2f6044e9e96d597b847863",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/7f2d3c9b3ee0e40ff97e568567f53159ddc3f84e29742a9dca39fe4ced6e4ba2",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/105ef7b7a2b2fdf76865b8984e5b0ca69a05307aa8e8950df4425d5c66acd9ff",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/15e3eb7c3c3db767866108eeefc0c001c125bb596b82e5453abe06bc84581b7b",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/178c493d00847aacc4eefe7b32b2c16757a92bcb6dd87d2a4a707a5a1bbf56f8",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8188/api/global_subgraphs/e47f6607c8af00662a3f8c1f59dcda5db7d480ae1a921474fb41af1d85bc52e4",
+      "status": 200
+    }
+  ],
+  "blockedExternal": [
+    "https://testcloud.comfy.org/api/features",
+    "https://testcloud.comfy.org/api/features",
+    "https://stagingapi.comfy.org/releases",
+    "https://testcloud.comfy.org/api/features",
+    "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/text_encoders/qwen_3_4b.safetensors",
+    "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors",
+    "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+    "https://stagingapi.comfy.org/releases"
+  ]
+}

@@ -1,0 +1,2041 @@
+{
+  "mode": "online",
+  "browser": "153.0.8010.12",
+  "backend": "0.48.0",
+  "sampleCount": 12,
+  "samples": [
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ],
+    [
+      {
+        "id": "template-workflow-image_z_image_turbo",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/f74a042b-3c78-426d-9bdd-656597be6eed",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/e0a47eea-a290-4170-9b0e-d038efbc7174",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/d7fbcc14-c1f7-48e2-9d23-5549ef4731cc",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_krea2_turbo_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6a434e06-05bb-416a-8702-7b4d17c2918d",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4370603e-4fe0-4b30-83ea-20797511f74f",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_moss_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/4f074301-68f5-4553-888e-7d990f0a9c65",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_5_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/a6fb1c19-7cba-4420-a086-ac8a344b4e8b",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_minimax_h3_image_t2i",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/d7c98559-bb6c-4cd8-bbee-c6cab37da449",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bytedance_seedream_5_0_pro_image_edit",
+        "images": [
+          {
+            "src": "blob:http://localhost:8188/6941788f-05f7-4285-954d-5bb44769be81",
+            "loaded": true,
+            "width": 400
+          },
+          {
+            "src": "blob:http://localhost:8188/116d57d1-4598-46eb-ae3a-f69636134ad0",
+            "loaded": true,
+            "width": 400
+          }
+        ],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_2_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-image_qwen_image_2_1_turbo_image_edit",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_nano_banana_pro",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      },
+      {
+        "id": "template-workflow-api_bfl_flux3_1_t2i",
+        "images": [],
+        "videos": [],
+        "rect": {
+          "width": 253.5,
+          "height": 321.5
+        }
+      }
+    ]
+  ],
+  "failures": [
+    {
+      "url": "http://localhost:8188/api/userdata/comfy.templates.json",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://us.gcp.cdn.hf.co/xet-bridge-us/692651442d28dcd60d675b85/f459cd74b7868799ea82f97601a650afcedc399596dc262f302e3505761c9995",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://us.gcp.cdn.hf.co/xet-bridge-us/692651442d28dcd60d675b85/108e591ea419cb178f4c5c8c08d6c53c44ea3d787733b2b82738cbbd1d7a39be",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "blockedExternal": [],
+  "commit": "c62d747f378e0fa277cbb5137bffaf282598c64c",
+  "frontendVersion": "1.59.6"
+}
