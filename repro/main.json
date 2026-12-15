@@ -1,5 +1,5 @@
 {
-  "frontendCommit": "e773d3d945ecfe728d248a11c3ac4776009af979",
+  "frontendCommit": "d4232c99ac16ed983c3f7851f648687b327bb0a8",
   "frontendVersion": "1.62.2",
   "backendVersion": "0.48.0",
   "browser": "153.0.8010.12",
@@ -8,28 +8,120 @@
     "smZ Settings"
   ],
   "savedFrontendVersion": "1.61.21",
-  "savedLinks": 17,
-  "loadedLinks": 17,
-  "removedOrChangedLinks": [],
-  "addedOrChangedLinks": [],
+  "savedLinks": 23,
+  "loadedLinks": 23,
+  "removedOrChangedLinks": [
+    [
+      "25",
+      "7",
+      0,
+      "6",
+      3,
+      "LATENT"
+    ],
+    [
+      "26",
+      "3",
+      0,
+      "6",
+      1,
+      "CONDITIONING"
+    ],
+    [
+      "27",
+      "4",
+      0,
+      "6",
+      2,
+      "CONDITIONING"
+    ],
+    [
+      "28",
+      "15",
+      0,
+      "17",
+      3,
+      "LATENT"
+    ],
+    [
+      "29",
+      "3",
+      0,
+      "17",
+      1,
+      "CONDITIONING"
+    ],
+    [
+      "30",
+      "4",
+      0,
+      "17",
+      2,
+      "CONDITIONING"
+    ]
+  ],
+  "addedOrChangedLinks": [
+    [
+      "25",
+      "7",
+      0,
+      "6",
+      8,
+      "LATENT"
+    ],
+    [
+      "26",
+      "3",
+      0,
+      "6",
+      6,
+      "CONDITIONING"
+    ],
+    [
+      "27",
+      "4",
+      0,
+      "6",
+      7,
+      "CONDITIONING"
+    ],
+    [
+      "28",
+      "15",
+      0,
+      "17",
+      8,
+      "LATENT"
+    ],
+    [
+      "29",
+      "3",
+      0,
+      "17",
+      6,
+      "CONDITIONING"
+    ],
+    [
+      "30",
+      "4",
+      0,
+      "17",
+      7,
+      "CONDITIONING"
+    ]
+  ],
   "savedDisconnectedSamplerInputs": [
     {
       "id": 6,
-      "inputs": [
-        "positive",
-        "negative",
-        "latent_image"
-      ]
+      "inputs": []
     },
     {
       "id": 17,
-      "inputs": [
-        "positive",
-        "negative",
-        "latent_image"
-      ]
+      "inputs": []
     }
   ],
+  "missingOrChangedNamedConnections": [],
+  "addedOrChangedNamedConnections": [],
   "loaded": {
     "nodes": [
       {
@@ -125,7 +217,10 @@
         "outputs": [
           {
             "name": "CONDITIONING",
-            "links": null
+            "links": [
+              26,
+              29
+            ]
           }
         ],
         "missing": false
@@ -170,7 +265,10 @@
         "outputs": [
           {
             "name": "CONDITIONING",
-            "links": null
+            "links": [
+              27,
+              30
+            ]
           }
         ],
         "missing": false
@@ -329,15 +427,15 @@
           },
           {
             "name": "positive",
-            "link": null
+            "link": 26
           },
           {
             "name": "negative",
-            "link": null
+            "link": 27
           },
           {
             "name": "latent_image",
-            "link": null
+            "link": 25
           },
           {
             "name": "denoise",
@@ -374,7 +472,9 @@
         "outputs": [
           {
             "name": "LATENT",
-            "links": null
+            "links": [
+              25
+            ]
           }
         ],
         "missing": false
@@ -593,7 +693,9 @@
         "outputs": [
           {
             "name": "LATENT",
-            "links": null
+            "links": [
+              28
+            ]
           }
         ],
         "missing": false
@@ -645,15 +747,15 @@
           },
           {
             "name": "positive",
-            "link": null
+            "link": 29
           },
           {
             "name": "negative",
-            "link": null
+            "link": 30
           },
           {
             "name": "latent_image",
-            "link": null
+            "link": 28
           },
           {
             "name": "denoise",
@@ -807,6 +909,54 @@
         "4",
         0,
         "CLIP"
+      ],
+      [
+        26,
+        "3",
+        0,
+        "6",
+        6,
+        "CONDITIONING"
+      ],
+      [
+        27,
+        "4",
+        0,
+        "6",
+        7,
+        "CONDITIONING"
+      ],
+      [
+        25,
+        "7",
+        0,
+        "6",
+        8,
+        "LATENT"
+      ],
+      [
+        29,
+        "3",
+        0,
+        "17",
+        6,
+        "CONDITIONING"
+      ],
+      [
+        30,
+        "4",
+        0,
+        "17",
+        7,
+        "CONDITIONING"
+      ],
+      [
+        28,
+        "15",
+        0,
+        "17",
+        8,
+        "LATENT"
       ]
     ]
   },

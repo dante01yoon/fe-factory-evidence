@@ -50,6 +50,15 @@ function normalizeLink(link: unknown[]) {
 }
 const expectedLinks = workflow.links.map(normalizeLink).sort()
 const actualLinks = loaded.links.map(normalizeLink).sort()
+function namedLinks(nodes, links) {
+  const byId = new Map(nodes.map(node => [String(node.id), node]))
+  return links.map(link => JSON.stringify([
+    String(link[0]), String(link[1]), byId.get(String(link[1]))?.outputs[link[2]]?.name,
+    String(link[3]), byId.get(String(link[3]))?.inputs[link[4]]?.name, link[5]
+  ])).sort()
+}
+const expectedNamedLinks = namedLinks(workflow.nodes, workflow.links)
+const actualNamedLinks = namedLinks(loaded.nodes, loaded.links)
 const result = {
   frontendCommit: execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(),
   frontendVersion: JSON.parse(await readFile('/workspace/frontend/package.json', 'utf8')).version,
@@ -62,6 +71,8 @@ const result = {
   removedOrChangedLinks: expectedLinks.filter(link => !actualLinks.includes(link)).map(link => JSON.parse(link)),
   addedOrChangedLinks: actualLinks.filter(link => !expectedLinks.includes(link)).map(link => JSON.parse(link)),
   savedDisconnectedSamplerInputs: workflow.nodes.filter(node => node.type === 'KSampler').map(node => ({ id: node.id, inputs: node.inputs.filter(input => input.link === null).map(input => input.name) })),
+  missingOrChangedNamedConnections: expectedNamedLinks.filter(link => !actualNamedLinks.includes(link)).map(link => JSON.parse(link)),
+  addedOrChangedNamedConnections: actualNamedLinks.filter(link => !expectedNamedLinks.includes(link)).map(link => JSON.parse(link)),
   loaded,
   errors
 }
