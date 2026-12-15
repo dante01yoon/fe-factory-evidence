@@ -1,216 +1,814 @@
 {
-  "setting": {
-    "text": "🐍 Text AutocompleteEnabled Loras enabled Auto-insert comma Replace _ with space Insert suggestion on: TabEnterMax suggestions: Manage Custom Words",
-    "display": "table-row",
-    "width": 379
-  },
-  "words": {
-    "rect": {
-      "x": 186,
-      "y": 100,
-      "width": 1068,
-      "height": 800,
-      "top": 100,
-      "right": 1254,
-      "bottom": 900,
-      "left": 186
-    },
-    "display": "flex",
-    "position": "fixed"
-  },
-  "frontendCommit": "a5c23f467196f89d5beb293234ede3d7f5ea637f",
+  "frontendCommit": "e773d3d945ecfe728d248a11c3ac4776009af979",
+  "frontendVersion": "1.62.2",
+  "backendVersion": "0.48.0",
   "browser": "153.0.8010.12",
-  "backend": "0.42.1",
-  "geometry": {
-    "x": 0,
-    "y": 0,
-    "width": 800,
-    "height": 924,
-    "viewportWidth": 1440,
-    "viewportHeight": 1000,
-    "margin": "0px",
-    "position": "fixed",
-    "footer": {
-      "x": 0,
-      "y": 860,
-      "width": 800,
-      "height": 64,
-      "top": 860,
-      "right": 800,
-      "bottom": 924,
-      "left": 0
+  "registeredSmzNodes": [
+    "smZ CLIPTextEncode",
+    "smZ Settings"
+  ],
+  "savedFrontendVersion": "1.61.21",
+  "savedLinks": 17,
+  "loadedLinks": 17,
+  "removedOrChangedLinks": [],
+  "addedOrChangedLinks": [],
+  "savedDisconnectedSamplerInputs": [
+    {
+      "id": 6,
+      "inputs": [
+        "positive",
+        "negative",
+        "latent_image"
+      ]
     },
-    "scrollHeight": 924,
-    "clientHeight": 924
+    {
+      "id": 17,
+      "inputs": [
+        "positive",
+        "negative",
+        "latent_image"
+      ]
+    }
+  ],
+  "loaded": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "CheckpointLoaderSimple",
+        "inputs": [
+          {
+            "name": "ckpt_name",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "MODEL",
+            "links": [
+              22
+            ]
+          },
+          {
+            "name": "CLIP",
+            "links": [
+              1
+            ]
+          },
+          {
+            "name": "VAE",
+            "links": null
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "2",
+        "type": "CLIPSetLastLayer",
+        "inputs": [
+          {
+            "name": "clip",
+            "link": 1
+          },
+          {
+            "name": "stop_at_clip_layer",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "CLIP",
+            "links": [
+              2,
+              3
+            ]
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "3",
+        "type": "smZ CLIPTextEncode",
+        "inputs": [
+          {
+            "name": "clip",
+            "link": 2
+          },
+          {
+            "name": "mode",
+            "link": null
+          },
+          {
+            "name": "mode.text",
+            "link": null
+          },
+          {
+            "name": "parser",
+            "link": null
+          },
+          {
+            "name": "mean_normalization",
+            "link": null
+          },
+          {
+            "name": "multi_conditioning",
+            "link": null
+          },
+          {
+            "name": "use_old_emphasis_implementation",
+            "link": null
+          },
+          {
+            "name": "smZ_steps",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "CONDITIONING",
+            "links": null
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "4",
+        "type": "smZ CLIPTextEncode",
+        "inputs": [
+          {
+            "name": "clip",
+            "link": 3
+          },
+          {
+            "name": "mode",
+            "link": null
+          },
+          {
+            "name": "mode.text",
+            "link": null
+          },
+          {
+            "name": "parser",
+            "link": null
+          },
+          {
+            "name": "mean_normalization",
+            "link": null
+          },
+          {
+            "name": "multi_conditioning",
+            "link": null
+          },
+          {
+            "name": "use_old_emphasis_implementation",
+            "link": null
+          },
+          {
+            "name": "smZ_steps",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "CONDITIONING",
+            "links": null
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "5",
+        "type": "smZ Settings",
+        "inputs": [
+          {
+            "name": "*",
+            "link": 22
+          },
+          {
+            "name": "ㅤ",
+            "link": null
+          },
+          {
+            "name": "prompt_word_wrap_length_limit",
+            "link": null
+          },
+          {
+            "name": "enable_emphasis",
+            "link": null
+          },
+          {
+            "name": "RNG",
+            "link": null
+          },
+          {
+            "name": "ㅤㅤ",
+            "link": null
+          },
+          {
+            "name": "disable_nan_check",
+            "link": null
+          },
+          {
+            "name": "ㅤㅤㅤ",
+            "link": null
+          },
+          {
+            "name": "eta",
+            "link": null
+          },
+          {
+            "name": "s_churn",
+            "link": null
+          },
+          {
+            "name": "s_tmin",
+            "link": null
+          },
+          {
+            "name": "s_tmax",
+            "link": null
+          },
+          {
+            "name": "s_noise",
+            "link": null
+          },
+          {
+            "name": "ENSD",
+            "link": null
+          },
+          {
+            "name": "skip_early_cond",
+            "link": null
+          },
+          {
+            "name": "sgm_noise_multiplier",
+            "link": null
+          },
+          {
+            "name": "upcast_sampling",
+            "link": null
+          },
+          {
+            "name": "ㅤㅤㅤㅤ",
+            "link": null
+          },
+          {
+            "name": "NGMS",
+            "link": null
+          },
+          {
+            "name": "NGMS_all_steps",
+            "link": null
+          },
+          {
+            "name": "pad_cond_uncond",
+            "link": null
+          },
+          {
+            "name": "batch_cond_uncond",
+            "link": null
+          },
+          {
+            "name": "ㅤㅤㅤㅤㅤ",
+            "link": null
+          },
+          {
+            "name": "use_old_scheduling",
+            "link": null
+          },
+          {
+            "name": "ㅤㅤㅤㅤㅤㅤ",
+            "link": null
+          },
+          {
+            "name": "use_CFGDenoiser",
+            "link": null
+          },
+          {
+            "name": "debug",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "*",
+            "links": [
+              23,
+              24
+            ]
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "6",
+        "type": "KSampler",
+        "inputs": [
+          {
+            "name": "model",
+            "link": 23
+          },
+          {
+            "name": "seed",
+            "link": null
+          },
+          {
+            "name": "steps",
+            "link": null
+          },
+          {
+            "name": "cfg",
+            "link": null
+          },
+          {
+            "name": "sampler_name",
+            "link": null
+          },
+          {
+            "name": "scheduler",
+            "link": null
+          },
+          {
+            "name": "positive",
+            "link": null
+          },
+          {
+            "name": "negative",
+            "link": null
+          },
+          {
+            "name": "latent_image",
+            "link": null
+          },
+          {
+            "name": "denoise",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "LATENT",
+            "links": [
+              8
+            ]
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "7",
+        "type": "EmptyLatentImage",
+        "inputs": [
+          {
+            "name": "width",
+            "link": null
+          },
+          {
+            "name": "height",
+            "link": null
+          },
+          {
+            "name": "batch_size",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "LATENT",
+            "links": null
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "8",
+        "type": "VAEDecode",
+        "inputs": [
+          {
+            "name": "samples",
+            "link": 17
+          },
+          {
+            "name": "vae",
+            "link": 7
+          }
+        ],
+        "outputs": [
+          {
+            "name": "IMAGE",
+            "links": [
+              5
+            ]
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "9",
+        "type": "VAELoader",
+        "inputs": [
+          {
+            "name": "vae_name",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "VAE",
+            "links": [
+              7,
+              9,
+              14
+            ]
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "10",
+        "type": "SaveImage",
+        "inputs": [
+          {
+            "name": "images",
+            "link": 5
+          },
+          {
+            "name": "filename_prefix",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "images",
+            "links": null
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "11",
+        "type": "VAEDecodeTiled",
+        "inputs": [
+          {
+            "name": "samples",
+            "link": 8
+          },
+          {
+            "name": "vae",
+            "link": 9
+          },
+          {
+            "name": "tile_size",
+            "link": null
+          },
+          {
+            "name": "overlap",
+            "link": null
+          },
+          {
+            "name": "temporal_size",
+            "link": null
+          },
+          {
+            "name": "temporal_overlap",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "IMAGE",
+            "links": [
+              10,
+              15
+            ]
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "12",
+        "type": "UpscaleModelLoader",
+        "inputs": [
+          {
+            "name": "model_name",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "UPSCALE_MODEL",
+            "links": [
+              11
+            ]
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "13",
+        "type": "ImageUpscaleWithModel",
+        "inputs": [
+          {
+            "name": "upscale_model",
+            "link": 11
+          },
+          {
+            "name": "image",
+            "link": 10
+          }
+        ],
+        "outputs": [
+          {
+            "name": "IMAGE",
+            "links": [
+              12
+            ]
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "14",
+        "type": "ImageScale",
+        "inputs": [
+          {
+            "name": "image",
+            "link": 12
+          },
+          {
+            "name": "upscale_method",
+            "link": null
+          },
+          {
+            "name": "width",
+            "link": null
+          },
+          {
+            "name": "height",
+            "link": null
+          },
+          {
+            "name": "crop",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "IMAGE",
+            "links": [
+              13
+            ]
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "15",
+        "type": "VAEEncodeTiled",
+        "inputs": [
+          {
+            "name": "pixels",
+            "link": 13
+          },
+          {
+            "name": "vae",
+            "link": 14
+          },
+          {
+            "name": "tile_size",
+            "link": null
+          },
+          {
+            "name": "overlap",
+            "link": null
+          },
+          {
+            "name": "temporal_size",
+            "link": null
+          },
+          {
+            "name": "temporal_overlap",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "LATENT",
+            "links": null
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "16",
+        "type": "PreviewImage",
+        "inputs": [
+          {
+            "name": "images",
+            "link": 15
+          }
+        ],
+        "outputs": [
+          {
+            "name": "images",
+            "links": null
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "17",
+        "type": "KSampler",
+        "inputs": [
+          {
+            "name": "model",
+            "link": 24
+          },
+          {
+            "name": "seed",
+            "link": null
+          },
+          {
+            "name": "steps",
+            "link": null
+          },
+          {
+            "name": "cfg",
+            "link": null
+          },
+          {
+            "name": "sampler_name",
+            "link": null
+          },
+          {
+            "name": "scheduler",
+            "link": null
+          },
+          {
+            "name": "positive",
+            "link": null
+          },
+          {
+            "name": "negative",
+            "link": null
+          },
+          {
+            "name": "latent_image",
+            "link": null
+          },
+          {
+            "name": "denoise",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "LATENT",
+            "links": [
+              17
+            ]
+          }
+        ],
+        "missing": false
+      }
+    ],
+    "links": [
+      [
+        1,
+        "1",
+        1,
+        "2",
+        0,
+        "CLIP"
+      ],
+      [
+        5,
+        "8",
+        0,
+        "10",
+        0,
+        "IMAGE"
+      ],
+      [
+        7,
+        "9",
+        0,
+        "8",
+        1,
+        "VAE"
+      ],
+      [
+        8,
+        "6",
+        0,
+        "11",
+        0,
+        "LATENT"
+      ],
+      [
+        9,
+        "9",
+        0,
+        "11",
+        1,
+        "VAE"
+      ],
+      [
+        10,
+        "11",
+        0,
+        "13",
+        1,
+        "IMAGE"
+      ],
+      [
+        11,
+        "12",
+        0,
+        "13",
+        0,
+        "UPSCALE_MODEL"
+      ],
+      [
+        12,
+        "13",
+        0,
+        "14",
+        0,
+        "IMAGE"
+      ],
+      [
+        13,
+        "14",
+        0,
+        "15",
+        0,
+        "IMAGE"
+      ],
+      [
+        14,
+        "9",
+        0,
+        "15",
+        1,
+        "VAE"
+      ],
+      [
+        15,
+        "11",
+        0,
+        "16",
+        0,
+        "IMAGE"
+      ],
+      [
+        17,
+        "17",
+        0,
+        "8",
+        0,
+        "LATENT"
+      ],
+      [
+        22,
+        "1",
+        0,
+        "5",
+        0,
+        "MODEL"
+      ],
+      [
+        23,
+        "5",
+        0,
+        "6",
+        0,
+        "MODEL"
+      ],
+      [
+        24,
+        "5",
+        0,
+        "17",
+        0,
+        "MODEL"
+      ],
+      [
+        2,
+        "2",
+        0,
+        "3",
+        0,
+        "CLIP"
+      ],
+      [
+        3,
+        "2",
+        0,
+        "4",
+        0,
+        "CLIP"
+      ]
+    ]
   },
-  "loaded": [
-    "/extensions/core/simpleTouchSupport.js",
-    "/extensions/core/editAttention.js",
-    "/extensions/core/imageCompare.js",
-    "/extensions/core/agentPanel.js",
-    "/extensions/core/widgetInputs.js",
-    "/extensions/core/electronAdapter.js",
-    "/extensions/core/layerEditor.js",
-    "/extensions/core/uploadAudio.js",
-    "/extensions/core/noteNode.js",
-    "/extensions/core/touchCanvasAccess.js",
-    "/extensions/core/webcamCapture.js",
-    "/extensions/core/widgetValuePropagation.js",
-    "/extensions/core/contextMenuFilter.js",
-    "/extensions/core/touchPointerGuards.js",
-    "/extensions/core/uploadImage.js",
-    "/extensions/core/imageCompositor.js",
-    "/extensions/core/groupNode.js",
-    "/extensions/core/slotDefaults.js",
-    "/extensions/core/slotDefaultTypes.js",
-    "/extensions/core/saveText.js",
-    "/extensions/core/rerouteNode.js",
-    "/extensions/core/customWidgets.js",
-    "/extensions/core/imageCrop.js",
-    "/extensions/core/selectionBorder.js",
-    "/extensions/core/clipspace.js",
-    "/extensions/core/textPreviewWidgets.js",
-    "/extensions/core/nodeTemplates.js",
-    "/extensions/core/groupNodeLifecycle.js",
-    "/extensions/core/index.js",
-    "/extensions/core/groupOptions.js",
-    "/extensions/core/cloudFeedbackTopbarButton.js",
-    "/extensions/core/previewAny.js",
-    "/extensions/core/legacyVhsUnbatchWarning.js",
-    "/extensions/core/createBoundingBoxes.js",
-    "/extensions/core/saveImageExtraOutput.js",
-    "/extensions/core/dynamicPrompts.js",
-    "/extensions/core/painter.js",
-    "/extensions/core/load3d/load3dWidgets.js",
-    "/extensions/core/load3d/lightInfo.js",
-    "/extensions/core/load3d/load3dLazy.js",
-    "/extensions/core/load3d/cameraInfo.js",
-    "/extensions/core/load3d/nodeTypes.js",
-    "/extensions/core/load3d/exportMenuHelper.js",
-    "/extensions/core/load3d/model3dOutput.js",
-    "/extensions/core/load3d/load3dSettings.js",
-    "/extensions/core/load3d/load3dSerialize.js",
-    "/extensions/core/load3d/load3dAdvanced.js",
-    "/extensions/core/load3d/cameraAngle.js",
-    "/extensions/core/load3d/load3dHost.js",
-    "/extensions/core/load3d/reportLoadModelOutcome.js",
-    "/extensions/core/load3d/recordModelChange.js",
-    "/extensions/core/load3d/load3d.js",
-    "/extensions/core/load3d/load3dInstances.js",
-    "/extensions/core/load3d/saveMesh.js",
-    "/extensions/core/load3d/findNumericWidget.js",
-    "/extensions/core/load3d/load3dPreviewExtensions.js",
-    "/extensions/core/load3d/supportedModelFile.js",
-    "/extensions/core/load3d/cameraInfo/subjectModelFile.js",
-    "/extensions/core/load3d/cameraInfo/widgetBridge.js",
-    "/extensions/core/load3d/components/formatAnimationTime.js",
-    "/extensions/core/load3d/components/load3dViewerDialog.js",
-    "/extensions/core/load3d/components/modelThumbnail.js",
-    "/extensions/core/load3d/components/menubar/usePopoverExclusivity.js",
-    "/extensions/core/load3d/components/menubar/menuBarStyles.js",
-    "/extensions/core/load3d/services/load3dService.js",
-    "/extensions/core/load3d/cameraAngle/widgetBridge.js",
-    "/extensions/core/load3d/composables/useLoad3dDrag.js",
-    "/extensions/core/load3d/composables/useLightInfo.js",
-    "/extensions/core/load3d/composables/useLoad3dViewer.js",
-    "/extensions/core/load3d/composables/useLoad3d.js",
-    "/extensions/core/load3d/composables/useCameraAngle.js",
-    "/extensions/core/load3d/composables/useViewportNodeWiring.js",
-    "/extensions/core/load3d/composables/useCameraInfo.js",
-    "/extensions/rgthree-comfy/comfy_ui_bar.js",
-    "/extensions/rgthree-comfy/feature_import_individual_nodes.js",
-    "/extensions/rgthree-comfy/dialog_info.js",
-    "/extensions/rgthree-comfy/node_mode_relay.js",
-    "/extensions/rgthree-comfy/rgthree.js",
-    "/extensions/rgthree-comfy/menu_copy_image.js",
-    "/extensions/rgthree-comfy/base_power_prompt.js",
-    "/extensions/rgthree-comfy/node_mode_repeater.js",
-    "/extensions/rgthree-comfy/power_puter.js",
-    "/extensions/rgthree-comfy/utils_widgets.js",
-    "/extensions/rgthree-comfy/utils_inputs_outputs.js",
-    "/extensions/rgthree-comfy/image_or_latent_size.js",
-    "/extensions/rgthree-comfy/bookmark.js",
-    "/extensions/rgthree-comfy/node_collector.js",
-    "/extensions/rgthree-comfy/random_unmuter.js",
-    "/extensions/rgthree-comfy/base_node_mode_changer.js",
-    "/extensions/rgthree-comfy/fast_groups_muter.js",
-    "/extensions/rgthree-comfy/power_prompt.js",
-    "/extensions/rgthree-comfy/seed.js",
-    "/extensions/rgthree-comfy/muter.js",
-    "/extensions/rgthree-comfy/power_primitive.js",
-    "/extensions/rgthree-comfy/dynamic_context.js",
-    "/extensions/rgthree-comfy/fast_groups_bypasser.js",
-    "/extensions/rgthree-comfy/menu_queue_node.js",
-    "/extensions/rgthree-comfy/base_any_input_connected_node.js",
-    "/extensions/rgthree-comfy/context.js",
-    "/extensions/rgthree-comfy/feature_group_fast_toggle.js",
-    "/extensions/rgthree-comfy/base_node_collector.js",
-    "/extensions/rgthree-comfy/display_any.js",
-    "/extensions/rgthree-comfy/utils_menu.js",
-    "/extensions/rgthree-comfy/constants.js",
-    "/extensions/rgthree-comfy/config.js",
-    "/extensions/rgthree-comfy/power_conductor.js",
-    "/extensions/rgthree-comfy/dynamic_context_base.js",
-    "/extensions/rgthree-comfy/fast_actions_button.js",
-    "/extensions/rgthree-comfy/base_node.js",
-    "/extensions/rgthree-comfy/utils_canvas.js",
-    "/extensions/rgthree-comfy/menu_auto_nest.js",
-    "/extensions/rgthree-comfy/image_inset_crop.js",
-    "/extensions/rgthree-comfy/utils_deprecated_comfyui.js",
-    "/extensions/rgthree-comfy/label.js",
-    "/extensions/rgthree-comfy/bypasser.js",
-    "/extensions/rgthree-comfy/any_switch.js",
-    "/extensions/rgthree-comfy/power_lora_loader.js",
-    "/extensions/rgthree-comfy/reroute.js",
-    "/extensions/rgthree-comfy/dynamic_context_switch.js",
-    "/extensions/rgthree-comfy/image_comparer.js",
-    "/extensions/rgthree-comfy/utils.js",
-    "/extensions/rgthree-comfy/services/context_service.js",
-    "/extensions/rgthree-comfy/services/fast_groups_service.js",
-    "/extensions/rgthree-comfy/services/config_service.js",
-    "/extensions/rgthree-comfy/services/key_events_services.js",
-    "/extensions/rgthree-comfy/services/bookmarks_services.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/mathExpression.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/repeater.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/kSamplerAdvDenoise.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/faviconStatus.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/reroutePrimitive.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/snapToGridGuide.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/useNumberInputPrompt.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/showImageOnMenu.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/autocompleter.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/linkRenderMode.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/stringFunction.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/swapResolution.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/systemNotification.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/middleClickAddDefaultNode.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/playSound.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/workflowImage.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/widgetDefaults.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/imageFeed.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/contextMenuHook.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/presetText.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/graphArrange.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/betterCombos.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/modelInfo.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/nodeFinder.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/customColors.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/showText.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/snapToGrid.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/workflows.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/quickNodes.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/common/modelInfoDialog.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/common/binding.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/common/lightbox.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/common/autocomplete.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/common/utils.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/common/spinner.js",
-    "/extensions/ComfyUI-Custom-Scripts/js/assets/canvas2svg.js",
-    "/extensions/ComfyUI_devtools/hiddenAriaDialog.js",
-    "/extensions/ComfyUI_devtools/ecosystemSimulacra.js",
-    "/extensions/ComfyUI_devtools/preAttachLegacyWidgets.js",
-    "/extensions/ComfyUI_devtools/comparerWidget.js",
-    "/extensions/ComfyUI_devtools/legacyCompatibility.js",
-    "/extensions/ComfyUI_devtools/unresolvedDuplicateWidgets.js"
-  ]
+  "errors": []
 }
