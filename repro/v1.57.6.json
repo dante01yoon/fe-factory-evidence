@@ -1,0 +1,263 @@
+{
+  "frontendCommit": "142b9fc0a9a2d6e4fcc5275aaee7d61f575a5890",
+  "frontendVersion": "1.57.6",
+  "backend": "0.48.0",
+  "browser": "153.0.8010.12",
+  "os": "Debian 13 Linux",
+  "before": {
+    "inputs": [
+      {
+        "name": "input",
+        "linked": true
+      },
+      {
+        "name": "resize_type",
+        "linked": false
+      },
+      {
+        "name": "resize_type.width",
+        "linked": true
+      },
+      {
+        "name": "resize_type.height",
+        "linked": true
+      },
+      {
+        "name": "resize_type.crop",
+        "linked": false
+      },
+      {
+        "name": "scale_method",
+        "linked": false
+      }
+    ],
+    "prompt": {
+      "1": {
+        "inputs": {
+          "image": "example.png"
+        },
+        "class_type": "LoadImage",
+        "_meta": {
+          "title": "Load Image"
+        }
+      },
+      "2": {
+        "inputs": {
+          "value": 768
+        },
+        "class_type": "PrimitiveInt",
+        "_meta": {
+          "title": "Int"
+        }
+      },
+      "3": {
+        "inputs": {
+          "value": 432
+        },
+        "class_type": "PrimitiveInt",
+        "_meta": {
+          "title": "Int"
+        }
+      },
+      "4": {
+        "inputs": {
+          "resize_type": "scale dimensions",
+          "resize_type.width": [
+            "2",
+            0
+          ],
+          "resize_type.height": [
+            "3",
+            0
+          ],
+          "resize_type.crop": "center",
+          "scale_method": "lanczos",
+          "input": [
+            "1",
+            0
+          ]
+        },
+        "class_type": "ResizeImageMaskNode",
+        "_meta": {
+          "title": "Resize Image/Mask"
+        }
+      },
+      "5": {
+        "inputs": {
+          "images": [
+            "4",
+            0
+          ]
+        },
+        "class_type": "PreviewImage",
+        "_meta": {
+          "title": "Preview Image"
+        }
+      }
+    }
+  },
+  "after": {
+    "inputs": [
+      {
+        "name": "input",
+        "linked": true
+      },
+      {
+        "name": "resize_type",
+        "linked": false
+      },
+      {
+        "name": "resize_type.width",
+        "linked": false
+      },
+      {
+        "name": "resize_type.height",
+        "linked": true
+      },
+      {
+        "name": "resize_type.crop",
+        "linked": true
+      },
+      {
+        "name": "scale_method",
+        "linked": false
+      }
+    ],
+    "prompt": {
+      "1": {
+        "inputs": {
+          "image": "example.png"
+        },
+        "class_type": "LoadImage",
+        "_meta": {
+          "title": "Load Image"
+        }
+      },
+      "2": {
+        "inputs": {
+          "value": 768
+        },
+        "class_type": "PrimitiveInt",
+        "_meta": {
+          "title": "Int"
+        }
+      },
+      "3": {
+        "inputs": {
+          "value": 432
+        },
+        "class_type": "PrimitiveInt",
+        "_meta": {
+          "title": "Int"
+        }
+      },
+      "5": {
+        "inputs": {
+          "images": [
+            "6:4",
+            0
+          ]
+        },
+        "class_type": "PreviewImage",
+        "_meta": {
+          "title": "Preview Image"
+        }
+      },
+      "6:4": {
+        "inputs": {
+          "resize_type": "scale dimensions",
+          "resize_type.width": 512,
+          "resize_type.height": [
+            "2",
+            0
+          ],
+          "resize_type.crop": [
+            "3",
+            0
+          ],
+          "scale_method": "lanczos",
+          "input": [
+            "1",
+            0
+          ]
+        },
+        "class_type": "ResizeImageMaskNode",
+        "_meta": {
+          "title": "Resize Image/Mask"
+        }
+      }
+    }
+  },
+  "extensions": [
+    "/extensions/core/editAttention.js",
+    "/extensions/core/slotDefaultTypes.js",
+    "/extensions/core/textPreviewWidgets.js",
+    "/extensions/core/widgetInputs.js",
+    "/extensions/core/groupNode.js",
+    "/extensions/core/widgetValuePropagation.js",
+    "/extensions/core/cameraAngle/cameraAngleMath.js",
+    "/extensions/core/cameraAngle/CameraAngleViewport.js",
+    "/extensions/core/cameraAngle/types.js",
+    "/extensions/core/cameraAngle/SubjectBox.js",
+    "/extensions/core/cameraAngle/orbitGizmos.js",
+    "/extensions/core/cameraAngle/widgetBridge.js",
+    "/extensions/core/cameraInfo/CameraInfoOverlay.js",
+    "/extensions/core/cameraInfo/types.js",
+    "/extensions/core/cameraInfo/lookThroughDragMath.js",
+    "/extensions/core/cameraInfo/CameraInfoViewport.js",
+    "/extensions/core/cameraInfo/widgetBridge.js",
+    "/extensions/core/cameraInfo/cameraTransform.js",
+    "/extensions/core/cameraInfo/subjectCameraPreview.js",
+    "/extensions/core/cameraInfo/handles/rollDragMath.js",
+    "/extensions/core/cameraInfo/handles/CameraHandle.js",
+    "/extensions/core/cameraInfo/handles/handlePicking.js",
+    "/extensions/core/cameraInfo/handles/TargetHandle.js",
+    "/extensions/core/cameraInfo/handles/OrbitHandles.js",
+    "/extensions/core/cameraInfo/handles/RollHandle.js",
+    "/extensions/core/cameraInfo/handles/orbitDragMath.js",
+    "/extensions/core/cameraInfo/handles/pointerInteraction.js",
+    "/extensions/core/lightInfo/LightInfoOverlay.js",
+    "/extensions/core/lightInfo/lightTransform.js",
+    "/extensions/core/lightInfo/lightsValue.js",
+    "/extensions/core/lightInfo/types.js",
+    "/extensions/core/lightInfo/LightInfoViewport.js",
+    "/extensions/core/maskeditor/types.js",
+    "/extensions/core/load3d/LoaderManager.js",
+    "/extensions/core/load3d/ControlsManager.js",
+    "/extensions/core/load3d/nodeTypes.js",
+    "/extensions/core/load3d/RecordingManager.js",
+    "/extensions/core/load3d/cameraFromMatrices.js",
+    "/extensions/core/load3d/load3dRenderLoop.js",
+    "/extensions/core/load3d/AnimationManager.js",
+    "/extensions/core/load3d/load3dContextMenuGuard.js",
+    "/extensions/core/load3d/ModelExporter.js",
+    "/extensions/core/load3d/CameraManager.js",
+    "/extensions/core/load3d/model3dOutput.js",
+    "/extensions/core/load3d/SplatModelAdapter.js",
+    "/extensions/core/load3d/load3dViewport.js",
+    "/extensions/core/load3d/createViewport3d.js",
+    "/extensions/core/load3d/exportMenuHelper.js",
+    "/extensions/core/load3d/MeshModelAdapter.js",
+    "/extensions/core/load3d/GizmoManager.js",
+    "/extensions/core/load3d/EventManager.js",
+    "/extensions/core/load3d/SceneManager.js",
+    "/extensions/core/load3d/constants.js",
+    "/extensions/core/load3d/SceneModelManager.js",
+    "/extensions/core/load3d/Viewport3d.js",
+    "/extensions/core/load3d/PointCloudModelAdapter.js",
+    "/extensions/core/load3d/HDRIManager.js",
+    "/extensions/core/load3d/ModelAdapter.js",
+    "/extensions/core/load3d/LightingManager.js",
+    "/extensions/core/load3d/ViewHelperManager.js",
+    "/extensions/core/load3d/createLoad3d.js",
+    "/extensions/core/load3d/load3dSerialize.js",
+    "/extensions/core/load3d/quadWireframe/adoptClonedModel.js",
+    "/extensions/core/load3d/quadWireframe/faceSizesRegistry.js",
+    "/extensions/core/load3d/quadWireframe/QuadWireframeManager.js",
+    "/extensions/core/load3d/loader/FastPLYLoader.js",
+    "/extensions/ComfyUI_devtools/hiddenAriaDialog.js",
+    "/extensions/ComfyUI_devtools/comparerWidget.js",
+    "/extensions/ComfyUI_devtools/preAttachLegacyWidgets.js",
+    "/extensions/ComfyUI_devtools/legacyCompatibility.js"
+  ]
+}
