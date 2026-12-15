@@ -1,0 +1,187 @@
+{
+  "sampledMs": 26361.515,
+  "totalSamples": 22192,
+  "loadMs": 23021.59999999986,
+  "summary": [
+    {
+      "name": "clearNode",
+      "url": "http://localhost:8188/assets/litegraph-DpcU7gMm.js",
+      "line": 4103,
+      "samples": 1680
+    },
+    {
+      "name": "(program)",
+      "url": "",
+      "line": -1,
+      "samples": 1007
+    },
+    {
+      "name": "isRef",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 1301,
+      "samples": 857
+    },
+    {
+      "name": "(garbage collector)",
+      "url": "",
+      "line": -1,
+      "samples": 825
+    },
+    {
+      "name": "next",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 1091,
+      "samples": 646
+    },
+    {
+      "name": "createReactiveObject",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 1260,
+      "samples": 564
+    },
+    {
+      "name": "isObject",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 34,
+      "samples": 437
+    },
+    {
+      "name": "scrollIntoView",
+      "url": "",
+      "line": -1,
+      "samples": 384
+    },
+    {
+      "name": "createReactiveObject",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 1260,
+      "samples": 355
+    },
+    {
+      "name": "track",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 664,
+      "samples": 296
+    },
+    {
+      "name": "wrappedAction",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 6885,
+      "samples": 260
+    },
+    {
+      "name": "get",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 989,
+      "samples": 240
+    },
+    {
+      "name": "",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 11,
+      "samples": 186
+    },
+    {
+      "name": "",
+      "url": "http://localhost:8188/assets/workflowService-9FEtD6qS.js",
+      "line": 14873,
+      "samples": 148
+    },
+    {
+      "name": "(idle)",
+      "url": "",
+      "line": -1,
+      "samples": 145
+    },
+    {
+      "name": "toReactive",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 1298,
+      "samples": 125
+    },
+    {
+      "name": "findPartialExecutionPathToGraph",
+      "url": "http://localhost:8188/assets/graphTraversalUtil-Dr1O1aX8.js",
+      "line": 3700,
+      "samples": 122
+    },
+    {
+      "name": "findPartialExecutionPathToGraph",
+      "url": "http://localhost:8188/assets/graphTraversalUtil-Dr1O1aX8.js",
+      "line": 3700,
+      "samples": 117
+    },
+    {
+      "name": "findPartialExecutionPathToGraph",
+      "url": "http://localhost:8188/assets/graphTraversalUtil-Dr1O1aX8.js",
+      "line": 3700,
+      "samples": 115
+    },
+    {
+      "name": "isReadonly",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 1278,
+      "samples": 108
+    },
+    {
+      "name": "findPartialExecutionPathToGraph",
+      "url": "http://localhost:8188/assets/graphTraversalUtil-Dr1O1aX8.js",
+      "line": 3700,
+      "samples": 105
+    },
+    {
+      "name": "reactive",
+      "url": "http://localhost:8188/assets/vendor-vue-core-xxWoVcO6.js",
+      "line": 1244,
+      "samples": 100
+    },
+    {
+      "name": "findPartialExecutionPathToGraph",
+      "url": "http://localhost:8188/assets/graphTraversalUtil-Dr1O1aX8.js",
+      "line": 3700,
+      "samples": 86
+    },
+    {
+      "name": "tryToMergeWithLefts",
+      "url": "http://localhost:8188/assets/vendor-yjs-Bh2hYDwU.js",
+      "line": 4899,
+      "samples": 85
+    },
+    {
+      "name": "findPartialExecutionPathToGraph",
+      "url": "http://localhost:8188/assets/graphTraversalUtil-Dr1O1aX8.js",
+      "line": 3700,
+      "samples": 84
+    },
+    {
+      "name": "abort",
+      "url": "",
+      "line": -1,
+      "samples": 72
+    },
+    {
+      "name": "parseContent",
+      "url": "http://localhost:8188/assets/workflowStore-B6iGTf7X.js",
+      "line": 2875,
+      "samples": 69
+    },
+    {
+      "name": "createMultilineInputElement",
+      "url": "http://localhost:8188/assets/workflowService-9FEtD6qS.js",
+      "line": 14799,
+      "samples": 62
+    },
+    {
+      "name": "configure",
+      "url": "http://localhost:8188/assets/litegraph-DpcU7gMm.js",
+      "line": 11763,
+      "samples": 62
+    },
+    {
+      "name": "configure",
+      "url": "http://localhost:8188/assets/litegraph-DpcU7gMm.js",
+      "line": 11763,
+      "samples": 59
+    }
+  ]
+}

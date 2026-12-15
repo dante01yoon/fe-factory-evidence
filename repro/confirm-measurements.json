@@ -1,0 +1,23 @@
+{
+  "commit": "e773d3d945ecfe728d248a11c3ac4776009af979",
+  "frontend": "1.62.2",
+  "backend": "0.48.0",
+  "browser": "153.0.8010.12",
+  "platform": "linux",
+  "headless": true,
+  "vueNodes": true,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "packs": [
+    "ComfyUI_devtools (environment fixture)"
+  ],
+  "mode": "cold confirmation with saved synthetic input; not a benchmark",
+  "loadMs": 20123.600000000093,
+  "settledMs": 20585.699999999953,
+  "rootNodes": 551,
+  "definitions": 192,
+  "innerNodes": 3840,
+  "workflowBytes": 842345
+}

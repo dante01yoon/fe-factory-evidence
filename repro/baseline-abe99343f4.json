@@ -1,0 +1,47 @@
+{
+  "commit": "abe99343f472aa27d162e46af005f5f2d3d835de",
+  "frontend": "1.62.2",
+  "browser": "153.0.8010.12",
+  "platform": "linux",
+  "headless": true,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "backend": "0.48.0",
+  "packs": [
+    "ComfyUI_devtools (environment fixture)"
+  ],
+  "samples": [
+    {
+      "warmup": true,
+      "loadMs": 21203.800000000047,
+      "settledMs": 21806
+    },
+    {
+      "warmup": true,
+      "loadMs": 32011.09999999986,
+      "settledMs": 32690.699999999953
+    },
+    {
+      "warmup": false,
+      "loadMs": 31587.299999999814,
+      "settledMs": 32662.59999999986
+    },
+    {
+      "warmup": false,
+      "loadMs": 43149.299999999814,
+      "settledMs": 44955.89999999991
+    },
+    {
+      "warmup": false,
+      "loadMs": 35881.39999999991,
+      "settledMs": 36690.09999999986
+    }
+  ],
+  "rootNodes": 551,
+  "definitions": 192,
+  "innerNodes": 3840,
+  "workflowBytes": 842345,
+  "registered": true
+}
