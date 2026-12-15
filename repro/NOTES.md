@@ -1,6 +1,6 @@
 # Issue 25014 follow-up, 2026-12-15
 
-Main tested: 1eeef6cc67ff279216e65202a1e932324e3a963b, frontend 1.62.2.
+Main tested: d65c21807d4c5d5112d9896e037bdc8df40bc9ae, frontend 1.62.2.
 Real ComfyUI 0.48.0, CPU, multi-user, http://localhost:8188/.
 Chromium 153.0.8010.12, Debian 13 Linux, viewport 1440x1000.
 
@@ -52,3 +52,7 @@ other 16 packs, pysssss failed import, real models/generation. This is not
 proof of not-reproducible or not-frontend. No old-release conclusion made.
 Screenshots inspected: local app only, no tokens, emails or personal data.
 Scripts, JSON and workflow inspected for credentials and personal data.
+
+Latest author reply: issue #25014, final author comment at 2026-12-15T05:06:11Z; says the original file will be attached when available. No new file or exact affected frontend version supplied.
+
+This run: smZ initially failed to import for missing lark; after subsequent allowed helper installs/restarts its built-in dependency setup completed and both smZ types registered. Final startup showed no smZ IMPORT FAILED. pysssss still failed as above. No manual container edits or install.py executed.
