@@ -1,0 +1,158 @@
+{
+  "main-listen-bridge": {
+    "frontendCommit": "8eb2d11a23e55600c814c7169d4b3abd932e667a",
+    "frontendVersion": "1.62.2",
+    "backendVersion": "0.48.0",
+    "backendArgs": [
+      "main.py",
+      "--cpu",
+      "--multi-user",
+      "--listen",
+      "0.0.0.0",
+      "--front-end-root",
+      "/frontend"
+    ],
+    "browser": "153.0.8010.12",
+    "trials": [
+      {
+        "vue": false,
+        "trial": 0,
+        "success": true,
+        "count": 300,
+        "accepted": 300,
+        "elapsedMs": 15155.182124999998,
+        "submissionsPerSecond": 19.795209158530653,
+        "requestMedianMs": 27.505096999999296,
+        "requestP95Ms": 51.54884700000184,
+        "gapMedianMs": 17.12273599999935,
+        "gapP95Ms": 36.490553999999975
+      },
+      {
+        "vue": false,
+        "trial": 1,
+        "success": true,
+        "count": 300,
+        "accepted": 300,
+        "elapsedMs": 16418.120266,
+        "submissionsPerSecond": 18.272493753213926,
+        "requestMedianMs": 30.783054999999877,
+        "requestP95Ms": 47.598684999997204,
+        "gapMedianMs": 18.681995999999344,
+        "gapP95Ms": 40.81382399999711
+      },
+      {
+        "vue": true,
+        "trial": 0,
+        "success": true,
+        "count": 300,
+        "accepted": 300,
+        "elapsedMs": 21044.588539999997,
+        "submissionsPerSecond": 14.255446212682287,
+        "requestMedianMs": 35.049150999999256,
+        "requestP95Ms": 82.68939300000056,
+        "gapMedianMs": 22.349796999995306,
+        "gapP95Ms": 50.522922000003746
+      },
+      {
+        "vue": true,
+        "trial": 1,
+        "success": true,
+        "count": 300,
+        "accepted": 300,
+        "elapsedMs": 26375.070154,
+        "submissionsPerSecond": 11.37437732860409,
+        "requestMedianMs": 47.83539500000188,
+        "requestP95Ms": 106.04868300000089,
+        "gapMedianMs": 27.998767999990378,
+        "gapP95Ms": 73.52295299999241
+      }
+    ]
+  },
+  "main-listen-bare": {
+    "frontendCommit": "8eb2d11a23e55600c814c7169d4b3abd932e667a",
+    "frontendVersion": "1.62.2",
+    "backendVersion": "0.48.0",
+    "backendArgs": [
+      "main.py",
+      "--cpu",
+      "--multi-user",
+      "--port",
+      "8189",
+      "--listen",
+      "--front-end-root",
+      "/frontend"
+    ],
+    "browser": "153.0.8010.12",
+    "trials": [
+      {
+        "vue": false,
+        "trial": 0,
+        "success": true,
+        "count": 300,
+        "accepted": 300,
+        "elapsedMs": 14473.242964000001,
+        "submissionsPerSecond": 20.727904640736327,
+        "requestMedianMs": 27.884201000000758,
+        "requestP95Ms": 47.782273000000714,
+        "gapMedianMs": 15.78147699999954,
+        "gapP95Ms": 31.34247300000061
+      },
+      {
+        "vue": true,
+        "trial": 0,
+        "success": true,
+        "count": 300,
+        "accepted": 300,
+        "elapsedMs": 17048.029706999998,
+        "submissionsPerSecond": 17.597341461507348,
+        "requestMedianMs": 30.250309999999445,
+        "requestP95Ms": 49.65856899999926,
+        "gapMedianMs": 20.168957999998383,
+        "gapP95Ms": 44.17620800000441
+      }
+    ]
+  },
+  "main-loopback-host": {
+    "frontendCommit": "8eb2d11a23e55600c814c7169d4b3abd932e667a",
+    "frontendVersion": "1.62.2",
+    "backendVersion": "0.48.0",
+    "backendArgs": [
+      "main.py",
+      "--cpu",
+      "--multi-user",
+      "--port",
+      "8189",
+      "--front-end-root",
+      "/frontend"
+    ],
+    "browser": "153.0.8010.12",
+    "trials": [
+      {
+        "vue": false,
+        "trial": 0,
+        "success": true,
+        "count": 300,
+        "accepted": 300,
+        "elapsedMs": 26223.036823000002,
+        "submissionsPerSecond": 11.440322569233192,
+        "requestMedianMs": 40.824603000000934,
+        "requestP95Ms": 97.77325999999812,
+        "gapMedianMs": 28.683349999999336,
+        "gapP95Ms": 74.44230199999947
+      },
+      {
+        "vue": true,
+        "trial": 0,
+        "success": true,
+        "count": 300,
+        "accepted": 300,
+        "elapsedMs": 16930.765153,
+        "submissionsPerSecond": 17.719222804696592,
+        "requestMedianMs": 31.247212000002037,
+        "requestP95Ms": 50.45851499999844,
+        "gapMedianMs": 19.520853000001807,
+        "gapP95Ms": 39.641711999996915
+      }
+    ]
+  }
+}
