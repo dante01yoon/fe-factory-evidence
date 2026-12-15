@@ -1,25 +1,54 @@
 # Issue 25014 follow-up, 2026-12-15
 
-This run addresses the second smZ workflow attached by PrometheusPjt at 2026-12-15T01:52:06Z: https://github.com/user-attachments/files/36356395/Smz_error.1.json . It replaces the earlier file with 17 links, whose sampler conditioning and latent inputs were already empty. The new file has 17 nodes and 23 links, saved frontend 1.61.21; core nodes record 0.49.0 and smZ nodes 1.3.1.
+Main tested: 1eeef6cc67ff279216e65202a1e932324e3a963b, frontend 1.62.2.
+Real ComfyUI 0.48.0, CPU, multi-user, http://localhost:8188/.
+Chromium 153.0.8010.12, Debian 13 Linux, viewport 1440x1000.
 
-Main: d4232c99ac16ed983c3f7851f648687b327bb0a8, frontend 1.62.2, real ComfyUI 0.48.0 CPU/multi-user, Chromium 153.0.8010.12, Debian 13, 1440x1000.
+Author's second attachment: https://github.com/user-attachments/files/36356395/Smz_error.1.json
+Saved frontend 1.61.21; core node properties 0.49.0; smZNodes 1.3.1.
+The author now says it was rebuilt using defaults, reports sampler substitution,
+and confirms Windows 11/Microsoft Edge as well as Linux. The exact frontend
+version of that latest Windows test is not provided. The original issue used
+1.61.13 versus 1.60.3, core 0.47.0, Firefox on Mint.
 
-Packs verified against ComfyUI-Manager custom-node-list.json and installed only with /workspace/.install-custom-node.sh:
-- shiimizu/ComfyUI_smZNodes fa16c4dca9068706966728376e5d3ecad92f7a91 (1.3.1)
+Installed only with /workspace/.install-custom-node.sh; all four repositories
+verified in ComfyUI-Manager's public custom-node-list.json:
+- shiimizu/ComfyUI_smZNodes fa16c4dca9068706966728376e5d3ecad92f7a91
 - rgthree/rgthree-comfy bc48c6aaeca87bedbc14245d89f9bc6be37a630e
+- city96/ComfyUI-GGUF 6ea2651e7df66d7585f6ffee804b20e92fb38b8a
 - pythongosssss/ComfyUI-Custom-Scripts 609f3afaa74b2f88ef9ce8d939626065e3247469
-- city96/ComfyUI-GGUF 6ea2651e7df66d7585f6ffee804b20e92fb38b8a (also named by author, no GGUF nodes in attachment)
-- setup's ComfyUI_devtools
+  FAILED IMPORT: PermissionError writing /ComfyUI/custom_nodes/ComfyUI-Custom-Scripts/pysssss.json.
+The first three loaded without IMPORT FAILED; /object_info registers both smZ
+types. Setup's ComfyUI_devtools is also present. Other 16 reported packs absent.
+No models downloaded and no generation queued. No manual container edits.
 
-smZ initially failed for missing lark. Installing the author's GGUF pack with the helper bootstrapped pip via its requirements path; another helper installation/restart let smZ's normal import install compel/lark. No install.py or other pack script was invoked manually. Final restart has no smZ IMPORT FAILED and /object_info contains smZ CLIPTextEncode and smZ Settings. No models downloaded.
-
-Rerun from /workspace/frontend:
+Run from /workspace/frontend:
 . /workspace/.swarmhost-env
 node_modules/.bin/tsx .repro/issue-25014/repro.ts
-Set REPRO_LABEL to name an alternate build's JSON and PNG.
+REPRO_GPU_VARIANT=1 REPRO_LABEL=gpu-values node_modules/.bin/tsx .repro/issue-25014/repro.ts
 
-main.json: 23 saved and 23 loaded links; no missing or changed named source/output -> destination/input connections, no extra named connections, zero page errors. Six target_slot indices move because sampler widget inputs are restored, but the same links still go to positive, negative and latent_image. Comparing raw slot indices alone would misdiagnose this. The script saves both comparisons and all loaded input names/links.
+main.json/main.png: unmodified second attachment. 17 nodes, 23 saved and 23
+loaded links, zero missing/changed named connections, zero page errors.
+Sampler nodes 6 and 17 save and load euler_ancestral_cfg_pp unchanged.
+Raw target_slot indices change for six links as widget inputs are restored;
+named endpoints are the comparison oracle, not raw slot indices.
 
-No root cause or source line established for the reported wire corruption. Existing native-dialog centering PR #25315 is merged as a2eeb50df6a168ad9c051231a08c321ebccb2afb; it does not establish a fix for the workflow symptom. Remaining CSS symptoms are not rejudged by this run.
+gpu-values.json/gpu-values.png: explicitly synthetic variant of the same
+workflow, setting sampler_name in both positional and named saved values to
+dpmpp_2m_sde_gpu (node 6), dpmpp_3m_sde_gpu (node 17). Both values are offered
+by the backend and load unchanged. Connections also unchanged. This is a
+loading probe, not an original failing workflow and not a generation test.
 
-Differences not removed: author's Firefox/Mint/ROCm and core 0.49.0 from attachment (original issue core 0.47.0); other 16 named packs absent; no generation or models. Public attachment text and local app screenshot contain no token, email or personal data. No raw author comments with signed image URLs are included.
+Verdict: needs-info. Missing input is an original saved workflow that actually
+contains the intended GPU sampler value, the affected node id and exact
+frontend version when it changes. No root cause or responsible source line is
+established for the new sampler substitution or earlier wire report.
+The original dialog-centering PR #25315 is merged (a2eeb50df6a168ad9c051231a08c321ebccb2afb);
+it does not establish a fix for sampler substitution. Remaining CSS symptoms
+are not rejudged by this run. No build verdict and no production diff.
+
+Unmatched environments: Windows 11/Edge, Mint/Firefox/ROCm, core 0.49.0,
+other 16 packs, pysssss failed import, real models/generation. This is not
+proof of not-reproducible or not-frontend. No old-release conclusion made.
+Screenshots inspected: local app only, no tokens, emails or personal data.
+Scripts, JSON and workflow inspected for credentials and personal data.

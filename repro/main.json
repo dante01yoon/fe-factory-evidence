@@ -1,5 +1,6 @@
 {
-  "frontendCommit": "d4232c99ac16ed983c3f7851f648687b327bb0a8",
+  "workflowVariant": "unmodified second attachment",
+  "frontendCommit": "1eeef6cc67ff279216e65202a1e932324e3a963b",
   "frontendVersion": "1.62.2",
   "backendVersion": "0.48.0",
   "browser": "153.0.8010.12",
@@ -122,6 +123,98 @@
   ],
   "missingOrChangedNamedConnections": [],
   "addedOrChangedNamedConnections": [],
+  "savedSamplerWidgets": [
+    {
+      "id": 6,
+      "widgets_values": [
+        226184998,
+        "randomize",
+        25,
+        2,
+        "euler_ancestral_cfg_pp",
+        "kl_optimal",
+        1
+      ],
+      "widgets_values_named": {
+        "seed": 226184998,
+        "control_after_generate": "randomize",
+        "steps": 25,
+        "cfg": 2,
+        "sampler_name": "euler_ancestral_cfg_pp",
+        "scheduler": "kl_optimal",
+        "denoise": 1
+      }
+    },
+    {
+      "id": 17,
+      "widgets_values": [
+        226184998,
+        "randomize",
+        10,
+        4,
+        "euler_ancestral_cfg_pp",
+        "kl_optimal",
+        0.4
+      ],
+      "widgets_values_named": {
+        "seed": 226184998,
+        "control_after_generate": "randomize",
+        "steps": 10,
+        "cfg": 4,
+        "sampler_name": "euler_ancestral_cfg_pp",
+        "scheduler": "kl_optimal",
+        "denoise": 0.4
+      }
+    }
+  ],
+  "backendSamplerOptions": [
+    "euler",
+    "euler_cfg_pp",
+    "euler_ancestral",
+    "euler_ancestral_cfg_pp",
+    "heun",
+    "heunpp2",
+    "exp_heun_2_x0",
+    "exp_heun_2_x0_sde",
+    "dpm_2",
+    "dpm_2_ancestral",
+    "lms",
+    "dpm_fast",
+    "dpm_adaptive",
+    "dpmpp_2s_ancestral",
+    "dpmpp_2s_ancestral_cfg_pp",
+    "dpmpp_sde",
+    "dpmpp_sde_gpu",
+    "dpmpp_2m",
+    "dpmpp_2m_alt",
+    "dpmpp_2m_cfg_pp",
+    "dpmpp_2m_sde",
+    "dpmpp_2m_sde_gpu",
+    "dpmpp_2m_sde_heun",
+    "dpmpp_2m_sde_heun_gpu",
+    "dpmpp_3m_sde",
+    "dpmpp_3m_sde_gpu",
+    "ddpm",
+    "lcm",
+    "ipndm",
+    "ipndm_v",
+    "deis",
+    "cfgpp_ud10_ab",
+    "res_multistep",
+    "res_multistep_cfg_pp",
+    "res_multistep_ancestral",
+    "res_multistep_ancestral_cfg_pp",
+    "gradient_estimation",
+    "gradient_estimation_cfg_pp",
+    "er_sde",
+    "seeds_2",
+    "seeds_3",
+    "sa_solver",
+    "sa_solver_pece",
+    "ddim",
+    "uni_pc",
+    "uni_pc_bh2"
+  ],
   "loaded": {
     "nodes": [
       {
@@ -151,6 +244,12 @@
             "links": null
           }
         ],
+        "widgets": [
+          {
+            "name": "ckpt_name",
+            "value": "naiXLVpred102d_custom"
+          }
+        ],
         "missing": false
       },
       {
@@ -173,6 +272,12 @@
               2,
               3
             ]
+          }
+        ],
+        "widgets": [
+          {
+            "name": "stop_at_clip_layer",
+            "value": -2
           }
         ],
         "missing": false
@@ -223,6 +328,36 @@
             ]
           }
         ],
+        "widgets": [
+          {
+            "name": "mode",
+            "value": "Standard"
+          },
+          {
+            "name": "mode.text",
+            "value": "1girl, morgan le fay \\(fate\\), mature female, large breasts, (thick thighs:1.1), looking at viewer, naughty face, blush, cowboy shot, dynamic pose, dutch angle, general, masterpiece, best quality, absurdres, newest, ultra-detailed, very aesthetic,"
+          },
+          {
+            "name": "parser",
+            "value": "A1111"
+          },
+          {
+            "name": "mean_normalization",
+            "value": false
+          },
+          {
+            "name": "multi_conditioning",
+            "value": true
+          },
+          {
+            "name": "use_old_emphasis_implementation",
+            "value": false
+          },
+          {
+            "name": "smZ_steps",
+            "value": 1
+          }
+        ],
         "missing": false
       },
       {
@@ -269,6 +404,36 @@
               27,
               30
             ]
+          }
+        ],
+        "widgets": [
+          {
+            "name": "mode",
+            "value": "Standard"
+          },
+          {
+            "name": "mode.text",
+            "value": "worst aesthetic, worst quality, blurry, old, early, low quality, lowres, loli, child, signature, username, logo, artistic error, bad anatomy, bad hands, mutated hands, extra digits, sketch,"
+          },
+          {
+            "name": "parser",
+            "value": "A1111"
+          },
+          {
+            "name": "mean_normalization",
+            "value": false
+          },
+          {
+            "name": "multi_conditioning",
+            "value": true
+          },
+          {
+            "name": "use_old_emphasis_implementation",
+            "value": false
+          },
+          {
+            "name": "smZ_steps",
+            "value": 1
           }
         ],
         "missing": false
@@ -395,6 +560,112 @@
             ]
           }
         ],
+        "widgets": [
+          {
+            "name": "ㅤ",
+            "value": "Stable Diffusion"
+          },
+          {
+            "name": "prompt_word_wrap_length_limit",
+            "value": 20
+          },
+          {
+            "name": "enable_emphasis",
+            "value": true
+          },
+          {
+            "name": "RNG",
+            "value": "gpu"
+          },
+          {
+            "name": "ㅤㅤ",
+            "value": "Compute Settings"
+          },
+          {
+            "name": "disable_nan_check",
+            "value": true
+          },
+          {
+            "name": "ㅤㅤㅤ",
+            "value": "Sampler parameters"
+          },
+          {
+            "name": "eta",
+            "value": 1
+          },
+          {
+            "name": "s_churn",
+            "value": 0
+          },
+          {
+            "name": "s_tmin",
+            "value": 0
+          },
+          {
+            "name": "s_tmax",
+            "value": 0
+          },
+          {
+            "name": "s_noise",
+            "value": 1
+          },
+          {
+            "name": "ENSD",
+            "value": 0
+          },
+          {
+            "name": "skip_early_cond",
+            "value": 0
+          },
+          {
+            "name": "sgm_noise_multiplier",
+            "value": false
+          },
+          {
+            "name": "upcast_sampling",
+            "value": true
+          },
+          {
+            "name": "ㅤㅤㅤㅤ",
+            "value": "Optimizations"
+          },
+          {
+            "name": "NGMS",
+            "value": 0
+          },
+          {
+            "name": "NGMS_all_steps",
+            "value": false
+          },
+          {
+            "name": "pad_cond_uncond",
+            "value": false
+          },
+          {
+            "name": "batch_cond_uncond",
+            "value": true
+          },
+          {
+            "name": "ㅤㅤㅤㅤㅤ",
+            "value": "Compatibility"
+          },
+          {
+            "name": "use_old_scheduling",
+            "value": true
+          },
+          {
+            "name": "ㅤㅤㅤㅤㅤㅤ",
+            "value": "Experimental"
+          },
+          {
+            "name": "use_CFGDenoiser",
+            "value": false
+          },
+          {
+            "name": "debug",
+            "value": false
+          }
+        ],
         "missing": false
       },
       {
@@ -450,6 +721,36 @@
             ]
           }
         ],
+        "widgets": [
+          {
+            "name": "seed",
+            "value": 226184998
+          },
+          {
+            "name": "control_after_generate",
+            "value": "randomize"
+          },
+          {
+            "name": "steps",
+            "value": 25
+          },
+          {
+            "name": "cfg",
+            "value": 2
+          },
+          {
+            "name": "sampler_name",
+            "value": "euler_ancestral_cfg_pp"
+          },
+          {
+            "name": "scheduler",
+            "value": "kl_optimal"
+          },
+          {
+            "name": "denoise",
+            "value": 1
+          }
+        ],
         "missing": false
       },
       {
@@ -477,6 +778,20 @@
             ]
           }
         ],
+        "widgets": [
+          {
+            "name": "width",
+            "value": 1024
+          },
+          {
+            "name": "height",
+            "value": 1024
+          },
+          {
+            "name": "batch_size",
+            "value": 1
+          }
+        ],
         "missing": false
       },
       {
@@ -500,6 +815,7 @@
             ]
           }
         ],
+        "widgets": [],
         "missing": false
       },
       {
@@ -521,6 +837,12 @@
             ]
           }
         ],
+        "widgets": [
+          {
+            "name": "vae_name",
+            "value": "pixel_space"
+          }
+        ],
         "missing": false
       },
       {
@@ -540,6 +862,12 @@
           {
             "name": "images",
             "links": null
+          }
+        ],
+        "widgets": [
+          {
+            "name": "filename_prefix",
+            "value": "ComfyUI"
           }
         ],
         "missing": false
@@ -582,6 +910,24 @@
             ]
           }
         ],
+        "widgets": [
+          {
+            "name": "tile_size",
+            "value": 512
+          },
+          {
+            "name": "overlap",
+            "value": 64
+          },
+          {
+            "name": "temporal_size",
+            "value": 64
+          },
+          {
+            "name": "temporal_overlap",
+            "value": 8
+          }
+        ],
         "missing": false
       },
       {
@@ -599,6 +945,12 @@
             "links": [
               11
             ]
+          }
+        ],
+        "widgets": [
+          {
+            "name": "model_name",
+            "value": "4x_IllustrationJaNai_V1_ESRGAN_135k"
           }
         ],
         "missing": false
@@ -624,6 +976,7 @@
             ]
           }
         ],
+        "widgets": [],
         "missing": false
       },
       {
@@ -657,6 +1010,24 @@
             "links": [
               13
             ]
+          }
+        ],
+        "widgets": [
+          {
+            "name": "upscale_method",
+            "value": "nearest-exact"
+          },
+          {
+            "name": "width",
+            "value": 1280
+          },
+          {
+            "name": "height",
+            "value": 1280
+          },
+          {
+            "name": "crop",
+            "value": "disabled"
           }
         ],
         "missing": false
@@ -698,6 +1069,24 @@
             ]
           }
         ],
+        "widgets": [
+          {
+            "name": "tile_size",
+            "value": 512
+          },
+          {
+            "name": "overlap",
+            "value": 64
+          },
+          {
+            "name": "temporal_size",
+            "value": 64
+          },
+          {
+            "name": "temporal_overlap",
+            "value": 8
+          }
+        ],
         "missing": false
       },
       {
@@ -715,6 +1104,7 @@
             "links": null
           }
         ],
+        "widgets": [],
         "missing": false
       },
       {
@@ -768,6 +1158,36 @@
             "links": [
               17
             ]
+          }
+        ],
+        "widgets": [
+          {
+            "name": "seed",
+            "value": 226184998
+          },
+          {
+            "name": "control_after_generate",
+            "value": "randomize"
+          },
+          {
+            "name": "steps",
+            "value": 10
+          },
+          {
+            "name": "cfg",
+            "value": 4
+          },
+          {
+            "name": "sampler_name",
+            "value": "euler_ancestral_cfg_pp"
+          },
+          {
+            "name": "scheduler",
+            "value": "kl_optimal"
+          },
+          {
+            "name": "denoise",
+            "value": 0.4
           }
         ],
         "missing": false

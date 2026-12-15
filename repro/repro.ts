@@ -5,6 +5,14 @@ import { execFileSync } from 'node:child_process'
 const directory = '/workspace/frontend/.repro/issue-25014'
 const label = process.env.REPRO_LABEL ?? 'main'
 const workflow = JSON.parse(await readFile(`${directory}/workflow.json`, 'utf8'))
+if (process.env.REPRO_GPU_VARIANT === '1') {
+  const samplers = ['dpmpp_2m_sde_gpu', 'dpmpp_3m_sde_gpu']
+  const nodes = workflow.nodes.filter(node => node.type === 'KSampler')
+  nodes.forEach((node, index) => {
+    node.widgets_values[4] = samplers[index]
+    node.widgets_values_named.sampler_name = samplers[index]
+  })
+}
 const browser = await chromium.launch({ headless: true })
 const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } })
 const errors: string[] = []
@@ -38,6 +46,7 @@ const loaded = await page.evaluate(() => {
       type: node.type,
       inputs: node.inputs.map(input => ({ name: input.name, link: input.link })),
       outputs: node.outputs.map(output => ({ name: output.name, links: output.links })),
+      widgets: node.widgets?.map(widget => ({ name: widget.name, value: widget.value })),
       missing: Boolean(node.has_errors)
     })),
     links: [...graph.links.values()].map(link => [link.id, link.origin_id, link.origin_slot, link.target_id, link.target_slot, link.type])
@@ -60,6 +69,7 @@ function namedLinks(nodes, links) {
 const expectedNamedLinks = namedLinks(workflow.nodes, workflow.links)
 const actualNamedLinks = namedLinks(loaded.nodes, loaded.links)
 const result = {
+  workflowVariant: process.env.REPRO_GPU_VARIANT === '1' ? 'synthetic GPU sampler values in second attachment' : 'unmodified second attachment',
   frontendCommit: execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(),
   frontendVersion: JSON.parse(await readFile('/workspace/frontend/package.json', 'utf8')).version,
   backendVersion: stats.system.comfyui_version,
@@ -73,6 +83,8 @@ const result = {
   savedDisconnectedSamplerInputs: workflow.nodes.filter(node => node.type === 'KSampler').map(node => ({ id: node.id, inputs: node.inputs.filter(input => input.link === null).map(input => input.name) })),
   missingOrChangedNamedConnections: expectedNamedLinks.filter(link => !actualNamedLinks.includes(link)).map(link => JSON.parse(link)),
   addedOrChangedNamedConnections: actualNamedLinks.filter(link => !expectedNamedLinks.includes(link)).map(link => JSON.parse(link)),
+  savedSamplerWidgets: workflow.nodes.filter(node => node.type === 'KSampler').map(node => ({ id: node.id, widgets_values: node.widgets_values, widgets_values_named: node.widgets_values_named })),
+  backendSamplerOptions: info.KSampler.input.required.sampler_name[0],
   loaded,
   errors
 }
