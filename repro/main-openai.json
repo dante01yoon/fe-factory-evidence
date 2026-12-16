@@ -1,0 +1,527 @@
+{
+  "browser": "153.0.8010.12",
+  "vueNodes": false,
+  "targetType": "OpenAIGPTImageNodeV2",
+  "before": [
+    {
+      "name": "model.images.image_1",
+      "link": 1,
+      "origin": "2"
+    },
+    {
+      "name": "model.images.image_2",
+      "link": 3,
+      "origin": "3"
+    },
+    {
+      "name": "model.images.image_3",
+      "link": 4,
+      "origin": "4"
+    }
+  ],
+  "afterLoad": [
+    {
+      "name": "model.images.image_1",
+      "link": 1,
+      "origin": "2"
+    },
+    {
+      "name": "model.images.image_2",
+      "link": 3,
+      "origin": "3"
+    },
+    {
+      "name": "model.images.image_3",
+      "link": 4,
+      "origin": "4"
+    }
+  ],
+  "snapshots": [
+    {
+      "i": 1,
+      "index": 7,
+      "inputs": [
+        "prompt",
+        "model.size",
+        "model.custom_width",
+        "model.custom_height",
+        "model.background",
+        "model.quality",
+        "model.images",
+        "model.images.image_1",
+        "model.complexity",
+        "model.mask",
+        "model",
+        "n",
+        "seed"
+      ]
+    },
+    {
+      "i": 2,
+      "index": 8,
+      "inputs": [
+        "prompt",
+        "model.size",
+        "model.custom_width",
+        "model.custom_height",
+        "model.background",
+        "model.quality",
+        "model.images",
+        "model.images.image_1",
+        "model.images.image_2",
+        "model.complexity",
+        "model.mask",
+        "model",
+        "n",
+        "seed"
+      ]
+    },
+    {
+      "i": 3,
+      "index": 9,
+      "inputs": [
+        "prompt",
+        "model.size",
+        "model.custom_width",
+        "model.custom_height",
+        "model.background",
+        "model.quality",
+        "model.images",
+        "model.images.image_1",
+        "model.images.image_2",
+        "model.images.image_3",
+        "model.complexity",
+        "model.mask",
+        "model",
+        "n",
+        "seed"
+      ]
+    }
+  ],
+  "workflow": {
+    "id": "6bdcb598-ffd7-48e1-b1dc-8f59e07a1fd1",
+    "revision": 0,
+    "last_node_id": 4,
+    "last_link_id": 4,
+    "nodes": [
+      {
+        "id": 1,
+        "type": "OpenAIGPTImageNodeV2",
+        "pos": [
+          550,
+          100
+        ],
+        "size": [
+          400,
+          408
+        ],
+        "flags": {},
+        "order": 3,
+        "mode": 0,
+        "properties": {
+          "Node name for S&R": "OpenAIGPTImageNodeV2"
+        },
+        "inputs": [
+          {
+            "localized_name": "prompt",
+            "name": "prompt",
+            "type": "STRING",
+            "widget": {
+              "name": "prompt"
+            },
+            "link": null
+          },
+          {
+            "localized_name": "size",
+            "name": "model.size",
+            "type": "COMBO",
+            "widget": {
+              "name": "model.size"
+            },
+            "link": null
+          },
+          {
+            "localized_name": "custom_width",
+            "name": "model.custom_width",
+            "type": "INT",
+            "widget": {
+              "name": "model.custom_width"
+            },
+            "link": null
+          },
+          {
+            "localized_name": "custom_height",
+            "name": "model.custom_height",
+            "type": "INT",
+            "widget": {
+              "name": "model.custom_height"
+            },
+            "link": null
+          },
+          {
+            "localized_name": "background",
+            "name": "model.background",
+            "type": "COMBO",
+            "widget": {
+              "name": "model.background"
+            },
+            "link": null
+          },
+          {
+            "localized_name": "quality",
+            "name": "model.quality",
+            "type": "COMBO",
+            "widget": {
+              "name": "model.quality"
+            },
+            "link": null
+          },
+          {
+            "localized_name": "images",
+            "name": "model.images",
+            "type": "COMFY_AUTOGROW_V3",
+            "link": null
+          },
+          {
+            "localized_name": "image_1",
+            "name": "model.images.image_1",
+            "shape": 7,
+            "type": "IMAGE",
+            "link": 1
+          },
+          {
+            "localized_name": "image_2",
+            "name": "model.images.image_2",
+            "shape": 7,
+            "type": "IMAGE",
+            "link": 3
+          },
+          {
+            "localized_name": "image_3",
+            "name": "model.images.image_3",
+            "shape": 7,
+            "type": "IMAGE",
+            "link": 4
+          },
+          {
+            "localized_name": "image_4",
+            "name": "model.images.image_4",
+            "shape": 7,
+            "type": "IMAGE",
+            "link": null
+          },
+          {
+            "localized_name": "complexity",
+            "name": "model.complexity",
+            "type": "COMBO",
+            "widget": {
+              "name": "model.complexity"
+            },
+            "link": null
+          },
+          {
+            "localized_name": "mask",
+            "name": "model.mask",
+            "shape": 7,
+            "type": "MASK",
+            "link": null
+          },
+          {
+            "localized_name": "model",
+            "name": "model",
+            "type": "COMFY_DYNAMICCOMBO_V3",
+            "widget": {
+              "name": "model"
+            },
+            "link": null
+          },
+          {
+            "localized_name": "n",
+            "name": "n",
+            "type": "INT",
+            "widget": {
+              "name": "n"
+            },
+            "link": null
+          },
+          {
+            "localized_name": "seed",
+            "name": "seed",
+            "type": "INT",
+            "widget": {
+              "name": "seed"
+            },
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "localized_name": "IMAGE",
+            "name": "IMAGE",
+            "type": "IMAGE",
+            "links": null
+          }
+        ],
+        "widgets_values": [
+          "",
+          "gpt-image-2.6-flare",
+          "auto",
+          1024,
+          1024,
+          "auto",
+          "low",
+          "high",
+          1,
+          0,
+          "randomize"
+        ],
+        "widgets_values_named": {
+          "prompt": "",
+          "model": "gpt-image-2.6-flare",
+          "model.size": "auto",
+          "model.custom_width": 1024,
+          "model.custom_height": 1024,
+          "model.background": "auto",
+          "model.quality": "low",
+          "model.complexity": "high",
+          "n": 1,
+          "seed": 0,
+          "control_after_generate": "randomize"
+        },
+        "color": "#432",
+        "bgcolor": "#653"
+      },
+      {
+        "id": 2,
+        "type": "LoadImage",
+        "pos": [
+          40,
+          50
+        ],
+        "size": [
+          270,
+          102
+        ],
+        "flags": {},
+        "order": 0,
+        "mode": 0,
+        "properties": {
+          "Node name for S&R": "LoadImage"
+        },
+        "inputs": [
+          {
+            "localized_name": "image",
+            "name": "image",
+            "type": "COMBO",
+            "widget": {
+              "name": "image"
+            },
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "localized_name": "IMAGE",
+            "name": "IMAGE",
+            "type": "IMAGE",
+            "links": [
+              1
+            ]
+          },
+          {
+            "localized_name": "MASK",
+            "name": "MASK",
+            "type": "MASK",
+            "links": null
+          }
+        ],
+        "widgets_values": [
+          "example.png",
+          "image"
+        ],
+        "widgets_values_named": {
+          "image": "example.png",
+          "upload": "image"
+        }
+      },
+      {
+        "id": 3,
+        "type": "LoadImage",
+        "pos": [
+          40,
+          310
+        ],
+        "size": [
+          270,
+          102
+        ],
+        "flags": {},
+        "order": 1,
+        "mode": 0,
+        "properties": {
+          "Node name for S&R": "LoadImage"
+        },
+        "inputs": [
+          {
+            "localized_name": "image",
+            "name": "image",
+            "type": "COMBO",
+            "widget": {
+              "name": "image"
+            },
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "localized_name": "IMAGE",
+            "name": "IMAGE",
+            "type": "IMAGE",
+            "links": [
+              3
+            ]
+          },
+          {
+            "localized_name": "MASK",
+            "name": "MASK",
+            "type": "MASK",
+            "links": null
+          }
+        ],
+        "widgets_values": [
+          "example.png",
+          "image"
+        ],
+        "widgets_values_named": {
+          "image": "example.png",
+          "upload": "image"
+        }
+      },
+      {
+        "id": 4,
+        "type": "LoadImage",
+        "pos": [
+          40,
+          570
+        ],
+        "size": [
+          270,
+          102
+        ],
+        "flags": {},
+        "order": 2,
+        "mode": 0,
+        "properties": {
+          "Node name for S&R": "LoadImage"
+        },
+        "inputs": [
+          {
+            "localized_name": "image",
+            "name": "image",
+            "type": "COMBO",
+            "widget": {
+              "name": "image"
+            },
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "localized_name": "IMAGE",
+            "name": "IMAGE",
+            "type": "IMAGE",
+            "links": [
+              4
+            ]
+          },
+          {
+            "localized_name": "MASK",
+            "name": "MASK",
+            "type": "MASK",
+            "links": null
+          }
+        ],
+        "widgets_values": [
+          "example.png",
+          "image"
+        ],
+        "widgets_values_named": {
+          "image": "example.png",
+          "upload": "image"
+        }
+      }
+    ],
+    "links": [
+      [
+        1,
+        2,
+        0,
+        1,
+        7,
+        "IMAGE"
+      ],
+      [
+        3,
+        3,
+        0,
+        1,
+        8,
+        "IMAGE"
+      ],
+      [
+        4,
+        4,
+        0,
+        1,
+        9,
+        "IMAGE"
+      ]
+    ],
+    "groups": [],
+    "config": {},
+    "extra": {
+      "ds": {
+        "scale": 0.9,
+        "offset": [
+          40,
+          40
+        ]
+      }
+    },
+    "version": 0.4
+  },
+  "afterTabSwitch": [
+    {
+      "name": "model.images.image_1",
+      "link": 1,
+      "origin": "2"
+    },
+    {
+      "name": "model.images.image_2",
+      "link": 3,
+      "origin": "3"
+    },
+    {
+      "name": "model.images.image_3",
+      "link": 4,
+      "origin": "4"
+    }
+  ],
+  "afterRefresh": [
+    {
+      "name": "model.images.image_1",
+      "link": 1,
+      "origin": "2"
+    },
+    {
+      "name": "model.images.image_2",
+      "link": 3,
+      "origin": "3"
+    },
+    {
+      "name": "model.images.image_3",
+      "link": 4,
+      "origin": "4"
+    }
+  ]
+}
