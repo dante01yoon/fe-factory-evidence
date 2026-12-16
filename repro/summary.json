@@ -6,24 +6,25 @@
   "successful_passes": 4,
   "samples": [
     {
-      "pass": 1,
       "animation_frames": 31,
-      "frames_with_running_node": 29
+      "frames_with_running_node": 29,
+      "after_start_number": 1
     },
     {
-      "pass": 2,
       "animation_frames": 23,
-      "frames_with_running_node": 0
+      "frames_with_running_node": 0,
+      "after_start_number": 2
     },
     {
-      "pass": 3,
       "animation_frames": 38,
-      "frames_with_running_node": 0
+      "frames_with_running_node": 0,
+      "after_start_number": 3
     },
     {
-      "pass": 4,
       "animation_frames": 120,
-      "frames_with_running_node": 0
+      "frames_with_running_node": 0,
+      "after_start_number": 4
     }
-  ]
+  ],
+  "sampling_window": "After each execution_start until the next start, or capture end for the last window; includes idle time after job completion."
 }
