@@ -1,0 +1,36 @@
+$ vitest run src/stores/executionStore.workflowOwnership.test.ts
+
+ RUN  v5.0.5 /workspace/frontend
+
+ ❯ |frontend| src/stores/executionStore.workflowOwnership.test.ts (26 tests | 1 failed) 5523ms
+   ❯ executionStore workflow ownership (26)
+     × shows progress for a backend requeue of the visible workflow 69ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |frontend| src/stores/executionStore.workflowOwnership.test.ts > executionStore workflow ownership > shows progress for a backend requeue of the visible workflow
+AssertionError: expected null to be '1' // Object.is equality
+
+- Expected:
+"1"
+
++ Received:
+null
+
+ ❯ src/stores/executionStore.workflowOwnership.test.ts:116:35
+    114|     )
+    115|
+    116|     expect(store.executingNodeId).toBe('1')
+       |                                   ^
+    117|   })
+    118|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 25 passed (26)
+   Start at  22:16:26
+   Duration  18.24s (transform 35%, tests 31%, import 17%, setup 11%, environment 6%)
+
+[ELIFECYCLE] Command failed with exit code 1.

@@ -1,0 +1,47 @@
+diff --git a/src/stores/executionStore.workflowOwnership.test.ts b/src/stores/executionStore.workflowOwnership.test.ts
+index bd43f8cf44..41188f2423 100644
+--- a/src/stores/executionStore.workflowOwnership.test.ts
++++ b/src/stores/executionStore.workflowOwnership.test.ts
+@@ -80,6 +80,42 @@ describe('executionStore workflow ownership', () => {
+     apiEvents.dispatchEvent(new CustomEvent(event, { detail }))
+   }
+ 
++  it('shows progress for a backend requeue of the visible workflow', async () => {
++    useWorkflowStore().activeWorkflow = uniqueWorkflow
++    openTabs(uniqueWorkflow)
++    store.recordJobIdsAtLoad([])
++    queueJobFrom('first-pass', uniqueWorkflow)
++    fire('execution_start', {
++      prompt_id: 'first-pass',
++      workflow_id: 'unique-graph-id',
++      timestamp: 1
++    })
++    fire('execution_success', { prompt_id: 'first-pass', timestamp: 2 })
++    fire('execution_start', {
++      prompt_id: 'second-pass',
++      workflow_id: 'unique-graph-id',
++      timestamp: 3
++    })
++    fire('progress_state', {
++      prompt_id: 'second-pass',
++      workflow_id: 'unique-graph-id',
++      nodes: {
++        '1': {
++          value: 0,
++          max: 1,
++          state: 'running',
++          node_id: '1',
++          prompt_id: 'second-pass'
++        }
++      }
++    })
++    await vi.waitFor(() =>
++      expect(store.nodeProgressStatesByJob['second-pass']).toBeDefined()
++    )
++
++    expect(store.executingNodeId).toBe('1')
++  })
++
+   it('does not separate two tabs by their shared graph id', () => {
+     queueJobFrom('job-a', workflowA)
+     queueJobFrom('job-b', workflowB)

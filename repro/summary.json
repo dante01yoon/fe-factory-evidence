@@ -1,0 +1,29 @@
+{
+  "frontend_commit": "2d87c3767cd6dd308e3e5b91ab704cb76f2828a3",
+  "frontend_version": "1.62.3",
+  "backend_version": "0.48.0",
+  "browser": "153.0.8010.12",
+  "successful_passes": 4,
+  "samples": [
+    {
+      "pass": 1,
+      "animation_frames": 31,
+      "frames_with_running_node": 29
+    },
+    {
+      "pass": 2,
+      "animation_frames": 23,
+      "frames_with_running_node": 0
+    },
+    {
+      "pass": 3,
+      "animation_frames": 38,
+      "frames_with_running_node": 0
+    },
+    {
+      "pass": 4,
+      "animation_frames": 120,
+      "frames_with_running_node": 0
+    }
+  ]
+}
