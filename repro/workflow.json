@@ -1,8 +1,8 @@
 {
-  "id": "a53c6884-81c3-4763-9e05-08f32abdac2c",
+  "id": "b1eda663-9b25-4af3-ab7a-15532be83778",
   "revision": 0,
-  "last_node_id": 17,
-  "last_link_id": 30,
+  "last_node_id": 18,
+  "last_link_id": 28,
   "nodes": [
     {
       "id": 1,
@@ -29,7 +29,7 @@
           "name": "MODEL",
           "type": "MODEL",
           "links": [
-            22
+            18
           ]
         },
         {
@@ -46,26 +46,26 @@
         }
       ],
       "widgets_values": [
-        "naiXLVpred102d_custom"
+        "prefectIllustriousXL_v60"
       ],
       "widgets_values_named": {
-        "ckpt_name": "naiXLVpred102d_custom"
+        "ckpt_name": "prefectIllustriousXL_v60"
       }
     },
     {
       "id": 2,
       "type": "CLIPSetLastLayer",
       "pos": [
-        490.490234375,
-        852
+        430,
+        110
       ],
       "size": [
-        283.0826171875,
+        270,
         58
       ],
       "flags": {},
-      "order": 5,
-      "mode": 0,
+      "order": 4,
+      "mode": 4,
       "properties": {
         "cnr_id": "comfy-core",
         "ver": "0.49.0",
@@ -83,84 +83,23 @@
           "name": "CLIP",
           "type": "CLIP",
           "links": [
-            2,
-            3
+            19
           ]
         }
       ],
       "widgets_values": [
-        -2
+        -1
       ],
       "widgets_values_named": {
-        "stop_at_clip_layer": -2
+        "stop_at_clip_layer": -1
       }
     },
     {
       "id": 3,
       "type": "smZ CLIPTextEncode",
       "pos": [
-        948.703125,
-        110
-      ],
-      "size": [
-        400,
-        232
-      ],
-      "flags": {},
-      "order": 6,
-      "mode": 0,
-      "properties": {
-        "hide_mode": true,
-        "hide_steps": true,
-        "hide_multi_conditioning": false,
-        "hide_mean_normalization": false,
-        "hide_use_old_emphasis_implementation": true,
-        "cnr_id": "comfyui_smznodes",
-        "ver": "1.3.1",
-        "Node name for S&R": "smZ CLIPTextEncode"
-      },
-      "inputs": [
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 2
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            26,
-            29
-          ]
-        }
-      ],
-      "widgets_values": [
-        "Standard",
-        "1girl, morgan le fay \\(fate\\), mature female, large breasts, (thick thighs:1.1), looking at viewer, naughty face, blush, cowboy shot, dynamic pose, dutch angle, general, masterpiece, best quality, absurdres, newest, ultra-detailed, very aesthetic,",
-        "A1111",
-        false,
-        true,
-        false,
-        1
-      ],
-      "widgets_values_named": {
-        "mode": "Standard",
-        "mode.text": "1girl, morgan le fay \\(fate\\), mature female, large breasts, (thick thighs:1.1), looking at viewer, naughty face, blush, cowboy shot, dynamic pose, dutch angle, general, masterpiece, best quality, absurdres, newest, ultra-detailed, very aesthetic,",
-        "parser": "A1111",
-        "mean_normalization": false,
-        "multi_conditioning": true,
-        "use_old_emphasis_implementation": false,
-        "smZ_steps": 1
-      }
-    },
-    {
-      "id": 4,
-      "type": "smZ CLIPTextEncode",
-      "pos": [
-        948.703125,
-        397
+        1150.4380859375,
+        852
       ],
       "size": [
         400,
@@ -183,33 +122,87 @@
         {
           "name": "clip",
           "type": "CLIP",
-          "link": 3
+          "link": 20
         }
       ],
       "outputs": [
         {
           "name": "CONDITIONING",
           "type": "CONDITIONING",
-          "links": [
-            27,
-            30
-          ]
+          "links": null
         }
       ],
       "widgets_values": [
         "Standard",
-        "worst aesthetic, worst quality, blurry, old, early, low quality, lowres, loli, child, signature, username, logo, artistic error, bad anatomy, bad hands, mutated hands, extra digits, sketch,",
+        "masterpiece, best quality, amazing quality,\n\n1girl, shiori novella, completely nude, \n\nsquatting, leaning back, navel, nipples, pussy, pole dancing, hand up, pussy juice, looking at viewer, smile, foreshortening, spread legs, solo, nightclub,  <Lora:pole-grinding:1>, crotch rub, pole grind, stripper pole, squatting, arm support, seductive smile, straight-on, shiny skin, groin, from below, blush, head tilt, dutch angle, motion lines, trembling, half-closed eyes, breath, moaning, sound effects,",
         "A1111",
-        false,
+        true,
         true,
         false,
         1
       ],
       "widgets_values_named": {
         "mode": "Standard",
-        "mode.text": "worst aesthetic, worst quality, blurry, old, early, low quality, lowres, loli, child, signature, username, logo, artistic error, bad anatomy, bad hands, mutated hands, extra digits, sketch,",
+        "mode.text": "masterpiece, best quality, amazing quality,\n\n1girl, shiori novella, completely nude, \n\nsquatting, leaning back, navel, nipples, pussy, pole dancing, hand up, pussy juice, looking at viewer, smile, foreshortening, spread legs, solo, nightclub,  <Lora:pole-grinding:1>, crotch rub, pole grind, stripper pole, squatting, arm support, seductive smile, straight-on, shiny skin, groin, from below, blush, head tilt, dutch angle, motion lines, trembling, half-closed eyes, breath, moaning, sound effects,",
         "parser": "A1111",
-        "mean_normalization": false,
+        "mean_normalization": true,
+        "multi_conditioning": true,
+        "use_old_emphasis_implementation": false,
+        "smZ_steps": 1
+      }
+    },
+    {
+      "id": 4,
+      "type": "smZ CLIPTextEncode",
+      "pos": [
+        1150.4380859375,
+        1194
+      ],
+      "size": [
+        400,
+        232
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "properties": {
+        "hide_mode": true,
+        "hide_steps": true,
+        "hide_multi_conditioning": false,
+        "hide_mean_normalization": false,
+        "hide_use_old_emphasis_implementation": true,
+        "cnr_id": "comfyui_smznodes",
+        "ver": "1.3.1",
+        "Node name for S&R": "smZ CLIPTextEncode"
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 23
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "Standard",
+        "bad quality, worst quality, worst detail, sketch, censor, artist name, signature, watermark, patreon username, 3d, lips,",
+        "A1111",
+        true,
+        true,
+        false,
+        1
+      ],
+      "widgets_values_named": {
+        "mode": "Standard",
+        "mode.text": "bad quality, worst quality, worst detail, sketch, censor, artist name, signature, watermark, patreon username, 3d, lips,",
+        "parser": "A1111",
+        "mean_normalization": true,
         "multi_conditioning": true,
         "use_old_emphasis_implementation": false,
         "smZ_steps": 1
@@ -219,7 +212,7 @@
       "id": 5,
       "type": "smZ Settings",
       "pos": [
-        490.490234375,
+        1150.4380859375,
         110
       ],
       "size": [
@@ -227,7 +220,7 @@
         632
       ],
       "flags": {},
-      "order": 4,
+      "order": 6,
       "mode": 0,
       "properties": {
         "show_headings": true,
@@ -239,7 +232,7 @@
         {
           "name": "*",
           "type": "*",
-          "link": 22
+          "link": 26
         }
       ],
       "outputs": [
@@ -247,8 +240,8 @@
           "name": "*",
           "type": "MODEL",
           "links": [
-            23,
-            24
+            27,
+            28
           ]
         }
       ],
@@ -313,7 +306,7 @@
       "id": 6,
       "type": "KSampler",
       "pos": [
-        1428.703125,
+        1630.4380859375,
         110
       ],
       "size": [
@@ -321,7 +314,7 @@
         262
       ],
       "flags": {},
-      "order": 8,
+      "order": 9,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -332,22 +325,22 @@
         {
           "name": "model",
           "type": "MODEL",
-          "link": 23
+          "link": 27
         },
         {
           "name": "positive",
           "type": "CONDITIONING",
-          "link": 26
+          "link": null
         },
         {
           "name": "negative",
           "type": "CONDITIONING",
-          "link": 27
+          "link": null
         },
         {
           "name": "latent_image",
           "type": "LATENT",
-          "link": 25
+          "link": null
         }
       ],
       "outputs": [
@@ -360,21 +353,21 @@
         }
       ],
       "widgets_values": [
-        226184998,
+        726914944,
         "randomize",
-        25,
-        2,
-        "euler_ancestral_cfg_pp",
-        "kl_optimal",
+        30,
+        5,
+        "dpmpp_2m",
+        "karras",
         1
       ],
       "widgets_values_named": {
-        "seed": 226184998,
+        "seed": 726914944,
         "control_after_generate": "randomize",
-        "steps": 25,
-        "cfg": 2,
-        "sampler_name": "euler_ancestral_cfg_pp",
-        "scheduler": "kl_optimal",
+        "steps": 30,
+        "cfg": 5,
+        "sampler_name": "dpmpp_2m",
+        "scheduler": "karras",
         "denoise": 1
       }
     },
@@ -402,19 +395,17 @@
         {
           "name": "LATENT",
           "type": "LATENT",
-          "links": [
-            25
-          ]
+          "links": null
         }
       ],
       "widgets_values": [
-        1024,
-        1024,
+        1152,
+        896,
         1
       ],
       "widgets_values_named": {
-        "width": 1024,
-        "height": 1024,
+        "width": 1152,
+        "height": 896,
         "batch_size": 1
       }
     },
@@ -422,15 +413,15 @@
       "id": 8,
       "type": "VAEDecode",
       "pos": [
-        3726.2482421875,
-        110
+        1980.4380859375,
+        370
       ],
       "size": [
-        147.073828125,
+        140,
         46
       ],
       "flags": {},
-      "order": 15,
+      "order": 12,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -491,25 +482,25 @@
         }
       ],
       "widgets_values": [
-        "pixel_space"
+        "SDXL\\sdxl_vae.safetensors"
       ],
       "widgets_values_named": {
-        "vae_name": "pixel_space"
+        "vae_name": "SDXL\\sdxl_vae.safetensors"
       }
     },
     {
       "id": 10,
       "type": "SaveImage",
       "pos": [
-        3953.3220703125003,
-        110
+        2330.4380859375,
+        402
       ],
       "size": [
-        271.0859375,
+        270,
         58
       ],
       "flags": {},
-      "order": 16,
+      "order": 15,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -540,15 +531,15 @@
       "id": 11,
       "type": "VAEDecodeTiled",
       "pos": [
-        1778.703125,
-        110.00000000000001
+        1980.4380859375,
+        110
       ],
       "size": [
-        296.375,
+        270,
         150
       ],
       "flags": {},
-      "order": 9,
+      "order": 11,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -598,7 +589,7 @@
         702
       ],
       "size": [
-        330.490234375,
+        270,
         58
       ],
       "flags": {},
@@ -620,25 +611,25 @@
         }
       ],
       "widgets_values": [
-        "4x_IllustrationJaNai_V1_ESRGAN_135k"
+        "4x_NMKD-YandereNeoXL_200k"
       ],
       "widgets_values_named": {
-        "model_name": "4x_IllustrationJaNai_V1_ESRGAN_135k"
+        "model_name": "4x_NMKD-YandereNeoXL_200k"
       }
     },
     {
       "id": 13,
       "type": "ImageUpscaleWithModel",
       "pos": [
-        2155.078125,
+        2330.4380859375,
         110
       ],
       "size": [
-        370.526953125,
+        233.5689453125,
         46
       ],
       "flags": {},
-      "order": 10,
+      "order": 13,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -671,15 +662,15 @@
       "id": 14,
       "type": "ImageScale",
       "pos": [
-        2605.605078125,
+        2680.4380859375,
         110
       ],
       "size": [
-        314.2681640625,
+        270,
         130
       ],
       "flags": {},
-      "order": 12,
+      "order": 16,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -704,14 +695,14 @@
       ],
       "widgets_values": [
         "nearest-exact",
-        1280,
-        1280,
+        1728,
+        1344,
         "disabled"
       ],
       "widgets_values_named": {
         "upscale_method": "nearest-exact",
-        "width": 1280,
-        "height": 1280,
+        "width": 1728,
+        "height": 1344,
         "crop": "disabled"
       }
     },
@@ -719,15 +710,15 @@
       "id": 15,
       "type": "VAEEncodeTiled",
       "pos": [
-        2999.8732421875,
+        3030.4380859375,
         110
       ],
       "size": [
-        296.375,
+        270,
         150
       ],
       "flags": {},
-      "order": 13,
+      "order": 17,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -750,9 +741,7 @@
         {
           "name": "LATENT",
           "type": "LATENT",
-          "links": [
-            28
-          ]
+          "links": null
         }
       ],
       "widgets_values": [
@@ -772,15 +761,15 @@
       "id": 16,
       "type": "PreviewImage",
       "pos": [
-        1778.703125,
-        358
+        2330.4380859375,
+        266
       ],
       "size": [
-        227.5396484375,
+        140,
         26
       ],
       "flags": {},
-      "order": 11,
+      "order": 14,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -806,15 +795,15 @@
       "id": 17,
       "type": "KSampler",
       "pos": [
-        3376.2482421875,
-        110
+        1630.4380859375,
+        482
       ],
       "size": [
         270,
         262
       ],
       "flags": {},
-      "order": 14,
+      "order": 10,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -825,22 +814,22 @@
         {
           "name": "model",
           "type": "MODEL",
-          "link": 24
+          "link": 28
         },
         {
           "name": "positive",
           "type": "CONDITIONING",
-          "link": 29
+          "link": null
         },
         {
           "name": "negative",
           "type": "CONDITIONING",
-          "link": 30
+          "link": null
         },
         {
           "name": "latent_image",
           "type": "LATENT",
-          "link": 28
+          "link": null
         }
       ],
       "outputs": [
@@ -853,22 +842,81 @@
         }
       ],
       "widgets_values": [
-        226184998,
+        726914944,
         "randomize",
-        10,
-        4,
-        "euler_ancestral_cfg_pp",
-        "kl_optimal",
+        12,
+        5,
+        "dpmpp_2m",
+        "karras",
         0.4
       ],
       "widgets_values_named": {
-        "seed": 226184998,
+        "seed": 726914944,
         "control_after_generate": "randomize",
-        "steps": 10,
-        "cfg": 4,
-        "sampler_name": "euler_ancestral_cfg_pp",
-        "scheduler": "kl_optimal",
+        "steps": 12,
+        "cfg": 5,
+        "sampler_name": "dpmpp_2m",
+        "scheduler": "karras",
         "denoise": 0.4
+      }
+    },
+    {
+      "id": 18,
+      "type": "LoraLoader",
+      "pos": [
+        780,
+        110
+      ],
+      "size": [
+        290.4380859375,
+        126
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "LoraLoader"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 18
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            26
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            20,
+            23
+          ]
+        }
+      ],
+      "widgets_values": [
+        "Request_DigitalDelights_stripper_pole_grinding",
+        1,
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "Request_DigitalDelights_stripper_pole_grinding",
+        "strength_model": 1,
+        "strength_clip": 1
       }
     }
   ],
@@ -970,102 +1018,70 @@
       "LATENT"
     ],
     [
-      22,
+      18,
       1,
       0,
-      5,
+      18,
       0,
       "MODEL"
+    ],
+    [
+      19,
+      2,
+      0,
+      18,
+      1,
+      "CLIP"
+    ],
+    [
+      20,
+      18,
+      1,
+      3,
+      0,
+      "CLIP"
     ],
     [
       23,
-      5,
-      0,
-      6,
-      0,
-      "MODEL"
-    ],
-    [
-      24,
-      5,
-      0,
-      17,
-      0,
-      "MODEL"
-    ],
-    [
-      2,
-      2,
-      0,
-      3,
-      0,
-      "CLIP"
-    ],
-    [
-      3,
-      2,
-      0,
+      18,
+      1,
       4,
       0,
       "CLIP"
-    ],
-    [
-      25,
-      7,
-      0,
-      6,
-      3,
-      "LATENT"
     ],
     [
       26,
-      3,
+      18,
       0,
-      6,
-      1,
-      "CONDITIONING"
+      5,
+      0,
+      "MODEL"
     ],
     [
       27,
-      4,
+      5,
       0,
       6,
-      2,
-      "CONDITIONING"
+      0,
+      "MODEL"
     ],
     [
       28,
-      15,
+      5,
       0,
       17,
-      3,
-      "LATENT"
-    ],
-    [
-      29,
-      3,
       0,
-      17,
-      1,
-      "CONDITIONING"
-    ],
-    [
-      30,
-      4,
-      0,
-      17,
-      2,
-      "CONDITIONING"
+      "MODEL"
     ]
   ],
   "groups": [],
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.751314800901583,
+      "scale": 0.6303940863128491,
       "offset": [
-        -650.4229658896094,
-        252.61401547549002
+        -921.6773339499496,
+        -218.09093361316766
       ]
     },
     "frontendVersion": "1.61.21"

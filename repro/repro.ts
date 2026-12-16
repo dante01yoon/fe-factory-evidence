@@ -5,14 +5,6 @@ import { execFileSync } from 'node:child_process'
 const directory = '/workspace/frontend/.repro/issue-25014'
 const label = process.env.REPRO_LABEL ?? 'main'
 const workflow = JSON.parse(await readFile(`${directory}/workflow.json`, 'utf8'))
-if (process.env.REPRO_GPU_VARIANT === '1') {
-  const samplers = ['dpmpp_2m_sde_gpu', 'dpmpp_3m_sde_gpu']
-  const nodes = workflow.nodes.filter(node => node.type === 'KSampler')
-  nodes.forEach((node, index) => {
-    node.widgets_values[4] = samplers[index]
-    node.widgets_values_named.sampler_name = samplers[index]
-  })
-}
 const browser = await chromium.launch({ headless: true })
 const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } })
 const errors: string[] = []
@@ -31,7 +23,7 @@ await page.waitForFunction(() => window.app?.canvas && window.LiteGraph, { timeo
 await page.evaluate(async data => {
   await window.app.loadGraphData(data)
 }, workflow)
-await page.waitForFunction(() => window.app.rootGraph.nodes.length === 17)
+await page.waitForFunction(() => window.app.rootGraph.nodes.length === 18)
 await page.evaluate(async () => {
   await document.fonts.ready
   await new Promise(requestAnimationFrame)
@@ -69,7 +61,7 @@ function namedLinks(nodes, links) {
 const expectedNamedLinks = namedLinks(workflow.nodes, workflow.links)
 const actualNamedLinks = namedLinks(loaded.nodes, loaded.links)
 const result = {
-  workflowVariant: process.env.REPRO_GPU_VARIANT === '1' ? 'synthetic GPU sampler values in second attachment' : 'unmodified second attachment',
+  workflowVariant: 'unmodified 3m_SDE_GPU_Error.json attachment (2026-12-16)',
   frontendCommit: execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(),
   frontendVersion: JSON.parse(await readFile('/workspace/frontend/package.json', 'utf8')).version,
   backendVersion: stats.system.comfyui_version,
@@ -89,6 +81,14 @@ const result = {
   errors
 }
 await page.keyboard.press('Escape')
+await page.evaluate(() => {
+  for (const node of window.app.rootGraph.nodes) {
+    if (node.type !== 'KSampler') node.collapse()
+  }
+  window.app.canvas.ds.scale = 0.9
+  window.app.canvas.ds.offset = [-1150, 20]
+  window.app.canvas.draw(true, true)
+})
 await page.screenshot({ path: `${directory}/${label}.png`, fullPage: true })
 await writeFile(`${directory}/${label}.json`, JSON.stringify(result, null, 2))
 console.log(JSON.stringify(result, null, 2))

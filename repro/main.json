@@ -1,7 +1,7 @@
 {
-  "workflowVariant": "unmodified second attachment",
-  "frontendCommit": "d65c21807d4c5d5112d9896e037bdc8df40bc9ae",
-  "frontendVersion": "1.62.2",
+  "workflowVariant": "unmodified 3m_SDE_GPU_Error.json attachment (2026-12-16)",
+  "frontendCommit": "b50632924a634fffd65cca271978a39ed33cd414",
+  "frontendVersion": "1.62.3",
   "backendVersion": "0.48.0",
   "browser": "153.0.8010.12",
   "registeredSmzNodes": [
@@ -9,116 +9,26 @@
     "smZ Settings"
   ],
   "savedFrontendVersion": "1.61.21",
-  "savedLinks": 23,
-  "loadedLinks": 23,
-  "removedOrChangedLinks": [
-    [
-      "25",
-      "7",
-      0,
-      "6",
-      3,
-      "LATENT"
-    ],
-    [
-      "26",
-      "3",
-      0,
-      "6",
-      1,
-      "CONDITIONING"
-    ],
-    [
-      "27",
-      "4",
-      0,
-      "6",
-      2,
-      "CONDITIONING"
-    ],
-    [
-      "28",
-      "15",
-      0,
-      "17",
-      3,
-      "LATENT"
-    ],
-    [
-      "29",
-      "3",
-      0,
-      "17",
-      1,
-      "CONDITIONING"
-    ],
-    [
-      "30",
-      "4",
-      0,
-      "17",
-      2,
-      "CONDITIONING"
-    ]
-  ],
-  "addedOrChangedLinks": [
-    [
-      "25",
-      "7",
-      0,
-      "6",
-      8,
-      "LATENT"
-    ],
-    [
-      "26",
-      "3",
-      0,
-      "6",
-      6,
-      "CONDITIONING"
-    ],
-    [
-      "27",
-      "4",
-      0,
-      "6",
-      7,
-      "CONDITIONING"
-    ],
-    [
-      "28",
-      "15",
-      0,
-      "17",
-      8,
-      "LATENT"
-    ],
-    [
-      "29",
-      "3",
-      0,
-      "17",
-      6,
-      "CONDITIONING"
-    ],
-    [
-      "30",
-      "4",
-      0,
-      "17",
-      7,
-      "CONDITIONING"
-    ]
-  ],
+  "savedLinks": 19,
+  "loadedLinks": 19,
+  "removedOrChangedLinks": [],
+  "addedOrChangedLinks": [],
   "savedDisconnectedSamplerInputs": [
     {
       "id": 6,
-      "inputs": []
+      "inputs": [
+        "positive",
+        "negative",
+        "latent_image"
+      ]
     },
     {
       "id": 17,
-      "inputs": []
+      "inputs": [
+        "positive",
+        "negative",
+        "latent_image"
+      ]
     }
   ],
   "missingOrChangedNamedConnections": [],
@@ -127,42 +37,42 @@
     {
       "id": 6,
       "widgets_values": [
-        226184998,
+        726914944,
         "randomize",
-        25,
-        2,
-        "euler_ancestral_cfg_pp",
-        "kl_optimal",
+        30,
+        5,
+        "dpmpp_2m",
+        "karras",
         1
       ],
       "widgets_values_named": {
-        "seed": 226184998,
+        "seed": 726914944,
         "control_after_generate": "randomize",
-        "steps": 25,
-        "cfg": 2,
-        "sampler_name": "euler_ancestral_cfg_pp",
-        "scheduler": "kl_optimal",
+        "steps": 30,
+        "cfg": 5,
+        "sampler_name": "dpmpp_2m",
+        "scheduler": "karras",
         "denoise": 1
       }
     },
     {
       "id": 17,
       "widgets_values": [
-        226184998,
+        726914944,
         "randomize",
-        10,
-        4,
-        "euler_ancestral_cfg_pp",
-        "kl_optimal",
+        12,
+        5,
+        "dpmpp_2m",
+        "karras",
         0.4
       ],
       "widgets_values_named": {
-        "seed": 226184998,
+        "seed": 726914944,
         "control_after_generate": "randomize",
-        "steps": 10,
-        "cfg": 4,
-        "sampler_name": "euler_ancestral_cfg_pp",
-        "scheduler": "kl_optimal",
+        "steps": 12,
+        "cfg": 5,
+        "sampler_name": "dpmpp_2m",
+        "scheduler": "karras",
         "denoise": 0.4
       }
     }
@@ -230,7 +140,7 @@
           {
             "name": "MODEL",
             "links": [
-              22
+              18
             ]
           },
           {
@@ -247,7 +157,7 @@
         "widgets": [
           {
             "name": "ckpt_name",
-            "value": "naiXLVpred102d_custom"
+            "value": "prefectIllustriousXL_v60"
           }
         ],
         "missing": false
@@ -269,15 +179,14 @@
           {
             "name": "CLIP",
             "links": [
-              2,
-              3
+              19
             ]
           }
         ],
         "widgets": [
           {
             "name": "stop_at_clip_layer",
-            "value": -2
+            "value": -1
           }
         ],
         "missing": false
@@ -288,7 +197,7 @@
         "inputs": [
           {
             "name": "clip",
-            "link": 2
+            "link": 20
           },
           {
             "name": "mode",
@@ -322,10 +231,7 @@
         "outputs": [
           {
             "name": "CONDITIONING",
-            "links": [
-              26,
-              29
-            ]
+            "links": null
           }
         ],
         "widgets": [
@@ -335,7 +241,7 @@
           },
           {
             "name": "mode.text",
-            "value": "1girl, morgan le fay \\(fate\\), mature female, large breasts, (thick thighs:1.1), looking at viewer, naughty face, blush, cowboy shot, dynamic pose, dutch angle, general, masterpiece, best quality, absurdres, newest, ultra-detailed, very aesthetic,"
+            "value": "masterpiece, best quality, amazing quality,\n\n1girl, shiori novella, completely nude, \n\nsquatting, leaning back, navel, nipples, pussy, pole dancing, hand up, pussy juice, looking at viewer, smile, foreshortening, spread legs, solo, nightclub,  <Lora:pole-grinding:1>, crotch rub, pole grind, stripper pole, squatting, arm support, seductive smile, straight-on, shiny skin, groin, from below, blush, head tilt, dutch angle, motion lines, trembling, half-closed eyes, breath, moaning, sound effects,"
           },
           {
             "name": "parser",
@@ -343,7 +249,7 @@
           },
           {
             "name": "mean_normalization",
-            "value": false
+            "value": true
           },
           {
             "name": "multi_conditioning",
@@ -366,7 +272,7 @@
         "inputs": [
           {
             "name": "clip",
-            "link": 3
+            "link": 23
           },
           {
             "name": "mode",
@@ -400,10 +306,7 @@
         "outputs": [
           {
             "name": "CONDITIONING",
-            "links": [
-              27,
-              30
-            ]
+            "links": null
           }
         ],
         "widgets": [
@@ -413,7 +316,7 @@
           },
           {
             "name": "mode.text",
-            "value": "worst aesthetic, worst quality, blurry, old, early, low quality, lowres, loli, child, signature, username, logo, artistic error, bad anatomy, bad hands, mutated hands, extra digits, sketch,"
+            "value": "bad quality, worst quality, worst detail, sketch, censor, artist name, signature, watermark, patreon username, 3d, lips,"
           },
           {
             "name": "parser",
@@ -421,7 +324,7 @@
           },
           {
             "name": "mean_normalization",
-            "value": false
+            "value": true
           },
           {
             "name": "multi_conditioning",
@@ -444,7 +347,7 @@
         "inputs": [
           {
             "name": "*",
-            "link": 22
+            "link": 26
           },
           {
             "name": "ㅤ",
@@ -555,8 +458,8 @@
           {
             "name": "*",
             "links": [
-              23,
-              24
+              27,
+              28
             ]
           }
         ],
@@ -674,7 +577,7 @@
         "inputs": [
           {
             "name": "model",
-            "link": 23
+            "link": 27
           },
           {
             "name": "seed",
@@ -698,15 +601,15 @@
           },
           {
             "name": "positive",
-            "link": 26
+            "link": null
           },
           {
             "name": "negative",
-            "link": 27
+            "link": null
           },
           {
             "name": "latent_image",
-            "link": 25
+            "link": null
           },
           {
             "name": "denoise",
@@ -724,7 +627,7 @@
         "widgets": [
           {
             "name": "seed",
-            "value": 226184998
+            "value": 726914944
           },
           {
             "name": "control_after_generate",
@@ -732,19 +635,19 @@
           },
           {
             "name": "steps",
-            "value": 25
+            "value": 30
           },
           {
             "name": "cfg",
-            "value": 2
+            "value": 5
           },
           {
             "name": "sampler_name",
-            "value": "euler_ancestral_cfg_pp"
+            "value": "dpmpp_2m"
           },
           {
             "name": "scheduler",
-            "value": "kl_optimal"
+            "value": "karras"
           },
           {
             "name": "denoise",
@@ -773,19 +676,17 @@
         "outputs": [
           {
             "name": "LATENT",
-            "links": [
-              25
-            ]
+            "links": null
           }
         ],
         "widgets": [
           {
             "name": "width",
-            "value": 1024
+            "value": 1152
           },
           {
             "name": "height",
-            "value": 1024
+            "value": 896
           },
           {
             "name": "batch_size",
@@ -840,10 +741,10 @@
         "widgets": [
           {
             "name": "vae_name",
-            "value": "pixel_space"
+            "value": "SDXL\\sdxl_vae.safetensors"
           }
         ],
-        "missing": false
+        "missing": true
       },
       {
         "id": "10",
@@ -950,7 +851,7 @@
         "widgets": [
           {
             "name": "model_name",
-            "value": "4x_IllustrationJaNai_V1_ESRGAN_135k"
+            "value": "4x_NMKD-YandereNeoXL_200k"
           }
         ],
         "missing": false
@@ -1019,11 +920,11 @@
           },
           {
             "name": "width",
-            "value": 1280
+            "value": 1728
           },
           {
             "name": "height",
-            "value": 1280
+            "value": 1344
           },
           {
             "name": "crop",
@@ -1064,9 +965,7 @@
         "outputs": [
           {
             "name": "LATENT",
-            "links": [
-              28
-            ]
+            "links": null
           }
         ],
         "widgets": [
@@ -1113,7 +1012,7 @@
         "inputs": [
           {
             "name": "model",
-            "link": 24
+            "link": 28
           },
           {
             "name": "seed",
@@ -1137,15 +1036,15 @@
           },
           {
             "name": "positive",
-            "link": 29
+            "link": null
           },
           {
             "name": "negative",
-            "link": 30
+            "link": null
           },
           {
             "name": "latent_image",
-            "link": 28
+            "link": null
           },
           {
             "name": "denoise",
@@ -1163,7 +1062,7 @@
         "widgets": [
           {
             "name": "seed",
-            "value": 226184998
+            "value": 726914944
           },
           {
             "name": "control_after_generate",
@@ -1171,23 +1070,79 @@
           },
           {
             "name": "steps",
-            "value": 10
+            "value": 12
           },
           {
             "name": "cfg",
-            "value": 4
+            "value": 5
           },
           {
             "name": "sampler_name",
-            "value": "euler_ancestral_cfg_pp"
+            "value": "dpmpp_2m"
           },
           {
             "name": "scheduler",
-            "value": "kl_optimal"
+            "value": "karras"
           },
           {
             "name": "denoise",
             "value": 0.4
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "18",
+        "type": "LoraLoader",
+        "inputs": [
+          {
+            "name": "model",
+            "link": 18
+          },
+          {
+            "name": "clip",
+            "link": 19
+          },
+          {
+            "name": "lora_name",
+            "link": null
+          },
+          {
+            "name": "strength_model",
+            "link": null
+          },
+          {
+            "name": "strength_clip",
+            "link": null
+          }
+        ],
+        "outputs": [
+          {
+            "name": "MODEL",
+            "links": [
+              26
+            ]
+          },
+          {
+            "name": "CLIP",
+            "links": [
+              20,
+              23
+            ]
+          }
+        ],
+        "widgets": [
+          {
+            "name": "lora_name",
+            "value": "Request_DigitalDelights_stripper_pole_grinding"
+          },
+          {
+            "name": "strength_model",
+            "value": 1
+          },
+          {
+            "name": "strength_clip",
+            "value": 1
           }
         ],
         "missing": false
@@ -1291,92 +1246,60 @@
         "LATENT"
       ],
       [
-        22,
+        18,
         "1",
         0,
-        "5",
+        "18",
         0,
         "MODEL"
       ],
       [
-        23,
-        "5",
-        0,
-        "6",
-        0,
-        "MODEL"
-      ],
-      [
-        24,
-        "5",
-        0,
-        "17",
-        0,
-        "MODEL"
-      ],
-      [
-        2,
+        19,
         "2",
         0,
-        "3",
-        0,
-        "CLIP"
-      ],
-      [
-        3,
-        "2",
-        0,
-        "4",
-        0,
+        "18",
+        1,
         "CLIP"
       ],
       [
         26,
-        "3",
+        "18",
         0,
-        "6",
-        6,
-        "CONDITIONING"
+        "5",
+        0,
+        "MODEL"
       ],
       [
         27,
-        "4",
+        "5",
         0,
         "6",
-        7,
-        "CONDITIONING"
-      ],
-      [
-        25,
-        "7",
         0,
-        "6",
-        8,
-        "LATENT"
-      ],
-      [
-        29,
-        "3",
-        0,
-        "17",
-        6,
-        "CONDITIONING"
-      ],
-      [
-        30,
-        "4",
-        0,
-        "17",
-        7,
-        "CONDITIONING"
+        "MODEL"
       ],
       [
         28,
-        "15",
+        "5",
         0,
         "17",
-        8,
-        "LATENT"
+        0,
+        "MODEL"
+      ],
+      [
+        20,
+        "18",
+        1,
+        "3",
+        0,
+        "CLIP"
+      ],
+      [
+        23,
+        "18",
+        1,
+        "4",
+        0,
+        "CLIP"
       ]
     ]
   },
