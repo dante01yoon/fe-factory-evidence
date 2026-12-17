@@ -1,0 +1,129 @@
+$ vitest run src/scripts/pnginfo.test.ts
+
+ RUN  v5.0.5 /workspace/frontend
+
+ ❯ |frontend| src/scripts/pnginfo.test.ts (28 tests | 5 failed) 376ms
+   ❯ getWebpMetadata (13)
+     × reads workflow and prompt objects in ImageDes… 14ms
+     × reads object workflow beside an explicit prom… 5ms
+     × reads JSON strings inside the metadata object 4ms
+     × preserves an explicit workflow over object metadata 3ms
+     × preserves an explicit Workflow over object metadata 3ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |frontend| src/scripts/pnginfo.test.ts > getWebpMetadata > reads workflow and prompt objects in ImageDes…
+AssertionError: expected { Object ({"workflow") } to deeply equal { …(2) }
+
+- Expected
++ Received
+
+  {
+-   "prompt": "{\"1\":{\"class_type\":\"EmptyImage\",\"inputs\":{}}}",
+-   "workflow": "{\"nodes\":[{\"id\":1,\"pos\":[80,200]}]}",
++   "{\"workflow\"": "{\"nodes\":[{\"id\":1,\"pos\":[80,200]}]},\"prompt\":{\"1\":{\"class_type\":\"EmptyImage\",\"inputs\":{}}}}",
+  }
+
+ ❯ src/scripts/pnginfo.test.ts:210:41
+    208|     const file = wrapInWebp([exifChunk(entries)])
+    209|
+    210|     expect(await getWebpMetadata(file)).toEqual({
+       |                                         ^
+    211|       workflow: '{"nodes":[{"id":1,"pos":[80,200]}]}',
+    212|       prompt: '{"1":{"class_type":"EmptyImage","inputs":{}}}'
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  |frontend| src/scripts/pnginfo.test.ts > getWebpMetadata > reads object workflow beside an explicit prom…
+AssertionError: expected { …(2) } to deeply equal { …(2) }
+
+- Expected
++ Received
+
+  {
+    "prompt": "{\"1\":{\"class_type\":\"EmptyImage\",\"inputs\":{}}}",
+-   "workflow": "{\"nodes\":[{\"id\":1,\"pos\":[80,200]}]}",
++   "{\"workflow\"": "{\"nodes\":[{\"id\":1,\"pos\":[80,200]}]}}",
+  }
+
+ ❯ src/scripts/pnginfo.test.ts:210:41
+    208|     const file = wrapInWebp([exifChunk(entries)])
+    209|
+    210|     expect(await getWebpMetadata(file)).toEqual({
+       |                                         ^
+    211|       workflow: '{"nodes":[{"id":1,"pos":[80,200]}]}',
+    212|       prompt: '{"1":{"class_type":"EmptyImage","inputs":{}}}'
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  |frontend| src/scripts/pnginfo.test.ts > getWebpMetadata > reads JSON strings inside the metadata object
+AssertionError: expected { Object ({"workflow") } to deeply equal { …(2) }
+
+- Expected
++ Received
+
+  {
+-   "prompt": "{\"1\":{\"class_type\":\"EmptyImage\",\"inputs\":{}}}",
+-   "workflow": "{\"nodes\":[{\"id\":1,\"pos\":[80,200]}]}",
++   "{\"workflow\"": "\"{\\\"nodes\\\":[{\\\"id\\\":1,\\\"pos\\\":[80,200]}]}\",\"prompt\":\"{\\\"1\\\":{\\\"class_type\\\":\\\"EmptyImage\\\",\\\"inputs\\\":{}}}\"}",
+  }
+
+ ❯ src/scripts/pnginfo.test.ts:210:41
+    208|     const file = wrapInWebp([exifChunk(entries)])
+    209|
+    210|     expect(await getWebpMetadata(file)).toEqual({
+       |                                         ^
+    211|       workflow: '{"nodes":[{"id":1,"pos":[80,200]}]}',
+    212|       prompt: '{"1":{"class_type":"EmptyImage","inputs":{}}}'
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  |frontend| src/scripts/pnginfo.test.ts > getWebpMetadata > preserves an explicit workflow over object metadata
+AssertionError: expected { Object ({"workflow", workflow) } to deeply equal { workflow: '{"nodes":[{"id":2}]}' }
+
+- Expected
++ Received
+
+  {
+    "workflow": "{\"nodes\":[{\"id\":2}]}",
++   "{\"workflow\"": "{\"nodes\":[]}}",
+  }
+
+ ❯ src/scripts/pnginfo.test.ts:226:43
+    224|       ])
+    225|
+    226|       expect(await getWebpMetadata(file)).toEqual({
+       |                                           ^
+    227|         [key]: '{"nodes":[{"id":2}]}'
+    228|       })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+ FAIL  |frontend| src/scripts/pnginfo.test.ts > getWebpMetadata > preserves an explicit Workflow over object metadata
+AssertionError: expected { Object ({"workflow", Workflow) } to deeply equal { Workflow: '{"nodes":[{"id":2}]}' }
+
+- Expected
++ Received
+
+  {
+    "Workflow": "{\"nodes\":[{\"id\":2}]}",
++   "{\"workflow\"": "{\"nodes\":[]}}",
+  }
+
+ ❯ src/scripts/pnginfo.test.ts:226:43
+    224|       ])
+    225|
+    226|       expect(await getWebpMetadata(file)).toEqual({
+       |                                           ^
+    227|         [key]: '{"nodes":[{"id":2}]}'
+    228|       })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  5 failed | 23 passed (28)
+   Start at  01:14:18
+   Duration  6.78s (transform 46%, import 19%, setup 18%, environment 11%, tests 6%)
+
+[ELIFECYCLE] Command failed with exit code 1.
