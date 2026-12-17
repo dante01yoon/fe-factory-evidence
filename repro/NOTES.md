@@ -39,3 +39,9 @@ Fix: use the existing legacyComment reader for object-valued EXIF strings in the
 Tests: pnpm test:unit src/scripts/pnginfo.test.ts failed 5 new cases / passed 23 before the fix. pnpm test:unit src/scripts/pnginfo.test.ts src/scripts/metadata/parser.test.ts src/scripts/metadata/legacyComment.test.ts passed all 47 after it. Tests exercise the real getFromWebpFile export through getWebpMetadata.
 
 Related PR #25647 extracts WebP TIFF parsing into a shared reader for JPEG XL. Its new readExifText still splits at the first colon and does not handle these object metadata forms; it is not a fix targeting #25660. The two PRs overlap in webp.ts and may need normal conflict resolution if both proceed.
+
+## Build blocked at delivery gate
+
+Candidate commit 0a8c099cc9 passes the targeted tests and real-backend reproduction, normal commit hooks, and targeted lint/format checks. Normal pre-push failed Fallow complexity for src/scripts/metadata/webp.ts:51 (promise arrow): cyclomatic16, cognitive39, static CRAP71.3. The branch was not pushed to the frontend repository and no PR was created. Candidate patch is saved as candidate.diff. The open gap is to reduce the owning reader's nested parsing complexity while preserving both object forms and explicit legacy precedence, then rerun all checks and review the revised diff before publication.
+
+The first pre-push attempt also found untracked .repro scripts via knip. Temporarily staging that evidence outside the checkout allowed normal dependency analysis/knip/generated checks to proceed and exposed the actual source complexity failure. No hook or gate was bypassed. push-failure.log records the decisive normal pre-push output.

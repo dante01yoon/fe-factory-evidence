@@ -1,0 +1,82 @@
+
+✔ no dependency violations found (545 modules, 2681 dependencies cruised)
+
+$ knip --cache
+Scope: 33 of 34 workspace projects
+$ node scripts/check-pin.mjs && pnpm run generate && oxfmt --write src/generated && git diff --exit-code HEAD -- src/generated openapi.yaml openapi.yaml.sha256
+$ openapi-ts
+[90m@hey-api/openapi-ts v0.97.3[39m
+
+[90m[Job 1] [39m⏳ [36mGenerating from 1 input:[39m
+[90m[Job 1] [39m[36m  [1] [39m./openapi.yaml
+[90m[Job 1] [39m[32m✅ Done![39m Your output is in [96m./src/generated[39m [90m(3 files in 189ms)[39m
+Finished in 9ms on 3 files using 4 threads.
+$ fallow audit --changed-since ee54762e433154b0b5564852011cafd1aa1a6f53 --diff-file /workspace/.factory/tmp/tmp.UZ3xtrRMQm
+fallow: --diff-file precedes --changed-since for line-level filtering; --changed-since still scopes file discovery. Drop one of them to disable this combination.
+loaded config: /workspace/frontend/.fallowrc.jsonc
+   0.076990029s  WARN fallow: Glob 'apps/**' matched 20 directories with no package.json (e.g. apps/billing-web/e2e, apps/billing-web/e2e/fixtures, apps/billing-web/public, and 17 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+   0.077019189s  WARN fallow: Glob 'packages/**' matched 178 directories with no package.json (e.g. packages/account-core/dist-types, packages/account-core/dist-types/core, packages/account-core/dist-types/core/billing, and 175 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+   0.077022699s  WARN fallow: Glob 'tools/**' matched 23 directories with no package.json (e.g. tools/architecture/src, tools/ci-container, tools/ci/src, and 20 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+fallow: 221 workspace discovery diagnostics. Run `fallow workspaces`.
+fallow: 221 workspace discovery diagnostics. Run `fallow workspaces`.
+   3.216598727s  WARN fallow: Glob 'apps/**' matched 20 directories with no package.json (e.g. apps/billing-web/e2e, apps/billing-web/e2e/fixtures, apps/billing-web/public, and 17 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+   3.216720757s  WARN fallow: Glob 'packages/**' matched 143 directories with no package.json (e.g. packages/account-core/docs, packages/account-core/scripts, packages/account-core/src, and 140 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+   3.216752667s  WARN fallow: Glob 'tools/**' matched 23 directories with no package.json (e.g. tools/architecture/src, tools/ci-container, tools/ci/src, and 20 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+  17.291641840s  WARN Skipped 1 package.json entry point outside project root or containing parent directory traversal: node_modules/vue-tsc/bin/vue-tsc.js
+Comparing against baseline: /workspace/frontend/.fallow-baselines/dead-code.json
+Note: /workspace/frontend/.fallow-baselines/dead-code.json uses the old baseline key format. Run --save-baseline to rewrite it without line numbers.
+fallow: 221 workspace discovery diagnostics. Run `fallow workspaces`.
+fallow: 221 workspace discovery diagnostics. Run `fallow workspaces`.
+Comparing against duplication baseline: /workspace/frontend/.fallow-baselines/dupes.json
+fallow: 221 workspace discovery diagnostics. Run `fallow workspaces`.
+Comparing against health baseline: /workspace/frontend/.fallow-baselines/health.json
+
+Audit scope: 2 changed files vs ee54762e433154b0b5564852011cafd1aa1a6f53 (0a8c099cc9..HEAD)
+
+── Complexity ─────────────────────────────────────
+
+■ Metrics: 599 LOC · dead files 0.0% · dead exports 0.0% · avg cyclomatic 1.6 · p90 cyclomatic 2 · maintainability 89.4 (good)
+  Cyclomatic units: functions 57, module scopes 0, templates 0
+
+  Function size: 70% low · 19% medium · 5% high · 5% very high  (1-15 / 16-30 / 31-60 / >60 LOC)
+
+● Large functions (2)
+  src/scripts/pnginfo.test.ts
+    :104 describe("getWebpMetadata")  139 lines
+  src/scripts/metadata/webp.ts
+    :48 getFromWebpFile   65 lines
+  Functions exceeding 60 lines of code (very high risk)
+  https://fallow.tools/docs/explanations/health/#unit-size
+
+● High complexity functions (1)
+  No coverage file found, so CRAP scores are a static estimate. Pass `--coverage <coverage-final.json>` for measured scores, or raise `health.maxCrap`.
+  src/scripts/metadata/webp.ts
+    :51 <arrow> HIGH
+          16   cyclomatic   39 ! cognitive   60 lines
+          71.3 ! CRAP
+  Functions exceeding cyclomatic, cognitive, or CRAP thresholds; ! marks the
+  dimension that breached
+  https://fallow.tools/docs/explanations/health/#complexity-metrics
+
+
+CSS health
+  Styling health: 72 B (CSS quality, scored separately from the code health score)
+  Deductions: broken refs -15.0 · token erosion -10.0 · dead surface -3.0
+  45 stylesheets · 450 rules · 0.3% !important · 3 empty · max nesting 2
+  value sprawl: 140 distinct colors · 20 font sizes · 8 z-index values
+  value sprawl (cont.): 5 shadows · 18 radius values · 12 line-heights (candidates; tokenize repeated values via custom properties)
+  custom properties: 96 defined, 48 unreferenced in CSS, 42 undefined (candidates; may be set from JS)
+  @keyframes: 15 defined, 0 unreferenced
+  font sizes mix 3 units (9 px, 7 em, 3 rem; candidate, standardize unless intentional)
+✗ 1 above threshold · 57 analyzed (0.26s)
+
+── Styling ────────────────────────────────────────
+  311 styling candidates (run `fallow health --css` for detail)
+note: skipped 4040 files matching default duplicates ignores
+  (--explain-skipped for the list)
+note: hid 2 clone groups below minOccurrences
+  (lower duplicates.minOccurrences from 3 to see them)
+✗ complexity: 1 finding · 2 changed files (27.53s)
+[ELIFECYCLE] Command failed with exit code 1.
+husky - pre-push script failed (code 1)
+error: failed to push some refs to 'https://github.com/Comfy-Org/ComfyUI_frontend.git'

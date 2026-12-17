@@ -1,0 +1,120 @@
+diff --git a/src/scripts/metadata/webp.ts b/src/scripts/metadata/webp.ts
+index dcfe28bb72..e38c6ff4d3 100644
+--- a/src/scripts/metadata/webp.ts
++++ b/src/scripts/metadata/webp.ts
+@@ -1,3 +1,5 @@
++import { getFromLegacyComment } from './legacyComment'
++
+ function parseExifData(exifData: Uint8Array) {
+   const isLittleEndian = String.fromCharCode(...exifData.slice(0, 2)) === 'II'
+ 
+@@ -60,6 +62,7 @@ export function getFromWebpFile(file: File) {
+ 
+       let offset = 12
+       const txt_chunks: Record<string, string> = {}
++      const objectMetadata: Record<string, string> = {}
+       while (offset < webp.length) {
+         const chunk_length = dataView.getUint32(offset + 4, true)
+         const chunk_type = String.fromCharCode(
+@@ -81,6 +84,14 @@ export function getFromWebpFile(file: File) {
+           for (const key in data) {
+             const value = data[Number(key)]
+             if (typeof value === 'string') {
++              const metadata = getFromLegacyComment(value)
++              if (metadata.workflow || metadata.prompt) {
++                if (metadata.workflow)
++                  objectMetadata.workflow = JSON.stringify(metadata.workflow)
++                if (metadata.prompt)
++                  objectMetadata.prompt = JSON.stringify(metadata.prompt)
++                continue
++              }
+               const index = value.indexOf(':')
+               txt_chunks[value.slice(0, index)] = value.slice(index + 1)
+             }
+@@ -91,6 +102,10 @@ export function getFromWebpFile(file: File) {
+         offset += 8 + chunk_length + (chunk_length % 2)
+       }
+ 
++      for (const [key, value] of Object.entries(objectMetadata)) {
++        const legacyKey = key === 'workflow' ? 'Workflow' : 'Prompt'
++        if (!txt_chunks[key] && !txt_chunks[legacyKey]) txt_chunks[key] = value
++      }
+       return txt_chunks
+     })
+     .catch((): Record<string, string> => ({}))
+diff --git a/src/scripts/pnginfo.test.ts b/src/scripts/pnginfo.test.ts
+index 0810a59051..a023516496 100644
+--- a/src/scripts/pnginfo.test.ts
++++ b/src/scripts/pnginfo.test.ts
+@@ -164,6 +164,71 @@ describe('getWebpMetadata', () => {
+     })
+   })
+ 
++  it.for([
++    {
++      name: 'workflow and prompt objects in ImageDescription',
++      entries: [
++        {
++          tag: 0x010e,
++          value: JSON.stringify({
++            workflow: { nodes: [{ id: 1, pos: [80, 200] }] },
++            prompt: { '1': { class_type: 'EmptyImage', inputs: {} } }
++          })
++        }
++      ]
++    },
++    {
++      name: 'object workflow beside an explicit prompt (AusBoss v2.27)',
++      entries: [
++        {
++          tag: 0x010e,
++          value: JSON.stringify({
++            workflow: { nodes: [{ id: 1, pos: [80, 200] }] }
++          })
++        },
++        {
++          tag: 0x010f,
++          value: 'prompt:{"1":{"class_type":"EmptyImage","inputs":{}}}'
++        }
++      ]
++    },
++    {
++      name: 'JSON strings inside the metadata object',
++      entries: [
++        {
++          tag: 0x010e,
++          value: JSON.stringify({
++            workflow: '{"nodes":[{"id":1,"pos":[80,200]}]}',
++            prompt: '{"1":{"class_type":"EmptyImage","inputs":{}}}'
++          })
++        }
++      ]
++    }
++  ])('reads $name', async ({ entries }) => {
++    const file = wrapInWebp([exifChunk(entries)])
++
++    expect(await getWebpMetadata(file)).toEqual({
++      workflow: '{"nodes":[{"id":1,"pos":[80,200]}]}',
++      prompt: '{"1":{"class_type":"EmptyImage","inputs":{}}}'
++    })
++  })
++
++  it.for(['workflow', 'Workflow'])(
++    'preserves an explicit %s over object metadata',
++    async (key) => {
++      const file = wrapInWebp([
++        exifChunk([
++          { tag: 0x010e, value: '{"workflow":{"nodes":[]}}' },
++          { tag: 0x010f, value: `${key}:{"nodes":[{"id":2}]}` }
++        ])
++      ])
++
++      expect(await getWebpMetadata(file)).toEqual({
++        [key]: '{"nodes":[{"id":2}]}'
++      })
++    }
++  )
++
+   it('walks past odd-length preceding chunks (RIFF padding)', async () => {
+     const file = wrapInWebp([
+       { type: 'VP8 ', payload: new Uint8Array(3) },
