@@ -5,7 +5,7 @@ PR: https://github.com/Comfy-Org/ComfyUI_frontend/pull/25663
 
 Main: 557f47d1e865058e22a52065e538bfd0b4f8bfff (1.63.0).
 Original PR: 562fc65c09d0179031f3924c2d23ad6c4adaf3b7 (1.62.3).
-Revision: 7055a81c427779a1b5736b4ba63e218da9e2f84d; source patch saved as revision.diff.
+Revisions: 7055a81c427779a1b5736b4ba63e218da9e2f84d (failure isolation), 926b9a0b78e0f4924687bc8fa03abcae3832ae91 (direct field collection); source patch saved as revision.diff.
 Backend: ComfyUI 0.48.0, CPU, Linux. Chromium 153.0.8010.12; host Node 26.15.1.
 Pack: https://github.com/ausboss/ComfyUI-AusBoss at d16aec5be40c2bc0dce2a5d3a19d9c260a32df11, verified in ComfyUI-Manager's public custom-node list and installed only into the backend container with the factory helper. Import succeeded and AUSBOSS_NODES_SaveImage appeared in object_info. No model execution.
 
@@ -28,7 +28,8 @@ These regenerate fixtures from workflow.json. prepare.ts is the historical graph
 
 followup-main.json: PNG and legacy WebP retain [80,200] / [580,350], groups=1. Mixed-tag WebP becomes [100,130] / [470,130], groups=0. Object-only WebP becomes one LoadImage at [0,0], groups=0.
 followup-pr.json: all six restore the saved positions and one group.
-followup-fixed.json: final revised source also restores all six.
+followup-fixed.json: failure-isolation revision restores all six.
+followup-final.json: final collection simplification restores all six.
 Screenshots are the mixed-tag case in each corresponding build.
 
 Inputs are generated fixtures, not the author's original file or 3,724-image corpus. No physical drag, older browsers, model execution or MOSS-image pack was exercised. Mixed tags mirror historical AusBoss v2.27; the current pack is used to register the node, not to generate images.
@@ -46,3 +47,7 @@ pnpm test:unit src/scripts/pnginfo.test.ts src/scripts/metadata/parser.test.ts s
 Revised source: 53 passes (revision-green.log).
 
 Existing broad export validation for workflow objects belongs to workflowExtractionUtil.ts; the raw metadata reader does not certify editor workflow validity.
+
+## Delivery checks
+
+The first push saw untracked .repro scripts as unused source files. They are moved outside the checkout only during the push and restored afterwards, without changing Knip or hooks. The next push caught cognitive complexity 16 / CRAP31.6; direct Object.assign of parsed fields removes the entries-to-loop copying. The final Fallow audit passes, final-green.log records 53 passes, and normal hooks pass. No checks were bypassed. Two fix commits after the original reach the playbook revision limit.

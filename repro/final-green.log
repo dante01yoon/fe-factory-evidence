@@ -1,0 +1,10 @@
+$ vitest run src/scripts/pnginfo.test.ts src/scripts/metadata/parser.test.ts src/scripts/metadata/legacyComment.test.ts
+
+ RUN  v5.0.5 /workspace/frontend
+
+
+ Test Files  3 passed (3)
+      Tests  53 passed (53)
+   Start at  14:23:08
+   Duration  4.27s (setup 46%, environment 22%, import 15%, transform 10%, tests 7%, worker 1%)
+

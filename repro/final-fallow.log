@@ -1,0 +1,31 @@
+$ fallow audit --changed-since 01b62edbdb2e23cc98f2273ff6b8b76b0c8f24d1 --diff-file /workspace/reports/fallow.diff
+fallow: --diff-file precedes --changed-since for line-level filtering; --changed-since still scopes file discovery. Drop one of them to disable this combination.
+loaded config: /workspace/frontend/.fallowrc.jsonc
+   0.115688122s  WARN fallow: Glob 'apps/**' matched 20 directories with no package.json (e.g. apps/billing-web/e2e, apps/billing-web/e2e/fixtures, apps/billing-web/public, and 17 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+   0.115727281s  WARN fallow: Glob 'packages/**' matched 178 directories with no package.json (e.g. packages/account-core/dist-types, packages/account-core/dist-types/core, packages/account-core/dist-types/core/billing, and 175 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+   0.115733581s  WARN fallow: Glob 'tools/**' matched 23 directories with no package.json (e.g. tools/architecture/src, tools/ci-container, tools/ci/src, and 20 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+fallow: 221 workspace discovery diagnostics. Run `fallow workspaces`.
+fallow: 221 workspace discovery diagnostics. Run `fallow workspaces`.
+   0.845167484s  WARN fallow: Glob 'apps/**' matched 20 directories with no package.json (e.g. apps/billing-web/e2e, apps/billing-web/e2e/fixtures, apps/billing-web/public, and 17 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+   0.845212862s  WARN fallow: Glob 'packages/**' matched 143 directories with no package.json (e.g. packages/account-core/docs, packages/account-core/scripts, packages/account-core/src, and 140 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+   0.845223880s  WARN fallow: Glob 'tools/**' matched 23 directories with no package.json (e.g. tools/architecture/src, tools/ci-container, tools/ci/src, and 20 more). Add a package.json, narrow the pattern, or add them to ignorePatterns.
+   1.190634228s  WARN fallow: skipped 1 hidden directory that contains source files (.repro). Hidden directories are not traversed, so a file, export or dependency used only there can be reported as unused: add '!.repro/**' to ignorePatterns to analyze it, or add it to entry, ignoreExports or ignoreDependencies, or add '.repro/**' to ignorePatterns to silence this. fallow --root .repro analyzes it on its own and does not fix this run.
+  22.863301919s  WARN Skipped 1 package.json entry point outside project root or containing parent directory traversal: node_modules/vue-tsc/bin/vue-tsc.js
+Comparing against baseline: /workspace/frontend/.fallow-baselines/dead-code.json
+Note: /workspace/frontend/.fallow-baselines/dead-code.json uses the old baseline key format. Run --save-baseline to rewrite it without line numbers.
+fallow: 221 workspace discovery diagnostics. Run `fallow workspaces`.
+fallow: 221 workspace discovery diagnostics. Run `fallow workspaces`.
+Comparing against duplication baseline: /workspace/frontend/.fallow-baselines/dupes.json
+fallow: 221 workspace discovery diagnostics. Run `fallow workspaces`.
+Comparing against health baseline: /workspace/frontend/.fallow-baselines/health.json
+
+Audit scope: 31 changed files vs 01b62edbdb2e23cc98f2273ff6b8b76b0c8f24d1 (7055a81c42..HEAD)
+■ Metrics: dead code 0 · complexity 0 · duplication 0
+
+── Styling ────────────────────────────────────────
+  311 styling candidates (run `fallow health --css` for detail)
+note: skipped 4044 files matching default duplicates ignores
+  (--explain-skipped for the list)
+note: hid 2 clone groups below minOccurrences
+  (lower duplicates.minOccurrences from 3 to see them)
+✓ No issues in 31 changed files (49.82s)

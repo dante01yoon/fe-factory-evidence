@@ -1,5 +1,5 @@
 diff --git a/src/scripts/metadata/webp.ts b/src/scripts/metadata/webp.ts
-index 63bb0e7b48..07aba54793 100644
+index 63bb0e7b48..2595a9d9f9 100644
 --- a/src/scripts/metadata/webp.ts
 +++ b/src/scripts/metadata/webp.ts
 @@ -47,12 +47,12 @@ function parseExifData(exifData: Uint8Array) {
@@ -10,10 +10,12 @@ index 63bb0e7b48..07aba54793 100644
 +  const embedded: ReturnType<typeof getFromLegacyComment> = {}
    for (const value of Object.values(data)) {
      if (typeof value !== 'string') continue
-     const fields = Object.entries(getFromLegacyComment(value))
-     if (fields.length) {
+-    const fields = Object.entries(getFromLegacyComment(value))
+-    if (fields.length) {
 -      for (const [key, field] of fields) embedded[key] = JSON.stringify(field)
-+      for (const [key, field] of fields) embedded[key] = field
++    const fields = getFromLegacyComment(value)
++    if (Object.keys(fields).length) {
++      Object.assign(embedded, fields)
        continue
      }
      const index = value.indexOf(':')
