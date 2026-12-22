@@ -1,0 +1,10 @@
+$ vitest run src/lib/litegraph/src/subgraph/SubgraphConversion.test.ts
+
+ RUN  v5.0.5 /workspace/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  48 passed (48)
+   Start at  14:27:18
+   Duration  8.42s (transform 43%, tests 17%, setup 16%, import 12%, environment 12%)
+

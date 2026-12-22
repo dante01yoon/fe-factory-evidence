@@ -1,0 +1,37 @@
+Set TEST_COMFYUI_DIR in .env to prevent user data (settings, workflows, etc.) from being overwritten
+
+Running 1 test using 1 worker
+
+(node:5461) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[1/1] [chromium] › browser_tests/tests/subgraph/subgraphUnpackPromotedValues.spec.ts:6:1 › unpacking preserves a promoted plain input and boolean widget values
+  1) [chromium] › browser_tests/tests/subgraph/subgraphUnpackPromotedValues.spec.ts:6:1 › unpacking preserves a promoted plain input and boolean widget values 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+    -   "onFalse": "change the background of <image 1> to red",
+    +   "onFalse": undefined,
+        "thinking": false,
+        "useDefaultTemplate": true,
+      }
+
+      31 |     }
+      32 |   })
+    > 33 |   expect(values).toEqual({
+         |                  ^
+      34 |     onFalse: 'change the background of <image 1> to red',
+      35 |     thinking: false,
+      36 |     useDefaultTemplate: true,
+        at /workspace/frontend/browser_tests/tests/subgraph/subgraphUnpackPromotedValues.spec.ts:33:18
+
+    Error Context: test-results/tests-subgraph-subgraphUnp-c5b1e-t-and-boolean-widget-values-chromium/error-context.md
+
+
+  1 failed
+    [chromium] › browser_tests/tests/subgraph/subgraphUnpackPromotedValues.spec.ts:6:1 › unpacking preserves a promoted plain input and boolean widget values 

@@ -1,0 +1,46 @@
+{
+  "main": {
+    "commit": "557f47d1e865058e22a52065e538bfd0b4f8bfff",
+    "frontend": "1.63.0",
+    "backend": "0.48.0",
+    "browser": "153.0.8010.12",
+    "before": {
+      "switchNode": "459:484",
+      "generateNode": "459:500",
+      "hasOnFalse": true,
+      "onFalse": "change the background of <image 1> to red",
+      "thinking": false,
+      "useDefaultTemplate": true
+    },
+    "after": {
+      "switchNode": "514",
+      "generateNode": "516",
+      "hasOnFalse": false,
+      "onFalse": null,
+      "thinking": true,
+      "useDefaultTemplate": false
+    }
+  },
+  "candidate": {
+    "commit": "557f47d1e865058e22a52065e538bfd0b4f8bfff",
+    "frontend": "1.63.0",
+    "backend": "0.48.0",
+    "browser": "153.0.8010.12",
+    "before": {
+      "switchNode": "459:484",
+      "generateNode": "459:500",
+      "hasOnFalse": true,
+      "onFalse": "change the background of <image 1> to red",
+      "thinking": false,
+      "useDefaultTemplate": true
+    },
+    "after": {
+      "switchNode": "514",
+      "generateNode": "516",
+      "hasOnFalse": false,
+      "onFalse": null,
+      "thinking": false,
+      "useDefaultTemplate": true
+    }
+  }
+}
