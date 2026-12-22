@@ -1,0 +1,12 @@
+{
+  "browser": "153.0.8010.12",
+  "dimensions": {
+    "label": "unet_name",
+    "width": 8,
+    "textWidth": 63,
+    "padding": 8
+  },
+  "tooltip": [
+    "unet_name long_test_diffusion_model_filename_for_hidden_label.safetensors"
+  ]
+}
