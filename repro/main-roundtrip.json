@@ -1,0 +1,47 @@
+{
+  "frontendCommit": "1fe4cba629457d0f241c8d3120a12a108f786d52",
+  "backendVersion": "0.48.0",
+  "browser": "153.0.8010.12",
+  "roundtrips": [
+    {
+      "selected": "dpmpp_3m_sde",
+      "loaded": [
+        {
+          "id": "6",
+          "value": "dpmpp_3m_sde"
+        },
+        {
+          "id": "17",
+          "value": "dpmpp_3m_sde"
+        }
+      ]
+    },
+    {
+      "selected": "dpmpp_3m_sde_gpu",
+      "loaded": [
+        {
+          "id": "6",
+          "value": "dpmpp_3m_sde_gpu"
+        },
+        {
+          "id": "17",
+          "value": "dpmpp_3m_sde_gpu"
+        }
+      ]
+    },
+    {
+      "selected": "dpmpp_2m_sde_gpu",
+      "loaded": [
+        {
+          "id": "6",
+          "value": "dpmpp_2m_sde_gpu"
+        },
+        {
+          "id": "17",
+          "value": "dpmpp_2m_sde_gpu"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

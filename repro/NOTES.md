@@ -1,50 +1,44 @@
-# Issue 25014 follow-up — 2026-12-16
+# Issue 25014 follow-up, 2026-12-22
 
-Tested frontend main b50632924a634fffd65cca271978a39ed33cd414 (1.62.3), real
-ComfyUI 0.48.0 CPU multi-user, Chromium 153.0.8010.12, Debian 13 Linux,
-1440x1000. No generation or model download.
+Verdict: needs-info. No root cause or source line established.
+Main tested: 1fe4cba629457d0f241c8d3120a12a108f786d52 (1.63.0).
+Backend: ComfyUI 0.48.0, CPU, multi-user. Chromium 153.0.8010.12,
+Debian 13 Linux, 1440x1000. No model download or generation.
 
-Input: original, unmodified public author attachment in the 2026-12-16 reply:
+Input: unmodified 3m_SDE_GPU_Error.json from the author's 2026-12-16 comment,
 https://github.com/user-attachments/files/36464729/3m_SDE_GPU_Error.json
-Saved frontendVersion 1.61.21, core node versions 0.49.0, smZNodes 1.3.1.
-Both positional widgets_values and widgets_values_named save dpmpp_2m in
-KSampler nodes 6 and 17. The attachment contains no intended sde_gpu value.
+The 2026-12-17 answer identifies dpmpp_3m_sde, distinct from the earlier
+sde_gpu variants, but pastes an API prompt containing literal Array(2)
+placeholders. It is not valid JSON, contains no saved UI widgets/positions,
+and cannot be loaded as supplied. Do not treat it as an original pre-failure save.
 
-Installations (repositories verified in ComfyUI-Manager custom-node-list.json):
+Verified public repositories in ComfyUI-Manager custom-node-list.json:
 - shiimizu/ComfyUI_smZNodes fa16c4dca9068706966728376e5d3ecad92f7a91
 - rgthree/rgthree-comfy bc48c6aaeca87bedbc14245d89f9bc6be37a630e
 - pythongosssss/ComfyUI-Custom-Scripts 609f3afaa74b2f88ef9ce8d939626065e3247469
-All installed only through /workspace/.install-custom-node.sh. smZ initially
-failed for missing lark, but registered both smZ types after subsequent backend
-startup and its import-time dependency setup. No install.py invoked manually.
-Final docker logs show smZ and rgthree loaded. Custom-Scripts failed to write
-pysssss.json (PermissionError). Setup's ComfyUI_devtools is present. Other 17
-packs in the original report were not installed. This run addresses the new
-sampler attachment only, not the previously investigated CSS symptoms.
+Installed only through /workspace/.install-custom-node.sh into backend container.
+smZ initially failed for missing lark, then loaded after subsequent startup.
+Both smZ node types were in /object_info; rgthree loaded. Custom-Scripts failed
+with PermissionError writing pysssss.json. Other 17 reported packs absent.
+Setup ComfyUI_devtools and core websocket-image helper were present.
 
-Rerun:
+Rerun from /workspace/frontend after the above pack installations:
 . /workspace/.swarmhost-env
-cd /workspace/frontend
 node_modules/.bin/tsx .repro/issue-25014/repro.ts
+node_modules/.bin/tsx .repro/issue-25014/roundtrip.ts
 
-main.json: 18 nodes; 19 saved links, 19 loaded links; 0 missing/changed named
-connections and 0 new/changed named connections; 0 page errors. Nodes 6 and 17
-load sampler_name=dpmpp_2m unchanged. Raw slot indices may change as widgets
-are restored; comparison uses named endpoints. Screenshot collapses all nodes
-except the samplers after measurements, then pans for readability. Input data
-is unmodified. Missing model warnings are expected; execution was not tested.
+main.json: 18 nodes, 19 saved/loaded links, 0 changed named connections,
+0 page errors, both saved and loaded samplers dpmpp_2m.
+main-roundtrip.json: independently select dpmpp_3m_sde, dpmpp_3m_sde_gpu,
+and dpmpp_2m_sde_gpu on both samplers in the earlier attachment, serialize
+and reload through app.loadGraphData. All 6 values retained. These are synthetic
+probes, not the author's missing original save or real OS selection recording.
+Screenshots main.png and main-roundtrip.png collapse other nodes after measuring.
+No frontend code diff. Earlier merged #25315 fixes dialog centering only.
+No open PR located for this sampler substitution after searches for issue number,
+sampler reset, and sampler_name. No not-reproducible/already-fixed claim.
 
-Verdict: needs-info. The new attachment answers our request for a workflow,
-but it already saves the replacement value. No sampler substitution or root
-cause/source line is established. Need either an original pre-failure save
-with the intended sde_gpu value or a recording of selecting it, saving, and
-reopening, with the exact affected frontend version visible.
-No old-release assertion; no not-reproducible or not-frontend verdict.
-
-Unmatched: Windows/Edge, Mint/Firefox/ROCm, core 0.49.0, other 17 packs,
-Custom-Scripts failed import, models and generation. PR 25315 is merged and
-addresses dialog centering only. No open PR found targeting sampler substitution
-through searches for 25014, sampler sde, sampler_name; open widget PRs found
-are listed in the full triage report. No frontend source diff or build verdict.
-Screenshot inspected: local app only; no tokens, email or personal data.
-Script, workflow and measured output inspected for credentials/personal data.
+Unmatched: Mint/Firefox/ROCm, Windows/Edge, core 0.49.0, other packs, models,
+generation, and Custom-Scripts failed import. Need original valid workflow before
+substitution or recording that locates when it changes. Screenshots, scripts,
+measurements and workflow checked for tokens/email/personal data before upload.
