@@ -1,6 +1,6 @@
 # Issue 25753
 
-Main: 87bab92f497 (use `git rev-parse origin/main` for full hash), frontend 1.63.0. Backend ComfyUI 0.48.0 CPU/multi-user. Chromium 153.0.8010.12 on Debian 13 Linux. No third-party packs installed; setup's ComfyUI_devtools and core websocket helper present.
+Main: 87bab92f49fe3be8373fc8ed4be9f4f303835964, frontend 1.63.0. Backend ComfyUI 0.48.0 CPU/multi-user. Chromium 153.0.8010.12 on Debian 13 Linux. No third-party packs installed; setup's ComfyUI_devtools and core websocket helper present.
 
 Run from `/workspace/frontend` after copying this directory to `.repro/issue-25753/`:
 
@@ -16,3 +16,5 @@ The two workflow files are the author's public T0_Seed.json and T1_Reroute.json.
 Root cause: `src/extensions/core/widgetValuePropagation.ts:54` resolves only immediate targets; native Reroute has no value widget. The candidate follows Reroute output links before applying existing widget assignments and callbacks. Regression test drives real Primitive and Reroute registrations and deferred restoration with one and two reroutes.
 
 No workflow schema or new field; existing widget values and serializers carry the corrected destination seed. The PR documents persistence precedent and compatibility. `25753-red.log` and `25753-green.log` record regression results.
+
+Candidate frontend commit: 0ef53615f2 (factory/issue-25753-primitive-reroute-seed). Final table test cases use it.for for three reported seed values at one/two Reroutes; 57 tests pass across widgetInputs and widgetValuePropagation suites. Repository commit hooks (oxfmt, oxlint, ESLint, server-facts lint and typecheck:app) pass. The obsolete conditional-test-logic baseline entry was removed by the hook.

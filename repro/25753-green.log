@@ -4,7 +4,7 @@ $ vitest run src/extensions/core/widgetInputs.test.ts src/extensions/core/widget
 
 
  Test Files  2 passed (2)
-      Tests  53 passed (53)
-   Start at  19:47:11
-   Duration  4.53s (tests 27%, import 24%, setup 22%, transform 15%, environment 12%)
+      Tests  57 passed (57)
+   Start at  19:49:40
+   Duration  5.22s (tests 29%, import 25%, setup 18%, transform 16%, environment 10%)
 

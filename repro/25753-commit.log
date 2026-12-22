@@ -1,0 +1,23 @@
+⋯ Backing up original state…
+✔ Done backing up original state (9848b64374)!
+⋯ Running tasks for staged files…
+    * — 2 files
+      ⋯ pnpm exec oxfmt --write --no-error-on-unmatched-pattern "src/extensions/core/widgetInputs.test.ts" "src/extensions/core/widgetValuePropagation.ts"
+      ⋯ pnpm exec oxlint --type-aware --no-error-on-unmatched-pattern --fix "src/extensions/core/widgetInputs.test.ts" "src/extensions/core/widgetValuePropagation.ts"
+      ⋯ pnpm exec eslint --cache --concurrency auto --fix --no-warn-ignored --rule 'better-tailwindcss/enforce-canonical-classes: off' --report-unused-disable-directives-severity off "src/extensions/core/widgetValuePropagation.ts"
+      ⋯ pnpm lint:server-facts --staged
+      ⋯ pnpm typecheck:app
+
+✔ pnpm exec oxfmt --write --no-error-on-unmatched-pattern "src/extensions/core/widgetInputs.test.ts" "src/extensions/core/widgetValuePropagation.ts"
+✔ pnpm exec oxlint --type-aware --no-error-on-unmatched-pattern --fix "src/extensions/core/widgetInputs.test.ts" "src/extensions/core/widgetValuePropagation.ts"
+✔ pnpm exec eslint --cache --concurrency auto --fix --no-warn-ignored --rule 'better-tailwindcss/enforce-canonical-classes: off' --report-unused-disable-directives-severity off "src/extensions/core/widgetValuePropagation.ts"
+✔ pnpm lint:server-facts --staged
+✔ pnpm typecheck:app
+
+✔ Done running tasks for staged files!
+⋯ Staging changes from tasks…
+✔ Done staging changes from tasks!
+⋯ Cleaning up temporary files…
+✔ Done cleaning up temporary files!
+[factory/issue-25753-primitive-reroute-seed 0ef53615f2] fix: propagate primitive values through reroute nodes
+ 3 files changed, 58 insertions(+), 24 deletions(-)
