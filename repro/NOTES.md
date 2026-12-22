@@ -1,0 +1,18 @@
+# Issue 25753
+
+Main: 87bab92f497 (use `git rev-parse origin/main` for full hash), frontend 1.63.0. Backend ComfyUI 0.48.0 CPU/multi-user. Chromium 153.0.8010.12 on Debian 13 Linux. No third-party packs installed; setup's ComfyUI_devtools and core websocket helper present.
+
+Run from `/workspace/frontend` after copying this directory to `.repro/issue-25753/`:
+
+```
+. /workspace/.swarmhost-env
+node_modules/.bin/tsx .repro/issue-25753/repro.ts
+```
+
+The two workflow files are the author's public T0_Seed.json and T1_Reroute.json. No model was downloaded and no sampling was executed; the script checks the actual output of app.graphToPrompt, which is used to build the backend request. Windows Portable, Edge 159, ComfyUI 0.49.2, Python 3.13 and GPU execution were not exercised. The stale browser-generated prompt seed reproduces independently of those differences.
+
+`measured-main.json`: direct seeds 999999,1234567,7654321; rerouted seeds all 222222 despite matching displayed source values. `measured-fixed.json`: both paths track all three values.
+
+Root cause: `src/extensions/core/widgetValuePropagation.ts:54` resolves only immediate targets; native Reroute has no value widget. The candidate follows Reroute output links before applying existing widget assignments and callbacks. Regression test drives real Primitive and Reroute registrations and deferred restoration with one and two reroutes.
+
+No workflow schema or new field; existing widget values and serializers carry the corrected destination seed. The PR documents persistence precedent and compatibility. `25753-red.log` and `25753-green.log` record regression results.

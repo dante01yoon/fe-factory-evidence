@@ -1,0 +1,119 @@
+{
+  "browser": "153.0.8010.12",
+  "system": {
+    "system": {
+      "os": "linux",
+      "ram_total": 16779522048,
+      "ram_free": 14124007424,
+      "comfyui_version": "0.48.0",
+      "required_frontend_version": "1.61.13",
+      "installed_templates_version": "0.11.130",
+      "required_templates_version": "0.11.130",
+      "comfy_package_versions": [
+        {
+          "name": "comfyui-frontend-package",
+          "installed": "1.61.13",
+          "required": "1.61.13"
+        },
+        {
+          "name": "comfyui-workflow-templates",
+          "installed": "0.11.130",
+          "required": "0.11.130"
+        },
+        {
+          "name": "comfyui-embedded-docs",
+          "installed": "0.5.19",
+          "required": "0.5.19"
+        },
+        {
+          "name": "comfy-aimdo",
+          "installed": "0.6.2",
+          "required": "0.6.2"
+        },
+        {
+          "name": "comfy-kitchen",
+          "installed": "0.2.43",
+          "required": "0.2.43"
+        }
+      ],
+      "python_version": "3.12.3 (main, Jul 15 2026, 23:46:41) [GCC 13.3.0]",
+      "pytorch_version": "2.14.1+cpu",
+      "embedded_python": false,
+      "deploy_environment": "local-git",
+      "argv": [
+        "main.py",
+        "--cpu",
+        "--multi-user",
+        "--listen",
+        "0.0.0.0",
+        "--front-end-root",
+        "/frontend"
+      ]
+    },
+    "devices": [
+      {
+        "name": "cpu",
+        "type": "cpu",
+        "index": null,
+        "vram_total": 16779522048,
+        "vram_free": 14124007424,
+        "torch_vram_total": 16779522048,
+        "torch_vram_free": 14124007424
+      }
+    ]
+  },
+  "results": [
+    {
+      "file": "T0_Seed.json",
+      "measurements": [
+        {
+          "value": 999999,
+          "displayed": 999999,
+          "primitiveWidgetCount": 2,
+          "samplerWidget": 999999,
+          "promptSeed": 999999
+        },
+        {
+          "value": 1234567,
+          "displayed": 1234567,
+          "primitiveWidgetCount": 2,
+          "samplerWidget": 1234567,
+          "promptSeed": 1234567
+        },
+        {
+          "value": 7654321,
+          "displayed": 7654321,
+          "primitiveWidgetCount": 2,
+          "samplerWidget": 7654321,
+          "promptSeed": 7654321
+        }
+      ]
+    },
+    {
+      "file": "T1_Reroute.json",
+      "measurements": [
+        {
+          "value": 999999,
+          "displayed": 999999,
+          "primitiveWidgetCount": 2,
+          "samplerWidget": 222222,
+          "promptSeed": 222222
+        },
+        {
+          "value": 1234567,
+          "displayed": 1234567,
+          "primitiveWidgetCount": 2,
+          "samplerWidget": 222222,
+          "promptSeed": 222222
+        },
+        {
+          "value": 7654321,
+          "displayed": 7654321,
+          "primitiveWidgetCount": 2,
+          "samplerWidget": 222222,
+          "promptSeed": 222222
+        }
+      ]
+    }
+  ]
+}

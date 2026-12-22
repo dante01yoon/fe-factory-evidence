@@ -1,0 +1,461 @@
+{
+  "id": "7e9b42f8-cd3d-4d9c-88e2-0b5f96f9f868",
+  "revision": 0,
+  "last_node_id": 80,
+  "last_link_id": 93,
+  "nodes": [
+    {
+      "id": 72,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        -428.5464084201386,
+        457.22222222222223
+      ],
+      "size": [
+        273.4576171875,
+        98
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            93
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            89,
+            90
+          ]
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            85
+          ]
+        }
+      ],
+      "widgets_values": [
+        "WAI-Nsfw-Illustrious-17.safetensors"
+      ],
+      "widgets_values_named": {
+        "ckpt_name": "WAI-Nsfw-Illustrious-17.safetensors"
+      }
+    },
+    {
+      "id": 73,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -110.0887912326387,
+        457.2222222222222
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 89
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            92
+          ]
+        }
+      ],
+      "widgets_values": [
+        "low quality, blurry, bad anatomy,\ndeformed face, extra fingers"
+      ],
+      "widgets_values_named": {
+        "text": "low quality, blurry, bad anatomy,\ndeformed face, extra fingers"
+      }
+    },
+    {
+      "id": 74,
+      "type": "EmptyLatentImage",
+      "pos": [
+        -110.0887912326387,
+        732.2222222222222
+      ],
+      "size": [
+        270,
+        106
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            84
+          ]
+        }
+      ],
+      "widgets_values": [
+        512,
+        512,
+        1
+      ],
+      "widgets_values_named": {
+        "width": 512,
+        "height": 512,
+        "batch_size": 1
+      }
+    },
+    {
+      "id": 75,
+      "type": "KSampler",
+      "pos": [
+        334.91120876736136,
+        457.22222222222223
+      ],
+      "size": [
+        270,
+        262
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 93
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 88
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 91
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 92
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 84
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            86
+          ]
+        }
+      ],
+      "widgets_values": [
+        888888,
+        "randomize",
+        8,
+        5,
+        "euler",
+        "normal",
+        1
+      ],
+      "widgets_values_named": {
+        "seed": 888888,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 5,
+        "sampler_name": "euler",
+        "scheduler": "normal",
+        "denoise": 1
+      }
+    },
+    {
+      "id": 76,
+      "type": "VAEDecode",
+      "pos": [
+        649.9112087673614,
+        457.22222222222223
+      ],
+      "size": [
+        140,
+        46
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 86
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 85
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "type": "SaveImage",
+      "pos": [
+        834.9112087673615,
+        457.22222222222223
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 87
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "Reroute测试/T0直连基线"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "Reroute测试/T0直连基线"
+      }
+    },
+    {
+      "id": 79,
+      "type": "PrimitiveNode",
+      "pos": [
+        -428.5464084201387,
+        182.22222222222223
+      ],
+      "size": [
+        210,
+        82
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Run widget replace on values": false
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "links": [
+            88
+          ]
+        }
+      ],
+      "widgets_values": [
+        888888,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "value": 888888,
+        "control_after_generate": "fixed"
+      }
+    },
+    {
+      "id": 80,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -110.0887912326387,
+        182.22222222222223
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 90
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            91
+          ]
+        }
+      ],
+      "widgets_values": [
+        "1girl, adult woman, portrait,\nanime illustration, detailed face,\nbeautiful eyes, high quality"
+      ],
+      "widgets_values_named": {
+        "text": "1girl, adult woman, portrait,\nanime illustration, detailed face,\nbeautiful eyes, high quality"
+      }
+    }
+  ],
+  "links": [
+    [
+      84,
+      74,
+      0,
+      75,
+      4,
+      "LATENT"
+    ],
+    [
+      85,
+      72,
+      2,
+      76,
+      1,
+      "VAE"
+    ],
+    [
+      86,
+      75,
+      0,
+      76,
+      0,
+      "LATENT"
+    ],
+    [
+      87,
+      76,
+      0,
+      78,
+      0,
+      "IMAGE"
+    ],
+    [
+      88,
+      79,
+      0,
+      75,
+      1,
+      "INT"
+    ],
+    [
+      89,
+      72,
+      1,
+      73,
+      0,
+      "CLIP"
+    ],
+    [
+      90,
+      72,
+      1,
+      80,
+      0,
+      "CLIP"
+    ],
+    [
+      91,
+      80,
+      0,
+      75,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      92,
+      73,
+      0,
+      75,
+      3,
+      "CONDITIONING"
+    ],
+    [
+      93,
+      72,
+      0,
+      75,
+      0,
+      "MODEL"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.9,
+      "offset": [
+        560.4444444444445,
+        33.33333333333333
+      ]
+    },
+    "frontendVersion": "1.62.3"
+  },
+  "version": 0.4
+}

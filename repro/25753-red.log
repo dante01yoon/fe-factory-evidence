@@ -1,0 +1,44 @@
+$ vitest run src/extensions/core/widgetInputs.test.ts -t 'restores and propagates its value through'
+
+ RUN  v5.0.5 /workspace/frontend
+
+stderr | src/extensions/core/widgetInputs.test.ts > PrimitiveNode > restores and propagates its value through 1 reroutes
+Unable to find widget "value" on node [1]
+
+stderr | src/extensions/core/widgetInputs.test.ts > PrimitiveNode > restores and propagates its value through 2 reroutes
+Unable to find widget "value" on node [1]
+
+ ❯ |frontend| src/extensions/core/widgetInputs.test.ts (50 tests | 2 failed | 48 skipped) 106ms
+   ❯ PrimitiveNode (26)
+     × restores and propagates its value through 1 reroutes 78ms
+     × restores and propagates its value through 2 reroutes 25ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |frontend| src/extensions/core/widgetInputs.test.ts > PrimitiveNode > restores and propagates its value through 1 reroutes
+ FAIL  |frontend| src/extensions/core/widgetInputs.test.ts > PrimitiveNode > restores and propagates its value through 2 reroutes
+AssertionError: expected 111 to be 999999 // Object.is equality
+
+- Expected
++ Received
+
+- 999999
++ 111
+
+ ❯ src/extensions/core/widgetInputs.test.ts:523:42
+    521|         primitive.widgets![0].value = value
+    522|         primitive.applyToGraph()
+    523|         expect(target.widgets![0].value).toBe(value)
+       |                                          ^
+    524|       }
+    525|     },
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 48 skipped (50)
+   Start at  19:46:50
+   Duration  3.61s (import 40%, transform 29%, setup 18%, environment 9%, tests 3%)
+
+[ELIFECYCLE] Command failed with exit code 1.
