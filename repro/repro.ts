@@ -1,61 +1,59 @@
-import { chromium, expect } from '@playwright/test'
-import { writeFile } from 'node:fs/promises'
-import { execFileSync } from 'node:child_process'
+import { chromium } from '@playwright/test'
+import { mkdir, writeFile } from 'node:fs/promises'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 
-const directory = '/workspace/frontend/.repro/issue-25839'
-const label = process.env.REPRO_LABEL ?? 'main'
+const output = join(dirname(fileURLToPath(import.meta.url)), process.env.REPRO_BUILD ?? 'main')
+await mkdir(output, { recursive: true })
 const browser = await chromium.launch({ headless: true })
 const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } })
-page.setDefaultTimeout(15000)
+await page.addInitScript('globalThis.__name = (value) => value')
 const errors: string[] = []
-const uploads: { url: string; status: number; body: string }[] = []
 page.on('pageerror', error => errors.push(error.message))
-page.on('response', async response => {
-  if (response.url().includes('/upload/image')) uploads.push({ url: response.url(), status: response.status(), body: await response.text() })
-})
-const users = (await (await page.request.get('http://localhost:8188/api/users')).json()).users
-let userId = Object.entries(users).find(([, name]) => name === 'factory-25839')?.[0]
-if (!userId) userId = await (await page.request.post('http://localhost:8188/api/users', { data: { username: 'factory-25839' } })).json()
-await page.request.post('http://localhost:8188/api/devtools/set_settings', { data: { 'Comfy.userId': userId, 'Comfy.TutorialCompleted': true, 'Comfy.OnboardingCoachmarks.Seen': ['appMode', 'firstRun'], 'Comfy.VersionCompatibility.DisableWarnings': true } })
+const users = await (await page.request.get('http://localhost:8188/api/users')).json()
+let userId = Object.entries(users.users ?? {}).find(([, name]) => name === 'factory-app-upload')?.[0]
+if (!userId) userId = await (await page.request.post('http://localhost:8188/api/users', { data: { username: 'factory-app-upload' } })).json()
 await page.goto('http://localhost:8188/api/users')
-await page.evaluate(id => { localStorage.clear(); localStorage.setItem('Comfy.userId', String(id)) }, userId)
+await page.evaluate(id => localStorage.setItem('Comfy.userId', id), userId)
 await page.goto('http://localhost:8188/')
-await page.waitForFunction(() => window.app?.canvas && window.LiteGraph, { timeout: 60000 })
+await page.waitForFunction(() => window.app?.canvas && window.LiteGraph?.registered_node_types.LoadImage)
 await page.evaluate(async () => {
   const app = window.app
-  app.graph.clear()
-  const node = window.LiteGraph.createNode('LoadImage')
-  app.graph.add(node)
-  const output = window.LiteGraph.createNode('PreviewImage')
-  app.graph.add(output)
-  node.connect(0, output, 0)
-  const data = app.graph.serialize()
-  data.extra.linearData = { inputs: [[String(node.id), 'image']], outputs: [String(output.id)] }
-  data.extra.linearMode = true
-  await app.loadGraphData(data)
+  await app.loadGraphData({ version: 0.4, nodes: [], links: [], groups: [], config: {}, extra: {}, last_node_id: 0, last_link_id: 0 })
+  const node = window.LiteGraph.createNode('LoadImage')!
+  app.rootGraph.add(node)
+  node.pos = [100, 200]
+  node.widgets!.find(widget => widget.name === 'image')!.value = ''
+  const save = window.LiteGraph.createNode('SaveImage')!
+  app.rootGraph.add(save)
+  node.connect(0, save, 0)
+  const workflow = app.rootGraph.serialize()
+  workflow.extra = { ...workflow.extra, linearData: { inputs: [[String(node.id), 'image']], outputs: [String(save.id)] }, linearMode: true }
+  await app.loadGraphData(workflow)
 })
-await expect(page.getByTestId('linear-widgets')).toBeVisible({ timeout: 30000 })
-await page.keyboard.press('Escape')
-await page.screenshot({ path: `${directory}/${label}-before.png`, fullPage: true })
-console.log('CONTROLS', await page.getByTestId('linear-widgets').innerText())
-const before = await page.evaluate(() => window.app.graph.nodes.find(n => n.type === 'LoadImage')?.widgets?.map(w => ({ name: w.name, value: w.value })))
-const file = { name: `triage-25839-${label}.png`, mimeType: 'image/png', buffer: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=', 'base64') }
-if (process.env.REPRO_TRIGGER === 'upload') {
-  await page.getByTestId('linear-widgets').getByLabel('Upload', { exact: true }).setInputFiles(file)
+const skip = page.getByRole('button', { name: 'Skip', exact: true })
+if (await skip.waitFor({ state: 'visible', timeout: 3000 }).then(() => true).catch(() => false)) await skip.click()
+await page.getByText('image', { exact: true }).first().waitFor()
+await page.screenshot({ path: join(output, 'initial.png') })
+const uploads: object[] = []
+page.on('response', async response => {
+  if (response.url().includes('/upload/image')) uploads.push({ status: response.status(), body: await response.json() })
+})
+const chooserPromise = page.waitForEvent('filechooser')
+if (await page.getByLabel('Upload', { exact: true }).count()) {
+  await page.getByLabel('Upload', { exact: true }).evaluate((input: HTMLInputElement) => input.click())
 } else {
-  const chooserPromise = page.waitForEvent('filechooser')
-  await page.getByTestId('drop-zone-indicator').click()
-  await (await chooserPromise).setFiles(file)
+  await page.getByText('Click to browse or drag an image', { exact: true }).click()
 }
-let updated = false
-try {
-  await expect.poll(async () => page.evaluate(() => window.app.graph.nodes.find(n => n.type === 'LoadImage')?.widgets?.find(w => w.name === 'image')?.value), { timeout: 10000 }).toContain(`triage-25839-${label}`)
-  updated = true
-} catch {}
-const after = await page.evaluate(() => window.app.graph.nodes.find(n => n.type === 'LoadImage')?.widgets?.map(w => ({ name: w.name, value: w.value })))
-const preview = await page.getByTestId('drop-zone-indicator').locator('img').evaluateAll(images => images.map(image => ({ src: image.getAttribute('src'), complete: image.complete, naturalWidth: image.naturalWidth })))
-await page.screenshot({ path: `${directory}/${label}-after.png`, fullPage: true })
-const result = { trigger: process.env.REPRO_TRIGGER ?? 'preview', commit: execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(), backend: (await (await page.request.get('http://localhost:8188/system_stats')).json()).system.comfyui_version, browser: browser.version(), before, after, uploads, preview, updated, errors }
-await writeFile(`${directory}/${label}.json`, JSON.stringify(result, null, 2))
+const chooser = await chooserPromise
+await chooser.setFiles({ name: 'factory-app-upload.png', mimeType: 'image/png', buffer: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAAeElEQVR4nO3PQQkAMAzAwIqdpumtiD2OQSACLjPn/p0XNKAFDWhBA1rQgBY0oAUNaEEDWtCAFjSgBQ1oQQNa0IAWNKAFDWhBA1rQgBY0oAUNaEEDWtCAFjSgBQ1oQQNa0IAWNKAFDWhBA1rQgBY0oAUNaEEDWvDWAudAoOKSjLUFAAAAAElFTkSuQmCC', 'base64') })
+await page.waitForFunction(() => window.app.rootGraph.nodes.find(node => node.type === 'LoadImage')?.widgets?.find(widget => widget.name === 'image')?.value?.toString().includes('factory-app-upload'), { timeout: 10000 }).catch(() => undefined)
+await page.screenshot({ path: join(output, 'selected.png') })
+const state = await page.evaluate(() => {
+  const node = window.app.rootGraph.nodes.find(node => node.type === 'LoadImage')!
+  return { value: node.widgets?.find(widget => widget.name === 'image')?.value, images: Array.from(document.images).map(image => ({ src: image.getAttribute('src'), complete: image.complete, naturalWidth: image.naturalWidth })) }
+})
+const result = { browser: browser.version(), uploads, errors, state, text: await page.locator('body').innerText() }
 console.log(JSON.stringify(result, null, 2))
+await writeFile(join(output, 'measurements.json'), JSON.stringify(result, null, 2))
 await browser.close()

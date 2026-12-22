@@ -1,0 +1,25 @@
+{
+  "browser": "153.0.8010.12",
+  "uploads": [
+    {
+      "status": 200,
+      "body": {
+        "name": "factory-app-upload.png",
+        "subfolder": "",
+        "type": "input"
+      }
+    }
+  ],
+  "errors": [],
+  "state": {
+    "value": "factory-app-upload.png",
+    "images": [
+      {
+        "src": "/api/view?filename=factory-app-upload.png&subfolder=&type=input",
+        "complete": true,
+        "naturalWidth": 64
+      }
+    ]
+  },
+  "text": "Unsaved Workflow\nUnsaved Workflow (2)\nUnsaved Workflow (3)\nApp Mode\n\nA simplified view that hides the node graph so you can focus on creating.\n\nYour outputs appear at the bottom, your controls are on the right. Everything else stays out of the way.\n\nShare your workflow as a simple tool anyone can use. Export it from the tab menu and when others open it, they'll see App Mode. No node graph knowledge needed.\n\nClick Run to get started.\n\nGraph\nApp\nBuild an app\nUnsaved Workflow (3)\nimage\nfactory-app-upload.png\nNumber of runs\nRun"
+}
