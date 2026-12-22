@@ -51,3 +51,11 @@ Existing broad export validation for workflow objects belongs to workflowExtract
 ## Delivery checks
 
 The first push saw untracked .repro scripts as unused source files. They are moved outside the checkout only during the push and restored afterwards, without changing Knip or hooks. The next push caught cognitive complexity 16 / CRAP31.6; direct Object.assign of parsed fields removes the entries-to-loop copying. The final Fallow audit passes, final-green.log records 53 passes, and normal hooks pass. No checks were bypassed. Two fix commits after the original reach the playbook revision limit.
+
+## Final disposition: build-blocked
+
+The PR/body's second review returned revise: local stringify failures currently omit a workflow field silently, so the caller may fall back to an API prompt and lose layout without a distinguishable or reported degraded outcome. Required gap: make conversion failure observable, report once at the owning boundary without metadata contents, and cover caller behavior. The composer ADR deliberately suppresses missing-workflow warnings, while canvas import has different ownership; this needs consumer-aware handling.
+
+Review and two-revision budgets are exhausted. No frontend commits were pushed, no PR title/body was edited, and no review thread reply/resolution or issue comment was posted. The published PR remains at562fc65c09. Existing review thread remains unresolved for a maintainer. Do not interpret successful measurements as approval to deliver this candidate.
+
+candidate.diff is the full candidate against origin/main557f47d1e865058e22a52065e538bfd0b4f8bfff. followup.diff contains both local follow-up commits relative to the published PR head562fc65c09. These preserve the work outside the ephemeral workspace. Independent final review: reviewer-delivery-25663.md.

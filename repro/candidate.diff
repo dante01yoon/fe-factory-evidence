@@ -1,5 +1,5 @@
 diff --git a/src/scripts/metadata/webp.ts b/src/scripts/metadata/webp.ts
-index dcfe28bb72..63bb0e7b48 100644
+index dcfe28bb72..2595a9d9f9 100644
 --- a/src/scripts/metadata/webp.ts
 +++ b/src/scripts/metadata/webp.ts
 @@ -1,3 +1,5 @@
@@ -8,18 +8,18 @@ index dcfe28bb72..63bb0e7b48 100644
  function parseExifData(exifData: Uint8Array) {
    const isLittleEndian = String.fromCharCode(...exifData.slice(0, 2)) === 'II'
  
-@@ -43,6 +45,26 @@ function parseExifData(exifData: Uint8Array) {
+@@ -43,6 +45,31 @@ function parseExifData(exifData: Uint8Array) {
    return ifdData
  }
  
 +function readExifMetadata(data: Record<number, string | undefined>) {
 +  const explicit: Record<string, string> = {}
-+  const embedded: Record<string, string> = {}
++  const embedded: ReturnType<typeof getFromLegacyComment> = {}
 +  for (const value of Object.values(data)) {
 +    if (typeof value !== 'string') continue
-+    const fields = Object.entries(getFromLegacyComment(value))
-+    if (fields.length) {
-+      for (const [key, field] of fields) embedded[key] = JSON.stringify(field)
++    const fields = getFromLegacyComment(value)
++    if (Object.keys(fields).length) {
++      Object.assign(embedded, fields)
 +      continue
 +    }
 +    const index = value.indexOf(':')
@@ -27,7 +27,12 @@ index dcfe28bb72..63bb0e7b48 100644
 +  }
 +  for (const [key, value] of Object.entries(embedded)) {
 +    const legacyKey = key === 'workflow' ? 'Workflow' : 'Prompt'
-+    if (!explicit[key] && !explicit[legacyKey]) explicit[key] = value
++    if (explicit[key] || explicit[legacyKey]) continue
++    try {
++      explicit[key] = JSON.stringify(value)
++    } catch {
++      continue
++    }
 +  }
 +  return explicit
 +}
@@ -35,7 +40,7 @@ index dcfe28bb72..63bb0e7b48 100644
  export function getFromWebpFile(file: File) {
    return file
      .arrayBuffer()
-@@ -59,7 +81,6 @@ export function getFromWebpFile(file: File) {
+@@ -59,7 +86,6 @@ export function getFromWebpFile(file: File) {
        }
  
        let offset = 12
@@ -43,7 +48,7 @@ index dcfe28bb72..63bb0e7b48 100644
        while (offset < webp.length) {
          const chunk_length = dataView.getUint32(offset + 4, true)
          const chunk_type = String.fromCharCode(
-@@ -78,20 +99,13 @@ export function getFromWebpFile(file: File) {
+@@ -78,20 +104,13 @@ export function getFromWebpFile(file: File) {
            const data = parseExifData(
              webp.slice(exifOffset, exifOffset + exifLength)
            )
@@ -67,10 +72,10 @@ index dcfe28bb72..63bb0e7b48 100644
      .catch((): Record<string, string> => ({}))
  }
 diff --git a/src/scripts/pnginfo.test.ts b/src/scripts/pnginfo.test.ts
-index 0810a59051..a023516496 100644
+index 0810a59051..5ddb91773e 100644
 --- a/src/scripts/pnginfo.test.ts
 +++ b/src/scripts/pnginfo.test.ts
-@@ -164,6 +164,71 @@ describe('getWebpMetadata', () => {
+@@ -164,6 +164,107 @@ describe('getWebpMetadata', () => {
      })
    })
  
@@ -135,6 +140,42 @@ index 0810a59051..a023516496 100644
 +
 +      expect(await getWebpMetadata(file)).toEqual({
 +        [key]: '{"nodes":[{"id":2}]}'
++      })
++    }
++  )
++
++  it.for([
++    { field: 'workflow', sibling: 'prompt', explicitKey: 'workflow' },
++    { field: 'workflow', sibling: 'prompt', explicitKey: 'Workflow' },
++    { field: 'workflow', sibling: 'prompt', explicitKey: undefined },
++    { field: 'prompt', sibling: 'workflow', explicitKey: 'prompt' },
++    { field: 'prompt', sibling: 'workflow', explicitKey: 'Prompt' },
++    { field: 'prompt', sibling: 'workflow', explicitKey: undefined }
++  ])(
++    'preserves usable fields when embedded $field cannot serialize (explicit: $explicitKey)',
++    async ({ field, sibling, explicitKey }) => {
++      const nested = '['.repeat(10000) + '0' + ']'.repeat(10000)
++      const entries = [
++        {
++          tag: 0x010e,
++          value: `{"${field}":{"nested":${nested}},"${sibling}":{"usable":true}}`
++        }
++      ]
++      if (explicitKey) {
++        entries.push({ tag: 0x010f, value: `${explicitKey}:{"explicit":true}` })
++      }
++      const file = wrapInWebp([exifChunk(entries)])
++      const stringify = JSON.stringify
++      vi.spyOn(JSON, 'stringify').mockImplementation((value: unknown) => {
++        if (typeof value === 'object' && value !== null && 'nested' in value) {
++          throw new RangeError('Maximum call stack size exceeded')
++        }
++        return stringify(value)
++      })
++
++      expect(await getWebpMetadata(file)).toEqual({
++        [sibling]: '{"usable":true}',
++        ...(explicitKey ? { [explicitKey]: '{"explicit":true}' } : {})
 +      })
 +    }
 +  )
