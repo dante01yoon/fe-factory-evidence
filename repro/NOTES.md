@@ -18,3 +18,9 @@ Root cause: `src/extensions/core/widgetValuePropagation.ts:54` resolves only imm
 No workflow schema or new field; existing widget values and serializers carry the corrected destination seed. The PR documents persistence precedent and compatibility. `25753-red.log` and `25753-green.log` record regression results.
 
 Candidate frontend commit: 0ef53615f2 (factory/issue-25753-primitive-reroute-seed). Final table test cases use it.for for three reported seed values at one/two Reroutes; 57 tests pass across widgetInputs and widgetValuePropagation suites. Repository commit hooks (oxfmt, oxlint, ESLint, server-facts lint and typecheck:app) pass. The obsolete conditional-test-logic baseline entry was removed by the hook.
+
+## Related PR verification
+
+The human comment https://github.com/Comfy-Org/ComfyUI_frontend/issues/25753#issuecomment-7866828678 proposed open PR #12201 as a potential fix. Built its head 80f7228558cd5ce3e78b9d3830d8e9c2043bf373 (frontend 1.62.3), after pnpm install --frozen-lockfile, and reran the same script on the same backend. Direct prompt seeds follow 999999/1234567/7654321; all routed prompt seeds remain 222222. See measured-pr-12201.json and 2026-12-22/pr-12201.png. That PR resolves widgetless forceInput targets, while KSampler has a seed widget; the candidate preserves ordinary direct-link widget propagation for this case.
+
+Returned to the candidate branch on current origin/main (rebase reports up to date), rebuilt normally with factory-start, and reran the script: measured-fixed-final.json confirms both paths follow all three values. Final unit suites pass57 tests; standalone oxlint exit0, ESLint and oxfmt pass. The original commit hooks passed including typecheck:app. Tracked working tree is clean. The exact red test command is `pnpm test:unit src/extensions/core/widgetInputs.test.ts -t 'propagates .* through'`: six failures without the production fix.
