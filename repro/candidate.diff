@@ -1,0 +1,150 @@
+diff --git a/oxlint-suppressions.json b/oxlint-suppressions.json
+index deaa6660fe..640f45ca72 100644
+--- a/oxlint-suppressions.json
++++ b/oxlint-suppressions.json
+@@ -1882,11 +1882,6 @@
+       "count": 2
+     }
+   },
+-  "src/extensions/core/widgetInputs.test.ts": {
+-    "comfy/no-conditional-test-logic": {
+-      "count": 1
+-    }
+-  },
+   "src/extensions/core/widgetInputs.ts": {
+     "comfy/no-positional-boolean-params": {
+       "count": 2
+diff --git a/src/extensions/core/widgetInputs.test.ts b/src/extensions/core/widgetInputs.test.ts
+index ad1b741b77..9a9c01b126 100644
+--- a/src/extensions/core/widgetInputs.test.ts
++++ b/src/extensions/core/widgetInputs.test.ts
+@@ -440,7 +440,7 @@ describe('PrimitiveNode', () => {
+     },
+   )
+ 
+-  it('restores its serialized value through the reroute lifecycle', async () => {
++  async function createReroutedPrimitive(count: number) {
+     await widgetInputsExtension.registerCustomNodes?.(app)
+     localStorage.setItem('Comfy.RerouteNode.DefaultVisibility', 'true')
+     await rerouteNodeExtension.registerCustomNodes?.(app)
+@@ -451,9 +451,13 @@ describe('PrimitiveNode', () => {
+     })
+ 
+     const graph = new LGraph()
+-    const reroute = LiteGraph.createNode('Reroute')
+-    assert.exists(reroute, 'Reroute was not registered')
+-    graph.add(reroute)
++    const reroutes = Array.from({ length: count }, () => {
++      const reroute = LiteGraph.createNode('Reroute')
++      assert.exists(reroute, 'Reroute was not registered')
++      graph.add(reroute)
++      return reroute
++    })
++    const reroute = reroutes[0]
+     const target = new LGraphNode('Target')
+     graph.add(target)
+     target.addInput('seed', 'INT')
+@@ -481,16 +485,18 @@ describe('PrimitiveNode', () => {
+         0,
+       ),
+     )
+-    graph._addLink(
+-      new LLink(
+-        toLinkId(2),
+-        'INT',
+-        serializeNodeId(reroute.id),
+-        0,
+-        serializeNodeId(target.id),
+-        0,
+-      ),
+-    )
++    for (const [index, current] of reroutes.entries()) {
++      graph._addLink(
++        new LLink(
++          toLinkId(index + 2),
++          'INT',
++          serializeNodeId(current.id),
++          0,
++          serializeNodeId(reroutes[index + 1]?.id ?? target.id),
++          0,
++        ),
++      )
++    }
+     primitive.configure(
+       fromPartial({
+         widgets_values: [222],
+@@ -500,13 +506,29 @@ describe('PrimitiveNode', () => {
+     vi.mocked(app).configuringGraph = false
+ 
+     for (const node of graph.nodes) node.onAfterGraphConfigured?.()
+-    expect(primitive.widgets).toBeUndefined()
+ 
+-    expect(frameCallbacks).toHaveLength(1)
+-    frameCallbacks.shift()!(0)
++    for (const callback of frameCallbacks) callback(0)
+ 
+-    expect(primitive.widgets?.[0].value).toBe(222)
+-  })
++    return { primitive, target }
++  }
++
++  it.for([
++    { count: 1, value: 999999 },
++    { count: 1, value: 1234567 },
++    { count: 1, value: 7654321 },
++    { count: 2, value: 999999 },
++    { count: 2, value: 1234567 },
++    { count: 2, value: 7654321 },
++  ])(
++    'propagates $value through $count reroutes after restoring',
++    async ({ count, value }) => {
++      const { primitive, target } = await createReroutedPrimitive(count)
++      expect(primitive.widgets?.[0].value).toBe(222)
++      primitive.widgets![0].value = value
++      primitive.applyToGraph()
++      expect(target.widgets![0].value).toBe(value)
++    },
++  )
+ 
+   it('drops restoration when the store reports an unresolvable link', () => {
+     const { graph, primitive, target } = intFixture()
+diff --git a/src/extensions/core/widgetValuePropagation.ts b/src/extensions/core/widgetValuePropagation.ts
+index 06f2d3bed0..80fe696a5d 100644
+--- a/src/extensions/core/widgetValuePropagation.ts
++++ b/src/extensions/core/widgetValuePropagation.ts
+@@ -1,4 +1,5 @@
+ import type { CanvasPointerEvent } from '@comfyorg/graph-model/events'
++import { FrontendOnlyNodeType } from '@comfyorg/graph-model/frontendOnlyNodes'
+ import { graphScopeOf } from '@comfyorg/graph-model/graphScopeId'
+ import type { NodeId } from '@comfyorg/graph-model/nodeId'
+ import type { WidgetValue } from '@comfyorg/graph-model/widgetValue'
+@@ -50,6 +51,7 @@ export function applyFirstWidgetValueToGraph(
+     })),
+   ]
+ 
++  const visitedReroutes = new Set<NodeId>()
+   for (const endpoint of endpoints) {
+     const targetNode = graph.getNodeById(endpoint.targetNodeId)
+     const input = targetNode?.inputs[endpoint.targetSlot]
+@@ -58,6 +60,21 @@ export function applyFirstWidgetValueToGraph(
+       continue
+     }
+ 
++    if (targetNode.type === FrontendOnlyNodeType.Reroute) {
++      if (visitedReroutes.has(targetNode.id)) continue
++      visitedReroutes.add(targetNode.id)
++      endpoints.push(
++        ...[
++          ...useLinkStore().getOutputSlotLinks(
++            graphScopeOf(graph),
++            targetNode.id,
++            0,
++          ),
++        ].map(({ targetNodeId, targetSlot }) => ({ targetNodeId, targetSlot })),
++      )
++      continue
++    }
++
+     const widgetName = input.widget?.name
+     if (!widgetName) {
+       console.warn('Invalid widget or widget name', input.widget)
