@@ -1,0 +1,36 @@
+$ vitest run src/stores/executionStore.workflowOwnership.test.ts
+
+ RUN  v5.0.5 /workspace/frontend
+
+ ❯ |frontend| src/stores/executionStore.workflowOwnership.test.ts (28 tests | 1 failed) 1765ms
+   ❯ executionStore workflow ownership (28)
+     × does not attribute another client job to a locally unique copied graph 18ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |frontend| src/stores/executionStore.workflowOwnership.test.ts > executionStore workflow ownership > does not attribute another client job to a locally unique copied graph
+AssertionError: expected true to be false // Object.is equality
+
+- Expected
++ Received
+
+- false
++ true
+
+ ❯ src/stores/executionStore.workflowOwnership.test.ts:370:7
+    368|         'unique-graph-id',
+    369|       ),
+    370|     ).toBe(false)
+       |       ^
+    371|   })
+    372|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 27 passed (28)
+   Start at  16:15:05
+   Duration  5.62s (tests 33%, transform 26%, import 22%, setup 12%, environment 6%)
+
+[ELIFECYCLE] Command failed with exit code 1.

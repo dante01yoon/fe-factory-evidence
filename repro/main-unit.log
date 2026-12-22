@@ -1,0 +1,39 @@
+$ vitest run src/stores/executionStore.workflowOwnership.test.ts
+
+ RUN  v5.0.5 /workspace/frontend
+
+stderr | src/stores/executionStore.workflowOwnership.test.ts > executionStore workflow ownership > shows a backend requeue on the tab that queued its original job
+ComfyApp graph accessed before initialization
+
+ ❯ |frontend| src/stores/executionStore.workflowOwnership.test.ts (28 tests | 1 failed) 4917ms
+   ❯ executionStore workflow ownership (28)
+     × shows a backend requeue on the tab that queued its original job 64ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |frontend| src/stores/executionStore.workflowOwnership.test.ts > executionStore workflow ownership > shows a backend requeue on the tab that queued its original job
+AssertionError: expected null to be '1' // Object.is equality
+
+- Expected:
+"1"
+
++ Received:
+null
+
+ ❯ src/stores/executionStore.workflowOwnership.test.ts:358:35
+    356|     })
+    357|     await new Promise<void>((resolve) => requestAnimationFrame(() => r…
+    358|     expect(store.executingNodeId).toBe('1')
+       |                                   ^
+    359|   })
+    360|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 27 passed (28)
+   Start at  16:14:32
+   Duration  16.32s (transform 37%, tests 31%, import 16%, setup 9%, environment 7%)
+
+[ELIFECYCLE] Command failed with exit code 1.

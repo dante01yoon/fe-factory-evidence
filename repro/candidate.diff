@@ -1,0 +1,18 @@
+diff --git a/src/stores/executionStore.ts b/src/stores/executionStore.ts
+index 48dd436924..f906807125 100644
+--- a/src/stores/executionStore.ts
++++ b/src/stores/executionStore.ts
+@@ -728,8 +728,12 @@ export const useExecutionStore = defineStore('execution', () => {
+     activeWorkflow: ComfyWorkflow,
+     workflowId: string | undefined,
+   ): boolean | undefined {
+-    if (!predatesLoad(jobId)) return
+     const activeGraphId = routableWorkflowId(serializedGraphId(activeWorkflow))
++    const matches = workflowStore.openWorkflows.filter(
++      (workflow) =>
++        routableWorkflowId(serializedGraphId(workflow)) === activeGraphId,
++    ).length
++    if (!predatesLoad(jobId) && !(activeGraphId && matches === 1)) return
+     const frameWorkflowId =
+       routableWorkflowId(workflowId) ?? jobIdToStampedWorkflowId.get(jobId)
+     if (!frameWorkflowId || !activeGraphId) return

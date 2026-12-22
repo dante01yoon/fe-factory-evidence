@@ -1,47 +1,55 @@
 diff --git a/src/stores/executionStore.workflowOwnership.test.ts b/src/stores/executionStore.workflowOwnership.test.ts
-index bd43f8cf44..41188f2423 100644
+index 5d2256bb70..a213bf8a8f 100644
 --- a/src/stores/executionStore.workflowOwnership.test.ts
 +++ b/src/stores/executionStore.workflowOwnership.test.ts
-@@ -80,6 +80,42 @@ describe('executionStore workflow ownership', () => {
-     apiEvents.dispatchEvent(new CustomEvent(event, { detail }))
-   }
+@@ -326,6 +326,50 @@ describe('executionStore workflow ownership', () => {
+     })
+   })
  
-+  it('shows progress for a backend requeue of the visible workflow', async () => {
-+    useWorkflowStore().activeWorkflow = uniqueWorkflow
++  it('shows a backend requeue on the tab that queued its original job', async () => {
 +    openTabs(uniqueWorkflow)
++    useWorkflowStore().activeWorkflow = uniqueWorkflow
 +    store.recordJobIdsAtLoad([])
 +    queueJobFrom('first-pass', uniqueWorkflow)
 +    fire('execution_start', {
 +      prompt_id: 'first-pass',
 +      workflow_id: 'unique-graph-id',
-+      timestamp: 1
++      timestamp: 1,
 +    })
++    fire('progress_state', {
++      prompt_id: 'first-pass',
++      workflow_id: 'unique-graph-id',
++      nodes: { '1': { node_id: '1', state: 'running', value: 0, max: 1 } },
++    })
++    await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()))
++    expect(store.executingNodeId).toBe('1')
 +    fire('execution_success', { prompt_id: 'first-pass', timestamp: 2 })
 +    fire('execution_start', {
 +      prompt_id: 'second-pass',
 +      workflow_id: 'unique-graph-id',
-+      timestamp: 3
++      timestamp: 3,
 +    })
 +    fire('progress_state', {
 +      prompt_id: 'second-pass',
 +      workflow_id: 'unique-graph-id',
-+      nodes: {
-+        '1': {
-+          value: 0,
-+          max: 1,
-+          state: 'running',
-+          node_id: '1',
-+          prompt_id: 'second-pass'
-+        }
-+      }
++      nodes: { '1': { node_id: '1', state: 'running', value: 0, max: 1 } },
 +    })
-+    await vi.waitFor(() =>
-+      expect(store.nodeProgressStatesByJob['second-pass']).toBeDefined()
-+    )
-+
++    await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()))
 +    expect(store.executingNodeId).toBe('1')
 +  })
 +
-   it('does not separate two tabs by their shared graph id', () => {
-     queueJobFrom('job-a', workflowA)
-     queueJobFrom('job-b', workflowB)
++  it('does not attribute another client job to a locally unique copied graph', () => {
++    openTabs(uniqueWorkflow)
++    useWorkflowStore().activeWorkflow = uniqueWorkflow
++    store.recordJobIdsAtLoad([])
++    expect(
++      store.rememberStampAndCheckActiveWorkflow(
++        'foreign-client-job',
++        'unique-graph-id',
++      ),
++    ).toBe(false)
++  })
++
+   describe('counting frames nothing can place', () => {
+     const tracked = () => vi.mocked(useTelemetry()!.trackUnroutableJobFrame)
+ 
