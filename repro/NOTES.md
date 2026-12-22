@@ -1,6 +1,9 @@
 # Issue 25839, 2026-12-22
 
-Verdict: needs-info. No root cause/source line established. No frontend diff.
+Disposition: env-unreproducible (skipped). Independent review found the Windows/Desktop
+OS-file-dialog report outside the supported selection gate. The initial needs-info
+assessment was withdrawn; no issue comment or PR was posted. No root cause/source
+line established. No frontend diff.
 Real backend 0.48.0 CPU/multi-user; Debian 13; Chromium 153.0.8010.12;
 1440x1000. Generated 1x1 PNG, intentionally a tiny white dot in screenshots.
 No network mocks, generation, external model download, or custom loader.
@@ -46,8 +49,8 @@ PR search: issue number no hit, LoadImage upload/app mode upload found open
 10841 (drag/drop), 11461 (spinner), merged 25161 (non-combo button visibility),
 15359 (audio/video previews), 10122 (drag/drop). None established as this failure.
 No duplicate found by open issue search app mode upload.
-Need minimal exported .app.json; standalone Chrome comparison plus upload
-request status/console error if still failing. Do not request versions already given.
+The original app JSON and standalone Chrome comparison remain unknown. No
+request was posted because this candidate was skipped under the environment gate.
 
 Screenshots inspected: local app only, no token/email/person. Scripts and JSON
 checked for credentials/personal data. No application code or saved-format change.
