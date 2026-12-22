@@ -1,0 +1,42 @@
+{
+  "trigger": "upload",
+  "commit": "1fe4cba629457d0f241c8d3120a12a108f786d52",
+  "backend": "0.48.0",
+  "browser": "153.0.8010.12",
+  "before": [
+    {
+      "name": "image",
+      "value": "example.png"
+    },
+    {
+      "name": "upload",
+      "value": "image"
+    }
+  ],
+  "after": [
+    {
+      "name": "image",
+      "value": "triage-25839-main-upload.png"
+    },
+    {
+      "name": "upload",
+      "value": "image"
+    }
+  ],
+  "uploads": [
+    {
+      "url": "http://localhost:8188/api/upload/image",
+      "status": 200,
+      "body": "{\"name\": \"triage-25839-main-upload.png\", \"subfolder\": \"\", \"type\": \"input\"}"
+    }
+  ],
+  "preview": [
+    {
+      "src": "/api/view?filename=triage-25839-main-upload.png&subfolder=&type=input",
+      "complete": true,
+      "naturalWidth": 1
+    }
+  ],
+  "updated": true,
+  "errors": []
+}
