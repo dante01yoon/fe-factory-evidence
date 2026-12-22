@@ -1,0 +1,83 @@
+{
+  "browser": "153.0.8010.12",
+  "os": "linux",
+  "results": [
+    {
+      "file": "control.png",
+      "preserved": true,
+      "nodes": [
+        {
+          "type": "EmptyImage",
+          "pos": [
+            80,
+            200
+          ]
+        },
+        {
+          "type": "AUSBOSS_NODES_SaveImage",
+          "pos": [
+            580,
+            350
+          ]
+        }
+      ],
+      "groups": 1
+    },
+    {
+      "file": "legacy.webp",
+      "preserved": true,
+      "nodes": [
+        {
+          "type": "EmptyImage",
+          "pos": [
+            80,
+            200
+          ]
+        },
+        {
+          "type": "AUSBOSS_NODES_SaveImage",
+          "pos": [
+            580,
+            350
+          ]
+        }
+      ],
+      "groups": 1
+    },
+    {
+      "file": "ausboss-v2.27-layout.webp",
+      "preserved": false,
+      "nodes": [
+        {
+          "type": "EmptyImage",
+          "pos": [
+            100,
+            130
+          ]
+        },
+        {
+          "type": "AUSBOSS_NODES_SaveImage",
+          "pos": [
+            470,
+            130
+          ]
+        }
+      ],
+      "groups": 0
+    },
+    {
+      "file": "object.webp",
+      "preserved": false,
+      "nodes": [
+        {
+          "type": "LoadImage",
+          "pos": [
+            0,
+            0
+          ]
+        }
+      ],
+      "groups": 0
+    }
+  ]
+}

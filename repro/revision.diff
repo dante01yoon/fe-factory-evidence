@@ -1,0 +1,80 @@
+diff --git a/src/scripts/metadata/webp.ts b/src/scripts/metadata/webp.ts
+index 63bb0e7b48..07aba54793 100644
+--- a/src/scripts/metadata/webp.ts
++++ b/src/scripts/metadata/webp.ts
+@@ -47,12 +47,12 @@ function parseExifData(exifData: Uint8Array) {
+ 
+ function readExifMetadata(data: Record<number, string | undefined>) {
+   const explicit: Record<string, string> = {}
+-  const embedded: Record<string, string> = {}
++  const embedded: ReturnType<typeof getFromLegacyComment> = {}
+   for (const value of Object.values(data)) {
+     if (typeof value !== 'string') continue
+     const fields = Object.entries(getFromLegacyComment(value))
+     if (fields.length) {
+-      for (const [key, field] of fields) embedded[key] = JSON.stringify(field)
++      for (const [key, field] of fields) embedded[key] = field
+       continue
+     }
+     const index = value.indexOf(':')
+@@ -60,7 +60,12 @@ function readExifMetadata(data: Record<number, string | undefined>) {
+   }
+   for (const [key, value] of Object.entries(embedded)) {
+     const legacyKey = key === 'workflow' ? 'Workflow' : 'Prompt'
+-    if (!explicit[key] && !explicit[legacyKey]) explicit[key] = value
++    if (explicit[key] || explicit[legacyKey]) continue
++    try {
++      explicit[key] = JSON.stringify(value)
++    } catch {
++      continue
++    }
+   }
+   return explicit
+ }
+diff --git a/src/scripts/pnginfo.test.ts b/src/scripts/pnginfo.test.ts
+index a023516496..5ddb91773e 100644
+--- a/src/scripts/pnginfo.test.ts
++++ b/src/scripts/pnginfo.test.ts
+@@ -229,6 +229,42 @@ describe('getWebpMetadata', () => {
+     }
+   )
+ 
++  it.for([
++    { field: 'workflow', sibling: 'prompt', explicitKey: 'workflow' },
++    { field: 'workflow', sibling: 'prompt', explicitKey: 'Workflow' },
++    { field: 'workflow', sibling: 'prompt', explicitKey: undefined },
++    { field: 'prompt', sibling: 'workflow', explicitKey: 'prompt' },
++    { field: 'prompt', sibling: 'workflow', explicitKey: 'Prompt' },
++    { field: 'prompt', sibling: 'workflow', explicitKey: undefined }
++  ])(
++    'preserves usable fields when embedded $field cannot serialize (explicit: $explicitKey)',
++    async ({ field, sibling, explicitKey }) => {
++      const nested = '['.repeat(10000) + '0' + ']'.repeat(10000)
++      const entries = [
++        {
++          tag: 0x010e,
++          value: `{"${field}":{"nested":${nested}},"${sibling}":{"usable":true}}`
++        }
++      ]
++      if (explicitKey) {
++        entries.push({ tag: 0x010f, value: `${explicitKey}:{"explicit":true}` })
++      }
++      const file = wrapInWebp([exifChunk(entries)])
++      const stringify = JSON.stringify
++      vi.spyOn(JSON, 'stringify').mockImplementation((value: unknown) => {
++        if (typeof value === 'object' && value !== null && 'nested' in value) {
++          throw new RangeError('Maximum call stack size exceeded')
++        }
++        return stringify(value)
++      })
++
++      expect(await getWebpMetadata(file)).toEqual({
++        [sibling]: '{"usable":true}',
++        ...(explicitKey ? { [explicitKey]: '{"explicit":true}' } : {})
++      })
++    }
++  )
++
+   it('walks past odd-length preceding chunks (RIFF padding)', async () => {
+     const file = wrapInWebp([
+       { type: 'VP8 ', payload: new Uint8Array(3) },

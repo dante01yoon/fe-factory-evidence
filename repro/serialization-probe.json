@@ -1,0 +1,42 @@
+{
+  "node": "v26.15.1",
+  "browser": "153.0.8010.12",
+  "results": [
+    {
+      "depth": 1000,
+      "shape": "array",
+      "parsed": true,
+      "serializedLength": 2001
+    },
+    {
+      "depth": 1000,
+      "shape": "object",
+      "parsed": true,
+      "serializedLength": 6001
+    },
+    {
+      "depth": 10000,
+      "shape": "array",
+      "parsed": true,
+      "serializedLength": 20001
+    },
+    {
+      "depth": 10000,
+      "shape": "object",
+      "parsed": true,
+      "serializedLength": 60001
+    },
+    {
+      "depth": 100000,
+      "shape": "array",
+      "parsed": true,
+      "serializedLength": 200001
+    },
+    {
+      "depth": 100000,
+      "shape": "object",
+      "parsed": true,
+      "serializedLength": 600001
+    }
+  ]
+}

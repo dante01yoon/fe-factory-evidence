@@ -1,0 +1,152 @@
+$ vitest run src/scripts/pnginfo.test.ts
+
+ RUN  v5.0.5 /workspace/frontend
+
+ ❯ |frontend| src/scripts/pnginfo.test.ts (34 tests | 6 failed) 419ms
+   ❯ getWebpMetadata (19)
+     × preserves usable fields when embedded workflow cannot serialize (explicit: workflow) 16ms
+     × preserves usable fields when embedded workflow cannot serialize (explicit: Workflow) 5ms
+     × preserves usable fields when embedded workflow cannot serialize (explicit: undefined) 5ms
+     × preserves usable fields when embedded prompt cannot serialize (explicit: prompt) 5ms
+     × preserves usable fields when embedded prompt cannot serialize (explicit: Prompt) 5ms
+     × preserves usable fields when embedded prompt cannot serialize (explicit: undefined) 5ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 6 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |frontend| src/scripts/pnginfo.test.ts > getWebpMetadata > preserves usable fields when embedded workflow cannot serialize (explicit: workflow)
+AssertionError: expected {} to deeply equal { prompt: '{"usable":true}', …(1) }
+
+- Expected
++ Received
+
+- {
+-   "prompt": "{\"usable\":true}",
+-   "workflow": "{\"explicit\":true}",
+- }
++ {}
+
+ ❯ src/scripts/pnginfo.test.ts:261:43
+    259|       })
+    260|
+    261|       expect(await getWebpMetadata(file)).toEqual({
+       |                                           ^
+    262|         [sibling]: '{"usable":true}',
+    263|         ...(explicitKey ? { [explicitKey]: '{"explicit":true}' } : {})
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/6]⎯
+
+ FAIL  |frontend| src/scripts/pnginfo.test.ts > getWebpMetadata > preserves usable fields when embedded workflow cannot serialize (explicit: Workflow)
+AssertionError: expected {} to deeply equal { prompt: '{"usable":true}', …(1) }
+
+- Expected
++ Received
+
+- {
+-   "Workflow": "{\"explicit\":true}",
+-   "prompt": "{\"usable\":true}",
+- }
++ {}
+
+ ❯ src/scripts/pnginfo.test.ts:261:43
+    259|       })
+    260|
+    261|       expect(await getWebpMetadata(file)).toEqual({
+       |                                           ^
+    262|         [sibling]: '{"usable":true}',
+    263|         ...(explicitKey ? { [explicitKey]: '{"explicit":true}' } : {})
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/6]⎯
+
+ FAIL  |frontend| src/scripts/pnginfo.test.ts > getWebpMetadata > preserves usable fields when embedded workflow cannot serialize (explicit: undefined)
+AssertionError: expected {} to deeply equal { prompt: '{"usable":true}' }
+
+- Expected
++ Received
+
+- {
+-   "prompt": "{\"usable\":true}",
+- }
++ {}
+
+ ❯ src/scripts/pnginfo.test.ts:261:43
+    259|       })
+    260|
+    261|       expect(await getWebpMetadata(file)).toEqual({
+       |                                           ^
+    262|         [sibling]: '{"usable":true}',
+    263|         ...(explicitKey ? { [explicitKey]: '{"explicit":true}' } : {})
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/6]⎯
+
+ FAIL  |frontend| src/scripts/pnginfo.test.ts > getWebpMetadata > preserves usable fields when embedded prompt cannot serialize (explicit: prompt)
+AssertionError: expected {} to deeply equal { workflow: '{"usable":true}', …(1) }
+
+- Expected
++ Received
+
+- {
+-   "prompt": "{\"explicit\":true}",
+-   "workflow": "{\"usable\":true}",
+- }
++ {}
+
+ ❯ src/scripts/pnginfo.test.ts:261:43
+    259|       })
+    260|
+    261|       expect(await getWebpMetadata(file)).toEqual({
+       |                                           ^
+    262|         [sibling]: '{"usable":true}',
+    263|         ...(explicitKey ? { [explicitKey]: '{"explicit":true}' } : {})
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/6]⎯
+
+ FAIL  |frontend| src/scripts/pnginfo.test.ts > getWebpMetadata > preserves usable fields when embedded prompt cannot serialize (explicit: Prompt)
+AssertionError: expected {} to deeply equal { workflow: '{"usable":true}', …(1) }
+
+- Expected
++ Received
+
+- {
+-   "Prompt": "{\"explicit\":true}",
+-   "workflow": "{\"usable\":true}",
+- }
++ {}
+
+ ❯ src/scripts/pnginfo.test.ts:261:43
+    259|       })
+    260|
+    261|       expect(await getWebpMetadata(file)).toEqual({
+       |                                           ^
+    262|         [sibling]: '{"usable":true}',
+    263|         ...(explicitKey ? { [explicitKey]: '{"explicit":true}' } : {})
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/6]⎯
+
+ FAIL  |frontend| src/scripts/pnginfo.test.ts > getWebpMetadata > preserves usable fields when embedded prompt cannot serialize (explicit: undefined)
+AssertionError: expected {} to deeply equal { workflow: '{"usable":true}' }
+
+- Expected
++ Received
+
+- {
+-   "workflow": "{\"usable\":true}",
+- }
++ {}
+
+ ❯ src/scripts/pnginfo.test.ts:261:43
+    259|       })
+    260|
+    261|       expect(await getWebpMetadata(file)).toEqual({
+       |                                           ^
+    262|         [sibling]: '{"usable":true}',
+    263|         ...(explicitKey ? { [explicitKey]: '{"explicit":true}' } : {})
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/6]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  6 failed | 28 passed (34)
+   Start at  14:11:11
+   Duration  3.43s (import 28%, setup 25%, transform 21%, tests 13%, environment 13%)
+
+[ELIFECYCLE] Command failed with exit code 1.
