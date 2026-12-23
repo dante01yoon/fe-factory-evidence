@@ -18,3 +18,15 @@ Suspected root cause: unknown; no file/line attribution supported. Related areas
 Missing: minimal saved workflow and enabled pack names/versions, renderer setting, and frontend version corresponding to the working core 0.46.0 environment. Windows Desktop/portable, NVIDIA GPU, author workflow/packs, reported 1.61.13 and older frontend were not tested. Verdict is needs-info, not not-reproducible or not-frontend.
 
 The __name init script provides tsx/esbuild's function-name helper for browser-evaluated sampling functions; it does not alter app logic. Screenshots/JSON/logs were checked for personal data and tokens; only the local test app is shown.
+
+## 2026-12-23 follow-up
+
+Frontend 1.63.0 at fc7fee39342e508a50f94c80d81f3a8412f47f2e, ComfyUI 0.48.0 (CPU, multi-user), Chromium 153.0.8010.12, Debian 13. No third-party node packs. ComfyUI_devtools is bundled with the factory setup.
+
+From the frontend checkout after sourcing the factory environment, run:
+
+```sh
+REPRO_LABEL=main-2026-12-23 node_modules/.bin/tsx .repro/issue-24883/repro.ts
+```
+
+The probe populates two 512×512 outputs from backend history because no live images appeared. Nodes 2.0 kept both DOM images loaded in all 212 frames and both renderers recorded zero /view requests during 20 zoom events each. The probe cannot determine the root cause because it does not exercise Windows Desktop/GPU composition or the Krea Turbo workflow. No suspect code line has been verified.
