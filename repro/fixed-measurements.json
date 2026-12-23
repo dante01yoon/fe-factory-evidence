@@ -1,0 +1,35 @@
+{
+  "commit": "2853d6b697eb9d1917695dfbe826f8374251946f",
+  "frontend": "1.63.0",
+  "backend": "0.48.0",
+  "browser": "153.0.8010.12",
+  "platform": "linux",
+  "before": false,
+  "afterLoad": {
+    "graphNodes": [
+      "Preview3DAdvanced"
+    ],
+    "registered": true,
+    "handler": "function",
+    "model": null
+  },
+  "output": {
+    "filename": "preview3d_advanced_dae28a191fb045a3a4f6d597a8348483.glb",
+    "subfolder": "",
+    "type": "temp"
+  },
+  "loads": [
+    {
+      "filename": "preview3d_advanced_dae28a191fb045a3a4f6d597a8348483.glb",
+      "status": 200
+    }
+  ],
+  "afterExecution": {
+    "graphNodes": [
+      "Preview3DAdvanced"
+    ],
+    "registered": true,
+    "handler": "function",
+    "model": "preview3d_advanced_dae28a191fb045a3a4f6d597a8348483.glb"
+  }
+}
