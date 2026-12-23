@@ -1,0 +1,73 @@
+{
+  "frontendCommit": "0472ddabe767fa0f4458a2bb767cf19abac1f35b",
+  "frontendVersion": "1.63.0",
+  "backendVersion": "0.48.0",
+  "browser": "153.0.8010.12",
+  "extensionAssets": {
+    "rgthree-comfy": 53,
+    "ComfyUI-Custom-Scripts": 0,
+    "ComfyUI_devtools": 6
+  },
+  "smzNodes": [
+    "smZ CLIPTextEncode",
+    "smZ Settings"
+  ],
+  "results": [
+    {
+      "name": "parsed-summary",
+      "before": {
+        "nodeCount": 0,
+        "samplers": []
+      },
+      "after": {
+        "nodeCount": 0,
+        "samplers": []
+      },
+      "toastText": null
+    },
+    {
+      "name": "classic-infotext",
+      "before": {
+        "nodeCount": 0,
+        "samplers": []
+      },
+      "after": {
+        "nodeCount": 10,
+        "samplers": [
+          {
+            "value": "dpmpp_2m",
+            "steps": 20
+          }
+        ]
+      },
+      "toastText": null
+    }
+  ],
+  "earlierWorkflow": {
+    "savedLinks": 19,
+    "savedSamplers": [
+      {
+        "id": 6,
+        "sampler": "dpmpp_2m"
+      },
+      {
+        "id": 17,
+        "sampler": "dpmpp_2m"
+      }
+    ],
+    "loaded": {
+      "links": 19,
+      "samplers": [
+        {
+          "id": "6",
+          "sampler": "dpmpp_2m"
+        },
+        {
+          "id": "17",
+          "sampler": "dpmpp_2m"
+        }
+      ]
+    }
+  },
+  "errors": []
+}
