@@ -1,0 +1,22 @@
+{
+  "browser": "153.0.8010.12",
+  "selected": [
+    {
+      "entry": "preview",
+      "status": 200,
+      "expectedFilename": "factory-app-preview.png",
+      "widgetValue": "factory-app-preview.png",
+      "previewWidth": 64,
+      "previewUrl": "/api/view?filename=factory-app-preview.png&subfolder=&type=input"
+    },
+    {
+      "entry": "upload-control",
+      "status": 200,
+      "expectedFilename": "factory-app-upload-control.png",
+      "widgetValue": "factory-app-upload-control.png",
+      "previewWidth": 64,
+      "previewUrl": "/api/view?filename=factory-app-upload-control.png&subfolder=&type=input"
+    }
+  ],
+  "errors": []
+}
