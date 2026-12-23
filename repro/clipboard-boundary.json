@@ -1,0 +1,38 @@
+{
+  "frontendCommit": "8f4d128632150d695848136147b9e5265b408415",
+  "frontendVersion": "1.63.0",
+  "backend": "0.48.0",
+  "browser": "153.0.8010.12",
+  "os": "linux",
+  "source": "Synthetic PNGs through native Linux clipboard. No Windows DIB or CF_HDROP replay.",
+  "cases": [
+    {
+      "inputShift": 0,
+      "types": [
+        [
+          "image/png"
+        ]
+      ],
+      "uploadStatus": 200,
+      "bytesMatchClipboardRead": true,
+      "width": 64,
+      "height": 64,
+      "mismatchedToClean": 0,
+      "mismatchedToShifted": 4096
+    },
+    {
+      "inputShift": 3,
+      "types": [
+        [
+          "image/png"
+        ]
+      ],
+      "uploadStatus": 200,
+      "bytesMatchClipboardRead": true,
+      "width": 64,
+      "height": 64,
+      "mismatchedToClean": 4096,
+      "mismatchedToShifted": 0
+    }
+  ]
+}

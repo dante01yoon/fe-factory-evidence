@@ -1,4 +1,12 @@
-# Issue 25434: clipboard control, 2026-12-13
+# Issue 25434 clipboard boundary control
+
+Frontend 1.63.0, commit `8f4d128632150d695848136147b9e5265b408415`. ComfyUI 0.48.0 CPU and multi-user, Chromium 153.0.8010.12 headless, Debian 13 Linux. No third-party packs installed. The setup includes its ComfyUI_devtools helper from the tested frontend commit and the bundled Websocket image helper from ComfyUI 0.48.0.
+
+From `/workspace/frontend`, run `. /workspace/.swarmhost-env` then `node_modules/.bin/tsx .repro/issue-25434/clipboard-boundary.mts` against the running factory backend at port 8188. The script creates or reuses a local factory user, uploads two synthetic 64 × 64 PNG images using LoadImage → Paste Image, then reads the stored PNGs from the real backend. It compares each stored file byte for byte with `navigator.clipboard.read()` and compares the decoded pixels to the clean and shifted inputs. The shifted control is generated with a three-column shift before clipboard write. No Windows DIB or CF_HDROP data is replayed.
+
+In `src/renderer/extensions/graphContextMenu/useImageMenuOptions.ts:35–46`, the menu reads Chromium's clipboard item, selects its image MIME type and passes that blob to the node upload. Both controls preserved the clipboard bytes exactly. The reporter's native Windows data suggests corruption during conversion from the malformed bitmap to PNG. To test that boundary directly and assess the proposed original-file preference, obtain the browser-exposed types and compare its PNG before upload against the stored image during the same Windows replay.
+
+## Earlier clipboard control
 
 Verdict candidate: needs-info. Windows11 Photos2608.1401.21.0 / Desktop1.2.5 / frontend1.55.18 CF_HDROP/CF_DIB path unavailable in Linux. Author's comment7636927099 confirms core LoadImage, no workflow/custom nodes, and supplies individual source/pasted images, Python source and evidence.txt. Those data were read as untrusted report evidence; no attached script or binary executed.
 
