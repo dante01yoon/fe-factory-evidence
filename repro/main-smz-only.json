@@ -1,0 +1,118 @@
+{
+  "frontendCommit": "49d71efbf50a4b057ee0265087608206a9b4eb89",
+  "frontendVersion": "1.63.0",
+  "backendVersion": "0.48.0",
+  "backendSamplerOptions": [
+    "dpmpp_2m",
+    "dpmpp_2m_alt",
+    "dpmpp_2m_cfg_pp",
+    "dpmpp_2m_sde",
+    "dpmpp_2m_sde_gpu",
+    "dpmpp_2m_sde_heun",
+    "dpmpp_2m_sde_heun_gpu",
+    "dpmpp_3m_sde",
+    "dpmpp_3m_sde_gpu"
+  ],
+  "browser": "153.0.8010.12",
+  "extensionAssets": {
+    "rgthree-comfy": 0,
+    "ComfyUI-Custom-Scripts": 0,
+    "ComfyUI_devtools": 6
+  },
+  "smzNodes": [
+    "smZ CLIPTextEncode",
+    "smZ Settings"
+  ],
+  "results": [
+    {
+      "name": "parsed-summary",
+      "before": {
+        "nodeCount": 0,
+        "samplers": []
+      },
+      "after": {
+        "nodeCount": 0,
+        "samplers": []
+      },
+      "toastText": null
+    },
+    {
+      "name": "classic-infotext",
+      "before": {
+        "nodeCount": 0,
+        "samplers": []
+      },
+      "after": {
+        "nodeCount": 10,
+        "samplers": [
+          {
+            "value": "dpmpp_2m",
+            "steps": 20
+          }
+        ]
+      },
+      "toastText": null
+    },
+    {
+      "name": "infotext-2m-sde-gpu",
+      "before": {
+        "nodeCount": 0,
+        "samplers": []
+      },
+      "after": {
+        "nodeCount": 10,
+        "samplers": [
+          {
+            "value": "dpmpp_2m_sde_gpu_gpu",
+            "steps": 20
+          }
+        ]
+      },
+      "toastText": null
+    },
+    {
+      "name": "infotext-3m-sde-gpu",
+      "before": {
+        "nodeCount": 0,
+        "samplers": []
+      },
+      "after": {
+        "nodeCount": 10,
+        "samplers": [
+          {
+            "value": "dpmpp_3m_sde_gpu_gpu",
+            "steps": 20
+          }
+        ]
+      },
+      "toastText": null
+    }
+  ],
+  "earlierWorkflow": {
+    "savedLinks": 19,
+    "savedSamplers": [
+      {
+        "id": 6,
+        "sampler": "dpmpp_2m"
+      },
+      {
+        "id": 17,
+        "sampler": "dpmpp_2m"
+      }
+    ],
+    "loaded": {
+      "links": 19,
+      "samplers": [
+        {
+          "id": "6",
+          "sampler": "dpmpp_2m"
+        },
+        {
+          "id": "17",
+          "sampler": "dpmpp_2m"
+        }
+      ]
+    }
+  },
+  "errors": []
+}
