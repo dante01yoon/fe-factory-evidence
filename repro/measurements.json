@@ -1,0 +1,51 @@
+{
+  "chromium": "153.0.8010.12",
+  "nodes": [
+    {
+      "type": "PrimitiveStringMultiline",
+      "initial": {
+        "width": 400,
+        "height": 230
+      },
+      "expanded": {
+        "width": 400,
+        "height": 470
+      },
+      "shrunk": {
+        "width": 400,
+        "height": 310
+      }
+    },
+    {
+      "type": "LoadImage",
+      "initial": {
+        "width": 270,
+        "height": 352
+      },
+      "expanded": {
+        "width": 270,
+        "height": 592
+      },
+      "shrunk": {
+        "width": 270,
+        "height": 432
+      }
+    },
+    {
+      "type": "KSampler",
+      "initial": {
+        "width": 270,
+        "height": 292
+      },
+      "expanded": {
+        "width": 270,
+        "height": 532
+      },
+      "shrunk": {
+        "width": 270,
+        "height": 372
+      }
+    }
+  ],
+  "pageErrors": 0
+}
