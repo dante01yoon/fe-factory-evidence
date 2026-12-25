@@ -1,0 +1,34 @@
+{
+  "backend": "0.48.0",
+  "browser": "153.0.8010.12",
+  "results": [
+    {
+      "waitBeforeDrop": 0,
+      "duringImport": {
+        "originalTabActive": true,
+        "rootIsOriginal": false,
+        "rootNodeCount": 2
+      },
+      "originalTab": "Unsaved Workflow (2).json",
+      "importedTab": "Imported notes.json",
+      "originalEditDrafts": 0,
+      "importedNoteDrafts": 2,
+      "importedGraphDrafts": 2,
+      "pageErrors": []
+    },
+    {
+      "waitBeforeDrop": 1200,
+      "duringImport": {
+        "originalTabActive": true,
+        "rootIsOriginal": false,
+        "rootNodeCount": 2
+      },
+      "originalTab": "Unsaved Workflow (2).json",
+      "importedTab": "Imported notes.json",
+      "originalEditDrafts": 1,
+      "importedNoteDrafts": 1,
+      "importedGraphDrafts": 1,
+      "pageErrors": []
+    }
+  ]
+}
