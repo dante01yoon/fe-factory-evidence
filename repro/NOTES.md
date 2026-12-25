@@ -1,8 +1,12 @@
-# Issue 24962 — 2026-12-22
-Tested origin/main 557f47d1e865058e22a52065e538bfd0b4f8bfff, frontend 1.63.0, backend ComfyUI 0.48.0, Debian 13 Linux, headless Chromium 153.0.8010.12.
-Only bundled extensions and the setup's ComfyUI_devtools from the same frontend commit; no issue-specific packs.
-Rerun from frontend checkout: REPRO_LABEL=main-2026-12-22 node_modules/.bin/tsx .repro/issue-24962/repro.ts
-Place repro.ts and workflow.json in .repro/issue-24962 first. Backend must be multi-user CPU on localhost:8188.
-The author supplied this workflow previously: 64x64 Empty Image -> Save Image. Two 300-item normal queuePrompt batches, one per renderer, 600/600 HTTP 200. Classic 19.21/s, Vue 11.94/s. Median request duration 27.61ms / 42.11ms. Not generation throughput or physical clicks; sequential trials do not attribute causality.
-No confirmed root cause. Author's Dec 17 screenshot shows several prompt requests with totals 2.05s, 1.34s, 710ms and 1.93s, but no Timing breakdown. Timing tab is needed to distinguish browser queueing/connection wait, server wait and download.
-Differences: author's Windows portable, Python 3.13.6, core 0.47.0, frontend 1.60.3, --use-ck-attention, packs and graphics/network conditions. Earlier listen and renderer observations were withdrawn by the author. Older-release comparison is in the existing v1.60.3.json; this run is needs-info, not not-reproducible.
+# Issue 24962 — 2026-12-25
+
+Frontend 1.63.0 at origin/main `11e6fcdb0021fdcbcc298b8d9d58bb7954635f00`. ComfyUI 0.48.0 (CPU, multi-user), Debian 13 Linux, headless Chromium 153.0.8010.12. The factory's ComfyUI_devtools comes from the same frontend commit. ComfyUI's bundled websocket_image_save.py was present. No third-party packs installed.
+
+Put repro.ts and workflow.json in .repro/issue-24962. From the frontend checkout, source /workspace/.swarmhost-env and run:
+```sh
+REPRO_LABEL=main-2026-12-25 node_modules/.bin/tsx .repro/issue-24962/repro.ts
+```
+
+The script loads the supplied 64×64 Empty Image → Save Image workflow and calls the normal queue path once with 300 jobs per renderer. Classic accepted 300/300 at 15.1/s (median request 33.7 ms, p95 66.9 ms). Nodes 2.0 accepted 300/300 at 23.3/s (median 23.9 ms, p95 41.7 ms). This measures submission in two sequential trials. The slowest request was 959 ms. The author's follow-up list shows 4–15 ms and 2.00–3.54 s total times for localhost prompt requests.
+
+Root cause remains open. The frontend submit path is packages/api-client/src/ComfyApi.ts:1645, reached through src/scripts/app.ts:2053. The screenshot does not show the phase that accounts for the delay. Differences include Windows portable, ComfyUI 0.47.0, frontend 1.60.3, Python 3.13.6, --use-ck-attention, and the author's browser and pack setup.
