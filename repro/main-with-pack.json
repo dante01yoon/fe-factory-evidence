@@ -1,0 +1,64 @@
+{
+  "browser": "153.0.8010.12",
+  "backend": "0.48.0",
+  "cases": [
+    {
+      "operation": "same",
+      "source": "Seedance 2.5",
+      "destination": "Seedance 2.5",
+      "before": [
+        {
+          "name": "model.reference_images.image_1",
+          "link": 1
+        },
+        {
+          "name": "model.reference_images.image_2",
+          "link": 2
+        },
+        {
+          "name": "model.reference_images.image_3",
+          "link": 3
+        },
+        {
+          "name": "model.reference_images.image_4",
+          "link": 4
+        }
+      ],
+      "after": [
+        {
+          "name": "model.reference_images.image_1",
+          "link": 1
+        }
+      ]
+    },
+    {
+      "operation": "switch",
+      "source": "Seedance 2.5",
+      "destination": "Seedance 2.5 Flash",
+      "before": [
+        {
+          "name": "model.reference_images.image_1",
+          "link": 1
+        },
+        {
+          "name": "model.reference_images.image_2",
+          "link": 2
+        },
+        {
+          "name": "model.reference_images.image_3",
+          "link": 3
+        },
+        {
+          "name": "model.reference_images.image_4",
+          "link": 4
+        }
+      ],
+      "after": [
+        {
+          "name": "model.reference_images.image_1",
+          "link": 1
+        }
+      ]
+    }
+  ]
+}
