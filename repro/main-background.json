@@ -1,0 +1,76 @@
+{
+  "chromium": "153.0.8010.12",
+  "withBackground": true,
+  "palette": "classic",
+  "localPreviews": 2,
+  "imageValue": "factory-connector-background.png",
+  "targetInputs": [
+    {
+      "name": "prompt",
+      "type": "STRING",
+      "widget": {
+        "name": "prompt"
+      },
+      "link": null
+    },
+    {
+      "name": "element",
+      "type": "ARRAY",
+      "link": 80
+    }
+  ],
+  "targetRows": [
+    {
+      "key": "49-in-1",
+      "text": "element",
+      "y": 477.2855224609375
+    },
+    {
+      "key": "49-out-0",
+      "text": "prompt",
+      "y": 477.2855224609375
+    },
+    {
+      "key": "49-in-0",
+      "text": "",
+      "y": 541.7420654296875
+    }
+  ],
+  "link": 80,
+  "rendered": true,
+  "scale": 0.583399713929315,
+  "input": {
+    "nodeId": 49,
+    "direction": "input",
+    "slot": 1,
+    "socket": [
+      849.154052734375,
+      479.61912536621094
+    ],
+    "line": [
+      849.1540543534301,
+      479.6191227098095
+    ],
+    "deltaCssPx": [
+      0.000001619055069568276,
+      -0.000002656401420608745
+    ]
+  },
+  "output": {
+    "nodeId": 33,
+    "direction": "output",
+    "slot": 2,
+    "socket": [
+      760.1612243652344,
+      500.75511169433594
+    ],
+    "line": [
+      760.1659905482146,
+      500.75511126698206
+    ],
+    "deltaCssPx": [
+      0.00476618298023368,
+      -4.2735388205983327e-7
+    ]
+  }
+}

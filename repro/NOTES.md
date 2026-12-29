@@ -1,0 +1,7 @@
+# Issue 26157
+
+Tested frontend main (package version 1.63.0) at `87fd75460854904a6d3300f432517c711911113d` and frontend 1.62.4 at `b1d5de2f2c797da7dd2d18bdf5dd73eb3aabd92a`. Real ComfyUI 0.48.0 CPU backend, Debian 13, headless Chromium 153.0.8010.12, 1920 × 1080 CSS viewport and device scale factor 2. No issue-specific packs. The setup's ComfyUI_devtools helper was bundled at each tested frontend commit.
+
+Put this directory in `.repro/issue-26157/` in the frontend checkout. Source `/workspace/.swarmhost-env`, then run `REPRO_BUILD=main node_modules/.bin/tsx .repro/issue-26157/repro.ts` there. For the synthetic image case run `REPRO_BUILD=main-background REPRO_CASE=background REPRO_PALETTE=classic node_modules/.bin/tsx .repro/issue-26157/repro.ts`. For the release check, rebuild with the release checked out, restart the backend, and substitute `v1.62.4` in the output names.
+
+The script loads the supplied workflow with Nodes 2.0 enabled and compares the canvas endpoint with the displayed socket's center. It identifies link 80 by ID and uses its live slot indices after load. The source is Create Bounding Boxes `elements`, and the target is FLUX 3 Image Layout Prompt `element`. An initial fixed-index probe mistakenly measured the unrelated `prompt` widget after the loader moved `element` from input 0 to input 1. The canvas draw path is in `src/lib/litegraph/src/LGraphCanvas.ts`, and socket positions come from `src/renderer/core/canvas/litegraph/slotCalculations.ts`. No root cause is established.
