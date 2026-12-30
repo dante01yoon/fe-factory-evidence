@@ -1,0 +1,29 @@
+{
+  "chromium": "153.0.8010.12",
+  "itemCount": 9,
+  "initial": "root/Comfy",
+  "focusOrder": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "keyboard": [
+    {
+      "key": "Enter",
+      "focused": null,
+      "selected": "root/Comfy"
+    },
+    {
+      "key": "Space",
+      "focused": null,
+      "selected": "root/Comfy"
+    }
+  ],
+  "mouseSelected": "user"
+}

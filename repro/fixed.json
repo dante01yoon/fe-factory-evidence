@@ -1,0 +1,29 @@
+{
+  "chromium": "153.0.8010.12",
+  "itemCount": 9,
+  "initial": "root/Comfy",
+  "focusOrder": [
+    "user",
+    "root/Comfy",
+    "root/LiteGraph",
+    "root/Appearance",
+    "root/3D",
+    "root/Mask Editor",
+    "keybinding",
+    "extension",
+    "about"
+  ],
+  "keyboard": [
+    {
+      "key": "Enter",
+      "focused": "user",
+      "selected": "user"
+    },
+    {
+      "key": "Space",
+      "focused": "root/Comfy",
+      "selected": "root/Comfy"
+    }
+  ],
+  "mouseSelected": "user"
+}
