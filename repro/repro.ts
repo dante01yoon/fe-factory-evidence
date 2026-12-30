@@ -23,71 +23,41 @@ async function run() {
     await page.addInitScript('globalThis.__name = (value) => value')
     await page.goto(base + '/api/users')
     await page.evaluate((id) => localStorage.setItem('Comfy.userId', id), id)
-    const withBackground = process.env.REPRO_CASE === 'background'
-    if (withBackground) {
-      const encoded = await page.evaluate(() => {
-        const canvas = document.createElement('canvas')
-        canvas.width = 4096
-        canvas.height = 3072
-        const context = canvas.getContext('2d')!
-        context.fillStyle = '#65828f'
-        context.fillRect(0, 0, canvas.width, canvas.height)
-        return canvas.toDataURL('image/png').split(',')[1]
-      })
-      const name = 'factory-connector-background.png'
-      const upload = await page.request.post(base + '/api/upload/image', {
-        multipart: {
-          image: {
-            name,
-            mimeType: 'image/png',
-            buffer: Buffer.from(encoded, 'base64'),
-          },
-          overwrite: 'true',
-          type: 'input',
-        },
-      })
-      if (!upload.ok())
-        throw new Error(`Input upload failed: ${upload.status()}`)
-      for (const node of workflow.nodes.filter(
-        (node) => node.type === 'LoadImage',
-      )) {
-        node.widgets_values[0] = name
-      }
-    }
+    const fromGallery = process.env.REPRO_CASE === 'gallery'
     await page.goto(base)
-    await page.waitForFunction(() => window.app?.extensionManager)
-    if (process.env.REPRO_PALETTE) {
+    await page.waitForFunction(() => window.app?.canvas)
+    await page.evaluate(async () => {
+      const settings = window.app!.extensionManager.setting
+      await settings.set('Comfy.ColorPalette', 'dark')
+      await settings.set('Comfy.VueNodes.Enabled', true)
+      await settings.set('Comfy.TutorialCompleted', true)
+    })
+    if (fromGallery) {
+      await page.locator('.templates-tab-button').click()
+      const search = page.getByRole('dialog').getByPlaceholder(/^Search/)
+      await search.fill('FLUX 3 Image Klein Distilled')
+      await page
+        .getByTestId('template-workflow-image_flux3_klein_distilled_image_edit')
+        .click()
+      const justOpen = page.getByRole('button', {
+        name: 'Just open',
+        exact: true,
+      })
+      await justOpen.click()
+      await page.waitForFunction(
+        () => window.app?.graph.getNodeById(49)?.type === 'Flux3LayoutPrompt',
+      )
+    } else {
       await page.evaluate(
-        (palette) =>
-          window.app!.extensionManager.setting.set(
-            'Comfy.ColorPalette',
-            palette,
-          ),
-        process.env.REPRO_PALETTE,
+        (workflow) => window.app!.loadGraphData(workflow),
+        workflow,
       )
     }
-    await page.evaluate(
-      async ({ workflow, withBackground }) => {
-        const app = window.app!
-        await app.extensionManager.setting.set('Comfy.VueNodes.Enabled', true)
-        await app.loadGraphData(workflow)
-        if (withBackground) {
-          await app.refreshComboInNodes()
-          for (const id of [11, 55]) {
-            const node = app.graph.getNodeById(id)!
-            const widget = node.widgets?.find(
-              (widget) => widget.name === 'image',
-            )
-            if (!widget) throw new Error('Load Image widget missing')
-            widget.value = 'factory-connector-background.png'
-            widget.callback?.(widget.value, app.canvas, node, [0, 0])
-          }
-        }
-        app.canvas.centerOnNode(app.graph.getNodeById(49)!)
-        app.canvas.setDirty(true, true)
-      },
-      { workflow, withBackground },
-    )
+    await page.evaluate(() => {
+      const app = window.app!
+      app.canvas.centerOnNode(app.graph.getNodeById(49)!)
+      app.canvas.setDirty(true, true)
+    })
     const dot = page
       .locator('[data-node-id="49"] [data-testid="slot-dot"]')
       .first()
@@ -99,11 +69,22 @@ async function run() {
       const canvas = app.canvas
       const target = app.graph.getNodeById(49)!
       const source = app.graph.getNodeById(33)!
+      const inputIndex = target.inputs.findIndex(
+        (input) => input.name === 'element',
+      )
+      const linkId = target.inputs[inputIndex]?.link
+      const link = linkId == null ? null : app.graph.getLink(linkId)
+      if (
+        !link ||
+        link.origin_id !== source.id ||
+        source.outputs[link.origin_slot]?.name !== 'elements'
+      )
+        throw new Error('Expected elements → element link missing')
       const render = canvas._renderAllLinkSegments
       let drawn: { start: number[]; end: number[] } | undefined
       canvas._renderAllLinkSegments = function (...args) {
         const [, link, start, end] = args
-        if (link.id === 80)
+        if (link.id === linkId)
           drawn = { start: Array.from(start), end: Array.from(end) }
         return render.apply(this, args)
       }
@@ -112,13 +93,13 @@ async function run() {
         requestAnimationFrame(() => requestAnimationFrame(resolve)),
       )
       canvas._renderAllLinkSegments = render
+      if (!drawn) throw new Error('The expected link was not drawn')
       const bounds = canvas.canvas.getBoundingClientRect()
       function measure(
         nodeId: number,
         direction: 'input' | 'output',
         slot: number,
-        endpoint: number[] | undefined,
-        fallback: ArrayLike<number>,
+        endpoint: number[],
       ) {
         const dot = document.querySelector(
           `[data-node-id="${nodeId}"] [data-slot-key="${nodeId}-${direction === 'input' ? 'in' : 'out'}-${slot}"]`,
@@ -136,9 +117,7 @@ async function run() {
               ),
             ].map((el) => el.getAttribute('data-slot-key')),
           }
-        const point = canvas.convertOffsetToCanvas(
-          Array.from(endpoint ?? fallback) as [number, number],
-        )
+        const point = canvas.convertOffsetToCanvas([endpoint[0], endpoint[1]])
         const socket = [rect.x + rect.width / 2, rect.y + rect.height / 2]
         const line = [point[0] + bounds.x, point[1] + bounds.y]
         return {
@@ -150,17 +129,17 @@ async function run() {
           deltaCssPx: [line[0] - socket[0], line[1] - socket[1]],
         }
       }
-      const localPreviews = performance
-        .getEntriesByType('resource')
-        .filter((entry) =>
-          entry.name.includes('factory-connector-background.png'),
-        ).length
-      const imageWidget = app.graph
-        .getNodeById(11)
-        ?.widgets?.find((widget) => widget.name === 'image')
+      const imageSelections = app.graph.nodes
+        .filter((node) => node.type === 'LoadImage')
+        .map((node) => ({
+          value: node.widgets?.find((widget) => widget.name === 'image')?.value,
+          loadedPreviewCount:
+            node.imgs?.filter(
+              (image) => image.complete && image.naturalWidth > 0,
+            ).length ?? 0,
+        }))
       return {
-        localPreviews,
-        imageValue: imageWidget?.value,
+        imageSelections,
         targetInputs: target.inputs.map(({ name, type, widget, link }) => ({
           name,
           type,
@@ -176,17 +155,11 @@ async function run() {
             ?.textContent?.trim(),
           y: el.getBoundingClientRect().y,
         })),
-        link: 80,
+        link: linkId,
         rendered: Boolean(drawn),
         scale: canvas.ds.scale,
-        input: measure(
-          49,
-          'input',
-          app.graph.getLink(80)!.target_slot,
-          drawn?.end,
-          target.getInputPos(app.graph.getLink(80)!.target_slot),
-        ),
-        output: measure(33, 'output', 2, drawn?.start, source.getOutputPos(2)),
+        input: measure(49, 'input', link.target_slot, drawn.end),
+        output: measure(33, 'output', link.origin_slot, drawn.start),
       }
     })
     await page.screenshot({
@@ -196,7 +169,7 @@ async function run() {
       JSON.stringify(
         {
           chromium: browser.version(),
-          withBackground,
+          fromGallery,
           palette: await page.locator(':root').getAttribute('data-theme'),
           ...measurements,
         },

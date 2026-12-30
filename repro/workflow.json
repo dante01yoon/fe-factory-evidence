@@ -405,11 +405,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "IMG_20261228_151509.jpg",
+        "factory-no-image.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "IMG_20261228_151509.jpg",
+        "image": "factory-no-image.png",
         "upload": "image"
       }
     },
@@ -1211,11 +1211,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "limones.avif",
+        "factory-no-image.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "limones.avif",
+        "image": "factory-no-image.png",
         "upload": "image"
       }
     }
