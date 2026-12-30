@@ -1,18 +1,12 @@
-# Issue 25658, 2026-12-22
+# Issue 25658, 2026-12-30
 
-Main tested: e5768392378c5e38c1e1ce24ff02125a7741343a, frontend 1.63.0. Backend 0.48.0, CPU/multi-user, Debian 13, Chromium 153.0.8010.12.
-Pack: https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite at 4d907bee61e92c2e65af3bd6383a4e4d356126d1, verified against ComfyUI-Manager's list and loaded successfully through the authorized container helper.
+- Baseline frontend 1.63.0 at 498488625890f5ca49d122d58970c31519ca53e0. PR #26191 frontend 1.63.0 at 09044291cd51178992a09c24562bd49d12710fb1.
+- ComfyUI 0.48.0, CPU/multi-user, Debian 13, headless Chromium 153.0.8010.12. The factory's bundled development tools were present. VideoHelperSuite was the sole third-party pack.
+- VideoHelperSuite https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite at 4d907bee61e92c2e65af3bd6383a4e4d356126d1. Verify `GET /object_info/VHS_BatchManager` includes the node before running the script.
+- Copy `repro.ts` into `/workspace/frontend/.repro/issue-25658/`, source `/workspace/.swarmhost-env` and run `node_modules/.bin/tsx .repro/issue-25658/repro.ts` from `/workspace/frontend` with the desired frontend build serving at localhost:8188. The script writes `main-measurements.json`, `second-pass.png` and `main.png` beside itself on either build. Saved measurements use separate names per build.
 
-Rerun from /workspace/frontend on main:
-`. /workspace/.swarmhost-env`
-`node_modules/.bin/tsx .repro/issue-25658/repro.ts`
+The script uploads four generated PNGs, creates a workflow with Meta Batch Manager at one frame per batch, resizes using ImageScale and queues Video Combine once. The backend requeues the remaining three batches. Both builds completed all four batches. The test exercises backend requeue using generated inputs on the CPU. The RelayVSR workflow, historical frontend boundary and multiple active client sessions were outside this test.
 
-Four generated PNGs, one frame/batch, ImageScale -> VideoCombine, real backend requeues. No RelayVSR model inference. All four passes succeed. Animation-frame samples grouped by number of execution_start events: pass windows 1..4 have 11/13, 0/19, 0/21, 0/75 non-null runningNodeId samples. Windows include time after completion; they are not bounded by active progress intervals. second-pass.png shows active processing with no highlight.
+Animation-frame samples with a running node ID per pass were 16/18, 0/40, 0/39 and 0/111 on main. They were 12/14, 32/33, 25/27 and 54/109 on PR #26191. Counts group frames by the number of execution starts observed. The last group includes post-completion frames.
 
-Root cause: src/stores/executionStore.ts:726-739 ownershipByWorkflowId drops jobs not in the initial queue snapshot when no per-tab instance/path mapping exists. VHS requeues directly with new job UUIDs, retaining graph identity but not creating the frontend mapping.
-
-regression-test.diff applies two temporary tests to the existing ownership suite. Run `git apply .repro/issue-25658/regression-test.diff` then `pnpm test:unit src/stores/executionStore.workflowOwnership.test.ts`. On unchanged main, the second-pass highlight expectation fails (null instead of '1'), 27 tests pass. The test for rejecting another client's unmapped job with a locally unique matching graph ID passes.
-
-candidate.diff is a temporary adaptation of the author's unique-open-graph fallback to current main's serializedGraphId helper. Apply it after regression-test.diff and rerun the same command. The second-pass test passes, but the other-client ownership test fails (true instead of false); 27 pass. This tests the ownership gate directly, not two real browser clients. Revert both patches after testing; neither was committed to the frontend.
-
-Verdict build-blocked: the candidate passes the requeue case but changes routing of an unknown job from another client to a copied graph. Safe association with the originating tab remains unresolved. The author also identified the closed-source-tab case. No green suite, lint/build/fixed-browser gate or PR is claimed. The reported v1.61.8 -> v1.61.9 boundary was not independently bisected in this run. Proposed routing/document ADRs were read; no accepted product refusal is asserted. Related open PR #24309 explicitly leaves routing rules unchanged; it does not claim to fix requeues.
+In `src/stores/executionStore.ts:784` on main, `ownershipByWorkflowId` skips jobs absent from the initial queue snapshot when instance or path ownership is unknown. PR #26191 stamps the originating workflow instance and maps the requeued job on execution events. The reproduction supports `review-existing`.

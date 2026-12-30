@@ -1,0 +1,2309 @@
+{
+  "browser": "153.0.8010.12",
+  "records": [
+    {
+      "type": "execution_start",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+        "timestamp": 1798672524993
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+        "nodes": {
+          "1": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "1",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "1"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "2",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "2"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "3",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "3"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "4",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "4"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 1,
+            "max": 1,
+            "state": "running",
+            "node_id": "4",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "4",
+            "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "execution_success",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "d808d864-f6f6-4938-be0c-ac14bc409190",
+        "timestamp": 1798672525782
+      }
+    },
+    {
+      "type": "executing",
+      "detail": null
+    },
+    {
+      "type": "execution_start",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "timestamp": 1798672525786
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "nodes": {
+          "1": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "1",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "1"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "2",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "2"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 1,
+            "max": 4,
+            "state": "running",
+            "node_id": "2",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "3",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "3"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "4",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "4"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 1,
+            "max": 1,
+            "state": "running",
+            "node_id": "4",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "4",
+            "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "execution_success",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "de5e6536-4297-4763-a645-d39224ca0482",
+        "timestamp": 1798672526509
+      }
+    },
+    {
+      "type": "executing",
+      "detail": null
+    },
+    {
+      "type": "execution_start",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "timestamp": 1798672526511
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "nodes": {
+          "1": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "1",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "1"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "2",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "2"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 2,
+            "max": 4,
+            "state": "running",
+            "node_id": "2",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "3",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "3"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "4",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "4"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 1,
+            "max": 1,
+            "state": "running",
+            "node_id": "4",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "4",
+            "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "execution_success",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "5fc84fe3-3300-4aae-8e46-13c0363fbc8e",
+        "timestamp": 1798672527113
+      }
+    },
+    {
+      "type": "executing",
+      "detail": null
+    },
+    {
+      "type": "execution_start",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "timestamp": 1798672527115
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "nodes": {
+          "1": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "1",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "1"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "2",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "2"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 3,
+            "max": 4,
+            "state": "running",
+            "node_id": "2",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "3",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "3"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 0,
+            "max": 1,
+            "state": "running",
+            "node_id": "4",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "executing",
+      "detail": "4"
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 1,
+            "max": 1,
+            "state": "running",
+            "node_id": "4",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "progress_state",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "nodes": {
+          "1": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "1",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "1",
+            "parent_node_id": null,
+            "real_node_id": "1"
+          },
+          "2": {
+            "value": 4,
+            "max": 4,
+            "state": "finished",
+            "node_id": "2",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "2",
+            "parent_node_id": null,
+            "real_node_id": "2"
+          },
+          "3": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "3",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "3",
+            "parent_node_id": null,
+            "real_node_id": "3"
+          },
+          "4": {
+            "value": 1,
+            "max": 1,
+            "state": "finished",
+            "node_id": "4",
+            "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+            "display_node_id": "4",
+            "parent_node_id": null,
+            "real_node_id": "4"
+          }
+        }
+      }
+    },
+    {
+      "type": "execution_success",
+      "detail": {
+        "workflow_id": "ac8a814a-a282-488a-aa3e-ba0dc0965c64",
+        "workflow_instance_id": "27233e17-bd4f-41f8-abc2-dc5e148d286c",
+        "prompt_id": "79232e5f-5227-40eb-8157-1732e99bb7f9",
+        "timestamp": 1798672528077
+      }
+    },
+    {
+      "type": "executing",
+      "detail": null
+    }
+  ],
+  "samples": [
+    {
+      "runningNodeId": null,
+      "starts": 0
+    },
+    {
+      "runningNodeId": null,
+      "starts": 0
+    },
+    {
+      "runningNodeId": null,
+      "starts": 1
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 1
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 1
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 1
+    },
+    {
+      "runningNodeId": null,
+      "starts": 1
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 1
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 1
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 1
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 1
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 1
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 1
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 1
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 1
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 1
+    },
+    {
+      "runningNodeId": null,
+      "starts": 2
+    },
+    {
+      "runningNodeId": "1",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 2
+    },
+    {
+      "runningNodeId": null,
+      "starts": 3
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 3
+    },
+    {
+      "runningNodeId": null,
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 3
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "3",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": "4",
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    },
+    {
+      "runningNodeId": null,
+      "starts": 4
+    }
+  ]
+}
