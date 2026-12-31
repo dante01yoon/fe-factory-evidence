@@ -1,0 +1,83 @@
+{
+  "chromium": "153.0.8010.12",
+  "initial": {
+    "value": {
+      "lora": "synthetic-a.safetensors",
+      "on": true,
+      "strength": 0.85,
+      "strengthTwo": null
+    },
+    "pixels": 3148111419,
+    "canvases": 6
+  },
+  "closed": {
+    "value": {
+      "lora": "synthetic-a.safetensors",
+      "on": false,
+      "strength": 0.85,
+      "strengthTwo": null
+    },
+    "pixels": 2789230507,
+    "canvases": 6
+  },
+  "selectedBefore": {
+    "value": {
+      "lora": "synthetic-a.safetensors",
+      "on": false,
+      "strength": 0.85,
+      "strengthTwo": null
+    },
+    "pixels": 2789230507,
+    "canvases": 12
+  },
+  "selectedAfter": {
+    "value": {
+      "lora": "synthetic-a.safetensors",
+      "on": true,
+      "strength": 0.85,
+      "strengthTwo": null
+    },
+    "pixels": 2789230507,
+    "canvases": 12
+  },
+  "selectedStrength": {
+    "value": {
+      "lora": "synthetic-a.safetensors",
+      "on": true,
+      "strength": 0.4899993896484375,
+      "strengthTwo": null
+    },
+    "pixels": 2789230507,
+    "canvases": 12
+  },
+  "deselectedBefore": {
+    "value": {
+      "lora": "synthetic-a.safetensors",
+      "on": true,
+      "strength": 0.4899993896484375,
+      "strengthTwo": null
+    },
+    "pixels": 2789230507,
+    "canvases": 6
+  },
+  "deselectedAfter": {
+    "value": {
+      "lora": "synthetic-a.safetensors",
+      "on": false,
+      "strength": 0.4899993896484375,
+      "strengthTwo": null
+    },
+    "pixels": 2789230507,
+    "canvases": 6
+  },
+  "deselectedStrength": {
+    "value": {
+      "lora": "synthetic-a.safetensors",
+      "on": false,
+      "strength": 0.12999877929687492,
+      "strengthTwo": null
+    },
+    "pixels": 2789230507,
+    "canvases": 6
+  }
+}
