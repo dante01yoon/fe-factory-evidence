@@ -1,16 +1,22 @@
 # Issue 26157
 
-Tested frontend main 1.63.0 (`d51b6a1e0ab6713783b557966945aea08ee1789c`) and 1.62.4 (`b1d5de2f2c797da7dd2d18bdf5dd73eb3aabd92a`) on ComfyUI 0.48.0 CPU with template catalog 0.11.130. Headless Chromium 153.0.8010.12 ran on Debian 13 with device scale factor 2, a 1920 × 1080 CSS viewport, and default browser zoom. Nodes 2.0 and the Dark preset were selected. The bundled ComfyUI_devtools came from the tested frontend checkout. No third-party packs, input images or models were installed or downloaded.
+ComfyUI 0.48.0 CPU, template catalog 0.11.130, Debian 13, and headless Chromium 153.0.8010.12. Chromium used a 1920 × 1080 CSS viewport and device scale factor 2. Nodes 2.0 and Dark were enabled. ComfyUI_devtools was bundled with the tested checkout. No third-party packs or model files were used for the historical runs.
 
-Put this directory at `.repro/issue-26157/` in the frontend checkout. Start the real backend serving the frontend build and source `/workspace/.swarmhost-env`. From the frontend root, run both cases.
+| Frontend | Commit | Gallery max absolute per-axis offset | Attachment max absolute per-axis offset |
+| --- | --- | ---: | ---: |
+| 1.61.3.dev2 | `61c17d5341d5db28e3be2aced092484d0c3b3554` | 0.000290 CSS px | 0.173184 CSS px |
+| 1.61.11.dev1 | `1f09c8c0a6666a7d91bedbd90a0289774651cafb` | 0.000290 CSS px | 0.004779 CSS px |
+| 1.63.0 main | `ec495529c1d89de7e98680784041c7ef76bf8c7e` | 0.000290 CSS px | 0.004779 CSS px |
+
+The historical commits come from the published development packages' build manifests. Each was built from source and served by the local backend. The earliest build opens the gallery workflow directly after selecting the template card. Later builds present a Just open action. All six measurements observed zero loaded input previews, and no workflow was executed. The small older attachment offset was at the source socket, not the target socket shown in the report.
+
+Place this directory at `.repro/issue-26157/` in the frontend checkout. Source `/workspace/.swarmhost-env`, start the real backend serving the frontend build, and run these commands from the frontend root:
 
 ```bash
-REPRO_CASE=gallery REPRO_BUILD=main-gallery node_modules/.bin/tsx .repro/issue-26157/repro.ts
-REPRO_BUILD=main-attachment node_modules/.bin/tsx .repro/issue-26157/repro.ts
+REPRO_CASE=gallery REPRO_BUILD=check-gallery node_modules/.bin/tsx .repro/issue-26157/repro.ts
+REPRO_BUILD=check-attachment node_modules/.bin/tsx .repro/issue-26157/repro.ts
 ```
 
-Substitute the build label to name other screenshots. The gallery case opens the real template picker and selects “Just open.” The workflow copy uses placeholder image basenames. Both cases measured zero loaded input previews before any workflow execution.
+The script subtracts visible Vue socket centers from the coordinates passed to the LiteGraph link renderer. On current main that path goes through `src/renderer/core/canvas/litegraph/slotCalculations.ts` and `src/lib/litegraph/src/LGraphCanvas.ts`. The reported visible gap was absent at both ends of the development range. No responsible commit was established. The included local object_info responses let the reporter's current node schemas be compared without a downgrade.
 
-The script captures the rendered line endpoints, then subtracts the visible DOM socket centers. Across both builds the maximum absolute per-axis offset was 0.000290 CSS pixels for the gallery template and 0.004779 CSS pixels for the attached workflow. The drawing path is `src/lib/litegraph/src/LGraphCanvas.ts:5831` on main and Vue slot positions enter through `src/renderer/core/canvas/litegraph/slotCalculations.ts:178`. Neither build showed the offset, so no responsible code path was established.
-
-The reporter used core 0.50.0, templates 0.11.145, headed Chromium 156.0.8078.159, GNOME at 200% desktop scale, and an RTX 5060 Ti. They confirmed the Dark palette, immediate gallery trigger with no loaded input image, and identical behavior with graphics acceleration off. The factory did not match the core, template catalog, Chromium, compositor or hardware.
+The reporter used ComfyUI 0.50.0, templates 0.11.145, headed Chromium 156.0.8078.159 and GNOME 200% desktop scaling. They confirmed Dark, immediate gallery trigger with no loaded image and the same symptom with Chromium graphics acceleration disabled.

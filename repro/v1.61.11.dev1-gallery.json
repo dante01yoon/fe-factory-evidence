@@ -1,0 +1,80 @@
+{
+  "chromium": "153.0.8010.12",
+  "fromGallery": true,
+  "palette": null,
+  "imageSelections": [
+    {
+      "value": "woman_gold_earring_teal_top_portrait.png",
+      "loadedPreviewCount": 0
+    }
+  ],
+  "targetInputs": [
+    {
+      "name": "prompt",
+      "type": "STRING",
+      "widget": {
+        "name": "prompt"
+      },
+      "link": null
+    },
+    {
+      "name": "element",
+      "type": "ARRAY",
+      "link": 59
+    }
+  ],
+  "targetRows": [
+    {
+      "key": "49-in-1",
+      "text": "element",
+      "y": 512.4572143554688
+    },
+    {
+      "key": "49-out-0",
+      "text": "prompt",
+      "y": 512.4572143554688
+    },
+    {
+      "key": "49-in-0",
+      "text": "",
+      "y": 540.89794921875
+    }
+  ],
+  "link": 59,
+  "rendered": true,
+  "scale": 0.2993762993762994,
+  "input": {
+    "nodeId": 49,
+    "direction": "input",
+    "slot": 1,
+    "socket": [
+      900.1244506835938,
+      513.6546936035156
+    ],
+    "line": [
+      900.1247401247401,
+      513.6548856548857
+    ],
+    "deltaCssPx": [
+      0.0002894411463785218,
+      0.0001920513700497395
+    ]
+  },
+  "output": {
+    "nodeId": 33,
+    "direction": "output",
+    "slot": 2,
+    "socket": [
+      870.1868286132812,
+      501.6796569824219
+    ],
+    "line": [
+      870.1871101871102,
+      501.67983367983373
+    ],
+    "deltaCssPx": [
+      0.0002815738289427827,
+      0.0001766974118595499
+    ]
+  }
+}

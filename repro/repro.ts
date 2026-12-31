@@ -39,14 +39,22 @@ async function run() {
       await page
         .getByTestId('template-workflow-image_flux3_klein_distilled_image_edit')
         .click()
-      const justOpen = page.getByRole('button', {
-        name: 'Just open',
-        exact: true,
-      })
-      await justOpen.click()
-      await page.waitForFunction(
+      const open = page.getByTestId('template-workflow-detail').getByRole(
+        'button',
+        { name: /^(Just open|Open)$/ },
+      )
+      const templateLoaded = page.waitForFunction(
         () => window.app?.graph.getNodeById(49)?.type === 'Flux3LayoutPrompt',
       )
+      if (
+        await Promise.race([
+          templateLoaded.then(() => false),
+          open.waitFor().then(() => true),
+        ])
+      ) {
+        await open.click()
+        await templateLoaded
+      }
     } else {
       await page.evaluate(
         (workflow) => window.app!.loadGraphData(workflow),

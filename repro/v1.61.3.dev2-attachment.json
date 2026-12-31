@@ -1,0 +1,82 @@
+{
+  "chromium": "153.0.8010.12",
+  "fromGallery": false,
+  "palette": null,
+  "imageSelections": [
+    {
+      "value": "factory-no-image.png",
+      "loadedPreviewCount": 0
+    },
+    {
+      "value": "factory-no-image.png",
+      "loadedPreviewCount": 0
+    }
+  ],
+  "targetInputs": [
+    {
+      "name": "prompt",
+      "type": "STRING",
+      "widget": {
+        "name": "prompt"
+      },
+      "link": null
+    },
+    {
+      "name": "element",
+      "type": "ARRAY",
+      "link": 80
+    }
+  ],
+  "targetRows": [
+    {
+      "key": "49-in-1",
+      "y": 476.11871337890625
+    },
+    {
+      "key": "49-out-0",
+      "y": 476.11871337890625
+    },
+    {
+      "key": "49-in-0",
+      "text": "prompt200 chars",
+      "y": 541.7420654296875
+    }
+  ],
+  "link": 80,
+  "rendered": true,
+  "scale": 0.583399713929315,
+  "input": {
+    "nodeId": 49,
+    "direction": "input",
+    "slot": 1,
+    "socket": [
+      843.320068359375,
+      478.4523162841797
+    ],
+    "line": [
+      843.320057214137,
+      478.4523083283401
+    ],
+    "deltaCssPx": [
+      -0.000011145237976961653,
+      -0.000007955839578244195
+    ]
+  },
+  "output": {
+    "nodeId": 33,
+    "direction": "output",
+    "slot": 2,
+    "socket": [
+      765.9952087402344,
+      499.5883026123047
+    ],
+    "line": [
+      766.1683925621622,
+      499.61879704053234
+    ],
+    "deltaCssPx": [
+      0.1731838219278643,
+      0.030494428227655135
+    ]
+  }
+}
