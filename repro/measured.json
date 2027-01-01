@@ -31,5 +31,34 @@
       "labelTextWidth": 63
     }
   ],
-  "tooltip": "unet_name long_test_diffusion_model_filename_for_hidden_label.safetensors"
+  "tooltip": "unet_name long_test_diffusion_model_filename_for_hidden_label.safetensors",
+  "subgraphRows": [
+    {
+      "nodeWidth": 303,
+      "filename": "long_test_model_filename_that_uses_the_whole_widget_row",
+      "label": "ckpt_name",
+      "labelWidth": 8,
+      "padding": 8,
+      "labelContentWidth": 0,
+      "labelTextWidth": 64
+    },
+    {
+      "nodeWidth": 303,
+      "filename": "short",
+      "label": "ckpt_name",
+      "labelWidth": 72,
+      "padding": 8,
+      "labelContentWidth": 64,
+      "labelTextWidth": 64
+    },
+    {
+      "nodeWidth": 680,
+      "filename": "long_test_model_filename_that_uses_the_whole_widget_row",
+      "label": "ckpt_name",
+      "labelWidth": 72,
+      "padding": 8,
+      "labelContentWidth": 64,
+      "labelTextWidth": 64
+    }
+  ]
 }
