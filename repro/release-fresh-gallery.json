@@ -1,0 +1,80 @@
+{
+  "chromium": "153.0.8010.12",
+  "fromGallery": true,
+  "palette": null,
+  "imageSelections": [
+    {
+      "value": "woman_gold_earring_teal_top_portrait.png",
+      "loadedPreviewCount": 0
+    }
+  ],
+  "targetInputs": [
+    {
+      "name": "prompt",
+      "type": "STRING",
+      "widget": {
+        "name": "prompt"
+      },
+      "link": null
+    },
+    {
+      "name": "element",
+      "type": "ARRAY",
+      "link": 59
+    }
+  ],
+  "targetRows": [
+    {
+      "key": "49-in-1",
+      "text": "element",
+      "y": 448
+    },
+    {
+      "key": "49-out-0",
+      "text": "prompt",
+      "y": 448
+    },
+    {
+      "key": "49-in-0",
+      "text": "",
+      "y": 543
+    }
+  ],
+  "link": 59,
+  "rendered": true,
+  "scale": 1,
+  "input": {
+    "nodeId": 49,
+    "direction": "input",
+    "slot": 1,
+    "socket": [
+      760,
+      452
+    ],
+    "line": [
+      760,
+      452
+    ],
+    "deltaCssPx": [
+      0,
+      0
+    ]
+  },
+  "output": {
+    "nodeId": 33,
+    "direction": "output",
+    "slot": 2,
+    "socket": [
+      660,
+      412
+    ],
+    "line": [
+      660,
+      412
+    ],
+    "deltaCssPx": [
+      0,
+      0
+    ]
+  }
+}
