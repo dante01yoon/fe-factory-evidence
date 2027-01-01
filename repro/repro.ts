@@ -61,11 +61,12 @@ async function run() {
         workflow,
       )
     }
-    await page.evaluate(() => {
+    await page.evaluate((actualSize) => {
       const app = window.app!
+      if (actualSize) app.canvas.setZoom(1, [960, 540])
       app.canvas.centerOnNode(app.graph.getNodeById(49)!)
       app.canvas.setDirty(true, true)
-    })
+    }, process.env.REPRO_ZOOM === '100')
     const dot = page
       .locator('[data-node-id="49"] [data-testid="slot-dot"]')
       .first()
@@ -170,9 +171,23 @@ async function run() {
         output: measure(33, 'output', link.origin_slot, drawn.start),
       }
     })
-    await page.screenshot({
-      path: `.repro/issue-26157/${process.env.REPRO_BUILD ?? 'main'}.png`,
-    })
+    const build = process.env.REPRO_BUILD ?? 'main'
+    await page.screenshot({ path: `.repro/issue-26157/${build}.png` })
+    if (process.env.REPRO_ZOOM === '100' && measurements.input.socket && measurements.output.socket) {
+      const [inputX, inputY] = measurements.input.socket
+      const [outputX, outputY] = measurements.output.socket
+      const x = Math.max(0, Math.floor(Math.min(inputX, outputX)) - 220)
+      const y = Math.max(0, Math.floor(Math.min(inputY, outputY)) - 60)
+      await page.screenshot({
+        path: `.repro/issue-26157/${build}-detail.png`,
+        clip: {
+          x,
+          y,
+          width: Math.min(1920, Math.ceil(Math.max(inputX, outputX)) + 240) - x,
+          height: Math.min(1080, Math.ceil(Math.max(inputY, outputY)) + 150) - y,
+        },
+      })
+    }
     console.log(
       JSON.stringify(
         {
